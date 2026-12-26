@@ -21,9 +21,11 @@ export function buildSite({
   const dataDir = path.join(docsDir, "data");
   const editionsOutDir = path.join(dataDir, "editions");
   const heroesOutDir = path.join(docsDir, "assets", "heroes");
+  const sectionsOutDir = path.join(docsDir, "assets", "sections");
 
   fs.mkdirSync(editionsOutDir, { recursive: true });
   fs.mkdirSync(heroesOutDir, { recursive: true });
+  fs.mkdirSync(sectionsOutDir, { recursive: true });
 
   // Ensure GitHub Pages serves static files cleanly without Jekyll
   fs.writeFileSync(path.join(docsDir, ".nojekyll"), "", "utf8");

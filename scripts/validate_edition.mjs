@@ -60,6 +60,37 @@ function checkUrl(url, label, errors) {
   }
 }
 
+function validateTakeawayTier(tier, label, errors) {
+  if (tier === undefined || tier === null) return;
+  if (tier !== "standard" && tier !== "high") {
+    errors.push(`${label}: takeaway_tier must be "standard" or "high"`);
+  }
+}
+
+function validateOptionalImage(image, label, errors, warnings, options = {}) {
+  if (image === undefined || image === null) return;
+  if (typeof image !== "object") {
+    errors.push(`${label} must be an object`);
+    return;
+  }
+  if (!isNonEmptyString(image.src)) {
+    errors.push(`${label}.src is required`);
+    return;
+  }
+  const src = image.src.trim();
+  if (/^(https?:|magnet:)/i.test(src) || /\.torrent(\?|$)/i.test(src) || /^[a-z][a-z0-9+.-]*:/i.test(src)) {
+    checkUrl(src, `${label}.src`, errors);
+  } else if (options.docsDir) {
+    const imgPath = path.join(options.docsDir, src);
+    if (!fs.existsSync(imgPath)) {
+      warnings.push(`${label}.src not found on disk: ${imgPath}`);
+    }
+  }
+  if (!isNonEmptyString(image.alt)) {
+    warnings.push(`${label}.alt is recommended for accessibility`);
+  }
+}
+
 export function validateEdition(edition, options = {}) {
   const errors = [];
   const warnings = [];
@@ -102,6 +133,7 @@ export function validateEdition(edition, options = {}) {
     for (const field of ["id", "section", "headline", "dek", "why_it_matters"]) {
       if (!isNonEmptyString(lead[field])) errors.push(`lead.${field} is required`);
     }
+    validateTakeawayTier(lead.takeaway_tier, "lead.takeaway_tier", errors);
     if (!Array.isArray(lead.body_paragraphs) || lead.body_paragraphs.length === 0) {
       errors.push("lead.body_paragraphs must be a non-empty array");
     }
@@ -148,17 +180,24 @@ export function validateEdition(edition, options = {}) {
       if (!Array.isArray(section.stories) || section.stories.length === 0) {
         errors.push(`sections[${section.id}].stories must be a non-empty array`);
       } else {
+        let highCount = 0;
         section.stories.forEach((story, i) => {
           const prefix = `sections[${section.id}].stories[${i}]`;
           if (!isNonEmptyString(story?.id)) errors.push(`${prefix}.id is required`);
           if (!isNonEmptyString(story?.headline)) errors.push(`${prefix}.headline is required`);
           if (!isNonEmptyString(story?.summary)) errors.push(`${prefix}.summary is required`);
+          validateTakeawayTier(story?.takeaway_tier, `${prefix}.takeaway_tier`, errors);
+          if (story?.takeaway_tier === "high") highCount += 1;
+          validateOptionalImage(story?.image, `${prefix}.image`, errors, warnings, options);
           if (!Array.isArray(story?.sources) || story.sources.length === 0) {
             errors.push(`${prefix}.sources must be a non-empty array`);
           } else {
             story.sources.forEach((src, j) => checkUrl(src?.url, `${prefix}.sources[${j}]`, errors));
           }
         });
+        if (highCount > 1) {
+          warnings.push(`sections[${section.id}] has ${highCount} high-signal takeaways; recommended max is 1 per section`);
+        }
       }
     }
     for (const reqId of REQUIRED_SECTIONS) {
@@ -194,6 +233,7 @@ export function validateEdition(edition, options = {}) {
     if (isNonEmptyString(edition.deep_dive.url)) {
       checkUrl(edition.deep_dive.url, "deep_dive.url", errors);
     }
+    validateOptionalImage(edition.deep_dive.image, "deep_dive.image", errors, warnings, options);
   }
 
   return {

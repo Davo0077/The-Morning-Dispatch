@@ -163,8 +163,11 @@
   function renderMasthead(ed) {
     document.title = `The Morning Dispatch — #${ed.edition_number} (${ed.date})`;
     document.getElementById("masthead-edition").textContent = `VOL. I · NO. ${ed.edition_number}`;
-    document.getElementById("masthead-motto").textContent = ed.masthead_note || "";
-    document.getElementById("masthead-readtime").textContent = `${ed.reading_time_minutes || 8} MIN READ`;
+    const readtimeEl = document.getElementById("masthead-readtime");
+    if (readtimeEl) {
+      readtimeEl.textContent = `${ed.reading_time_minutes || 8} MIN READ · BENTO EDITION`;
+      if (ed.masthead_note) readtimeEl.title = ed.masthead_note;
+    }
     document.getElementById("masthead-date").textContent = ed.display_date || ed.date;
 
     const w = ed.weather || {};
@@ -173,6 +176,12 @@
     const precipText = typeof w.precip_prob === "number" ? `· ${w.precip_prob}% rain` : "";
     document.getElementById("masthead-weather").textContent =
       `${w.city || "San José"}: ${tempText} ${w.condition || ""} · ${rangeText} ${precipText}`.replace(/\s+/g, " ").trim();
+
+    const deskMeta = document.getElementById("masthead-desk-meta");
+    if (deskMeta) {
+      const count = (ed.sections || []).length;
+      deskMeta.textContent = `${count} DESKS · PINNED WIRE`;
+    }
   }
 
   function renderActions(item, sectionId, sectionTitle, date) {
@@ -214,6 +223,39 @@
     `;
   }
 
+  function renderTakeaway(text, tier = "standard", lang = "en") {
+    if (!text) return "";
+    const isHigh = tier === "high";
+    const label = isHigh
+      ? lang === "es"
+        ? "Alta Señal"
+        : "High Signal"
+      : lang === "es"
+        ? "Clave"
+        : "Takeaway";
+    const pip = isHigh ? `<span class="why-pip" aria-hidden="true">●</span>` : "";
+    return `
+      <div class="why-box ${isHigh ? "why-box--high" : "why-box--standard"}">
+        <span class="why-label">${pip}${escapeHtml(label)}</span>${escapeHtml(text)}
+      </div>
+    `;
+  }
+
+  function renderEditorialFigure(image, extraClass = "", loading = "lazy") {
+    if (!image || !image.src) return "";
+    return `
+      <figure class="editorial-art ${escapeHtml(extraClass)}">
+        <img
+          src="${escapeHtml(image.src)}"
+          alt="${escapeHtml(image.alt || "Editorial illustration")}"
+          loading="${loading}"
+          onerror="this.closest('figure')?.remove()"
+        />
+        ${image.caption ? `<figcaption class="hero-caption">${escapeHtml(image.caption)}</figcaption>` : ""}
+      </figure>
+    `;
+  }
+
   function renderWidgets(widgets = {}) {
     const lfc = widgets.liverpool;
     const ufc = widgets.ufc;
@@ -222,46 +264,205 @@
 
     if (lfc) {
       parts.push(`
-        <section class="widget-card widget-lfc" aria-label="Liverpool FC Spotlight">
-          <div class="widget-header">
-            <h3 class="widget-title">${escapeHtml(lfc.title || "Liverpool FC")}</h3>
-            <span class="widget-tag">YNWA</span>
+        <section class="tile metric-card tile--accent-top" aria-label="Liverpool FC Spotlight">
+          <div class="kicker-row" style="justify-content: space-between;">
+            <h3 class="metric-title">${escapeHtml(lfc.title || "Liverpool FC")}</h3>
+            <span class="badge badge-accent">YNWA</span>
           </div>
-          ${lfc.last_result ? `<p class="widget-row"><strong>Last:</strong> ${escapeHtml(lfc.last_result)}</p>` : ""}
-          ${lfc.next_fixture ? `<p class="widget-row"><strong>Next:</strong> ${escapeHtml(lfc.next_fixture)}</p>` : ""}
-          ${lfc.pulse ? `<p class="widget-row"><strong>Pulse:</strong> ${escapeHtml(lfc.pulse)}</p>` : ""}
+          ${lfc.next_fixture ? `<p class="metric-callout">${escapeHtml(lfc.next_fixture)}</p>` : ""}
+          ${lfc.last_result ? `<p class="metric-row"><strong>Last:</strong> ${escapeHtml(lfc.last_result)}</p>` : ""}
+          ${lfc.pulse ? `<p class="metric-row"><strong>Pulse:</strong> ${escapeHtml(lfc.pulse)}</p>` : ""}
         </section>
       `);
     }
 
     if (ufc) {
       parts.push(`
-        <section class="widget-card" aria-label="UFC / MMA Radar">
-          <div class="widget-header">
-            <h3 class="widget-title">${escapeHtml(ufc.title || "UFC / MMA Radar")}</h3>
-            <span class="widget-tag">Octagon</span>
+        <section class="tile metric-card tile--strong-top" aria-label="UFC / MMA Radar">
+          <div class="kicker-row" style="justify-content: space-between;">
+            <h3 class="metric-title">${escapeHtml(ufc.title || "UFC / MMA Radar")}</h3>
+            <span class="badge">Octagon</span>
           </div>
-          ${ufc.next_event ? `<p class="widget-row"><strong>Card:</strong> ${escapeHtml(ufc.next_event)}</p>` : ""}
-          ${ufc.main_event ? `<p class="widget-row"><strong>Headliner:</strong> ${escapeHtml(ufc.main_event)}</p>` : ""}
-          ${ufc.notes ? `<p class="widget-row"><strong>Note:</strong> ${escapeHtml(ufc.notes)}</p>` : ""}
+          ${ufc.main_event ? `<p class="metric-callout">${escapeHtml(ufc.main_event)}</p>` : ""}
+          ${ufc.next_event ? `<p class="metric-row"><strong>Card:</strong> ${escapeHtml(ufc.next_event)}</p>` : ""}
+          ${ufc.notes ? `<p class="metric-row"><strong>Note:</strong> ${escapeHtml(ufc.notes)}</p>` : ""}
         </section>
       `);
     }
 
     if (scene) {
       parts.push(`
-        <section class="widget-card" aria-label="Decomp and Scene Watch">
-          <div class="widget-header">
-            <h3 class="widget-title">${escapeHtml(scene.title || "Decomp & Scene Watch")}</h3>
-            <span class="widget-tag">Watch</span>
+        <section class="tile metric-card tile--strong-top tile--surface" aria-label="Decomp and Scene Watch">
+          <div class="kicker-row" style="justify-content: space-between;">
+            <h3 class="metric-title">${escapeHtml(scene.title || "Decomp & Scene Watch")}</h3>
+            <span class="badge">Radar</span>
           </div>
-          ${scene.decomp_highlight ? `<p class="widget-row"><strong>Decomp:</strong> ${escapeHtml(scene.decomp_highlight)}</p>` : ""}
-          ${scene.scene_highlight ? `<p class="widget-row"><strong>Scene:</strong> ${escapeHtml(scene.scene_highlight)}</p>` : ""}
+          ${scene.decomp_highlight ? `<p class="metric-row"><strong>Decomp:</strong> ${escapeHtml(scene.decomp_highlight)}</p>` : ""}
+          ${scene.scene_highlight ? `<p class="metric-row"><strong>Scene:</strong> ${escapeHtml(scene.scene_highlight)}</p>` : ""}
         </section>
       `);
     }
 
     return parts.join("");
+  }
+
+  function renderStoryTile(story, section, ed, opts = {}) {
+    const { col = "col-3", showImage = false, horiz = false, headlineLg = false } = opts;
+    const isEs = section.lang === "es";
+    const read = state.readIds.has(storyKey(ed.date, story.id));
+    const isHigh = story.takeaway_tier === "high";
+    const imgHtml = showImage && story.image ? renderEditorialFigure(story.image) : "";
+    const bodyHtml = `
+      <div class="tile-body-wrap">
+        <div class="kicker-row">
+          <span class="badge">${escapeHtml(story.badge || section.title)}</span>
+          ${isEs ? `<span class="badge badge-lang">ES</span>` : ""}
+        </div>
+        <h3 class="tile-headline ${headlineLg ? "tile-headline--lg" : ""}">${escapeHtml(story.headline)}</h3>
+        <p class="tile-summary">${escapeHtml(story.summary)}</p>
+        ${renderTakeaway(story.why_it_matters, story.takeaway_tier || "standard", section.lang || "en")}
+        ${renderSources(story.sources)}
+        ${renderActions(story, section.id, section.title, ed.date)}
+      </div>
+    `;
+
+    const cls = `tile ${col} ${isHigh ? "tile--accent-top" : ""} ${read ? "is-read" : ""}`;
+    if (horiz && imgHtml) {
+      return `
+        <article class="${cls}" id="story-${escapeHtml(story.id)}" lang="${isEs ? "es" : "en"}">
+          <div class="tile-horiz">
+            ${imgHtml}
+            ${bodyHtml}
+          </div>
+        </article>
+      `;
+    }
+    return `
+      <article class="${cls}" id="story-${escapeHtml(story.id)}" lang="${isEs ? "es" : "en"}">
+        ${imgHtml}
+        ${bodyHtml}
+      </article>
+    `;
+  }
+
+  function renderSectionBento(section, ed) {
+    const isEs = section.lang === "es";
+    const stories = section.stories || [];
+    const divider = `
+      <div class="section-divider" id="section-${escapeHtml(section.id)}" lang="${isEs ? "es" : "en"}">
+        <h2 class="section-divider-title">${escapeHtml(section.title)}</h2>
+        ${isEs ? `<span class="badge badge-lang">Español</span>` : ""}
+        <span class="section-count">${stories.length} ${isEs ? "notas" : "stories"}</span>
+      </div>
+    `;
+
+    if (stories.length === 0) return divider;
+
+    if (stories.length === 1) {
+      return divider + renderStoryTile(stories[0], section, ed, { col: "col-12", showImage: true, horiz: true, headlineLg: true });
+    }
+
+    if (stories.length === 2) {
+      return (
+        divider +
+        renderStoryTile(stories[0], section, ed, { col: "col-7", showImage: true, headlineLg: true }) +
+        renderStoryTile(stories[1], section, ed, { col: "col-5" })
+      );
+    }
+
+    const [s1, s2, s3, ...extra] = stories;
+    let body = "";
+    if (section.id === "pc-gaming-scene") {
+      body =
+        renderStoryTile(s1, section, ed, { col: "col-7", showImage: true, horiz: true, headlineLg: true }) +
+        `<div class="col-5 tile-pair">
+          ${renderStoryTile(s2, section, ed, { col: "col-12" })}
+          ${renderStoryTile(s3, section, ed, { col: "col-12" })}
+        </div>`;
+    } else if (section.id === "geopolitics") {
+      body =
+        `<div class="col-5 tile-pair">
+          ${renderStoryTile(s2, section, ed, { col: "col-12" })}
+          ${renderStoryTile(s3, section, ed, { col: "col-12" })}
+        </div>` +
+        renderStoryTile(s1, section, ed, { col: "col-7", showImage: true, headlineLg: true });
+    } else {
+      body =
+        renderStoryTile(s1, section, ed, { col: "col-6", showImage: true, headlineLg: true }) +
+        renderStoryTile(s2, section, ed, { col: "col-3" }) +
+        renderStoryTile(s3, section, ed, { col: "col-3" });
+    }
+
+    if (extra.length > 0) {
+      const extraCol = extra.length === 1 ? "col-12" : extra.length === 2 ? "col-6" : "col-4";
+      body += extra.map((s) => renderStoryTile(s, section, ed, { col: extraCol })).join("");
+    }
+
+    return divider + body;
+  }
+
+  function renderWireRail(briefs = []) {
+    if (!briefs.length) return "";
+    return `
+      <aside class="wire-rail" id="section-wire" aria-label="The Wire live stream">
+        <div class="wire-rail-head">
+          <h2 class="wire-rail-title">The Wire</h2>
+          <span class="mono-meta">${briefs.length} Updates</span>
+        </div>
+        <div class="wire-rail-list">
+          ${briefs
+            .map(
+              (brief) => `
+              <article class="wire-rail-item" id="story-${escapeHtml(brief.id)}">
+                <span class="badge">${escapeHtml(brief.tag || "Wire")}</span>
+                <div>
+                  ${escapeHtml(brief.text)}
+                  ${
+                    brief.source?.url
+                      ? `<a class="wire-source" href="${escapeHtml(brief.source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(brief.source.label || "Source")} ↗</a>`
+                      : ""
+                  }
+                </div>
+              </article>
+            `
+            )
+            .join("")}
+        </div>
+      </aside>
+    `;
+  }
+
+  function renderDeepDiveTile(dd) {
+    if (!dd) return "";
+    const photoHtml = dd.image?.src
+      ? `
+        <figure class="deep-dive-photo">
+          <img
+            src="${escapeHtml(dd.image.src)}"
+            alt="${escapeHtml(dd.image.alt || dd.headline)}"
+            loading="lazy"
+            onerror="this.closest('figure')?.remove()"
+          />
+          ${dd.image.caption || dd.image.credit ? `<figcaption class="hero-caption">${escapeHtml(dd.image.caption || dd.image.credit)}</figcaption>` : ""}
+        </figure>
+      `
+      : "";
+    return `
+      <section class="tile col-12 tile--surface dd-tile" id="story-${escapeHtml(dd.id)}" aria-label="Deep Dive feature">
+        <div class="dd-tile-copy">
+          <div class="kicker-row">
+            <span class="badge badge-accent">Deep Dive · Serendipity</span>
+            <span class="mono-meta">${escapeHtml(dd.source_label || "Essay")} ${dd.read_time ? `· ${escapeHtml(dd.read_time)}` : ""}</span>
+          </div>
+          <h2 class="deep-dive-headline">${escapeHtml(dd.headline)}</h2>
+          <p class="deep-dive-pitch">${escapeHtml(dd.pitch)}</p>
+        </div>
+        ${photoHtml}
+        <a class="deep-dive-cta" href="${escapeHtml(dd.url)}" target="_blank" rel="noopener noreferrer">
+          Read Full Essay ↗
+        </a>
+      </section>
+    `;
   }
 
   function renderEdition(ed) {
@@ -270,154 +471,87 @@
     const isLatest = state.manifest && ed.date === state.manifest.latest_date;
     const filter = state.filter;
 
-    const pieces = [];
-
-    if (!isLatest && state.manifest) {
-      pieces.push(`
+    const bannerHtml = !isLatest && state.manifest
+      ? `
         <div class="edition-banner">
           <span>Viewing archived issue: <strong>Edition #${ed.edition_number} (${escapeHtml(ed.display_date)})</strong></span>
           <a href="#edition=${escapeHtml(state.manifest.latest_date)}" class="source-chip">Return to Latest →</a>
         </div>
-      `);
-    }
+      `
+      : "";
 
-    // Front-Page Hero Grid (shown on Full Edition)
+    const tiles = [];
+
     if (filter === "all") {
       const lead = ed.lead;
       const leadRead = state.readIds.has(storyKey(ed.date, lead.id));
-      const heroHtml = lead.hero_image?.src
-        ? `
-          <figure class="hero-figure" id="lead-hero-figure">
-            <img
-              src="${escapeHtml(lead.hero_image.src)}"
-              alt="${escapeHtml(lead.hero_image.alt || lead.headline)}"
-              loading="eager"
-              onerror="document.getElementById('lead-hero-figure')?.remove()"
-            />
-            ${lead.hero_image.caption ? `<figcaption class="hero-caption">${escapeHtml(lead.hero_image.caption)}</figcaption>` : ""}
-          </figure>
-        `
-        : "";
+      const heroHtml = renderEditorialFigure(lead.hero_image, "", "eager");
 
-      pieces.push(`
-        <section class="front-grid" aria-label="Front page">
-          <article class="lead-story ${leadRead ? "is-read" : ""}" id="story-${escapeHtml(lead.id)}">
-            <div class="kicker-row">
-              <span class="badge badge-accent">${escapeHtml(lead.badge || "Front Page Lead")}</span>
-              <span class="mono-meta">${escapeHtml(lead.section.replace(/-/g, " "))}</span>
-            </div>
-            <h2 class="lead-headline">${escapeHtml(lead.headline)}</h2>
-            <p class="lead-dek">${escapeHtml(lead.dek)}</p>
-            ${heroHtml}
-            <div class="lead-body">
-              ${(lead.body_paragraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
-            </div>
-            <div class="why-box">
-              <span class="why-label">Why it matters</span>${escapeHtml(lead.why_it_matters)}
-            </div>
-            ${renderSources(lead.sources)}
-            ${renderActions(lead, lead.section, "Front Page Lead", ed.date)}
-          </article>
-          <aside class="widgets-rail" aria-label="At a glance widgets">
-            ${renderWidgets(ed.widgets)}
-          </aside>
-        </section>
+      tiles.push(`
+        <article class="tile col-8 tile--accent-top ${leadRead ? "is-read" : ""}" id="story-${escapeHtml(lead.id)}">
+          <div class="kicker-row">
+            <span class="badge badge-accent">${escapeHtml(lead.badge || "Front Page Lead")}</span>
+            <span class="mono-meta">${escapeHtml(lead.section.replace(/-/g, " "))} · Edition #${ed.edition_number}</span>
+          </div>
+          <h2 class="lead-headline">${escapeHtml(lead.headline)}</h2>
+          <p class="lead-dek">${escapeHtml(lead.dek)}</p>
+          ${heroHtml}
+          <div class="lead-body">
+            ${(lead.body_paragraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+          </div>
+          ${renderTakeaway(lead.why_it_matters, lead.takeaway_tier || "high", "en")}
+          ${renderSources(lead.sources)}
+          ${renderActions(lead, lead.section, "Front Page Lead", ed.date)}
+        </article>
+        <div class="col-4 metric-stack">
+          ${renderWidgets(ed.widgets)}
+        </div>
       `);
     }
 
-    // Editorial Sections
     for (const section of ed.sections || []) {
       if (filter !== "all" && filter !== section.id) continue;
-      const isEs = section.lang === "es";
-      const whyLabel = isEs ? "Por qué importa" : "Why it matters";
-      const colClass = section.stories.length === 2 ? "cols-2" : "cols-3";
+      tiles.push(renderSectionBento(section, ed));
+    }
 
-      pieces.push(`
-        <section class="news-section" id="section-${escapeHtml(section.id)}" lang="${isEs ? "es" : "en"}">
-          <div class="section-header">
-            <div class="section-title-group">
-              <h2 class="section-title">${escapeHtml(section.title)}</h2>
-              ${isEs ? `<span class="badge badge-lang">Español</span>` : ""}
-            </div>
-            <span class="section-count">${section.stories.length} ${isEs ? "notas" : "stories"}</span>
-          </div>
-          <div class="stories-grid ${colClass}">
-            ${section.stories
-              .map((story) => {
-                const read = state.readIds.has(storyKey(ed.date, story.id));
-                return `
-                  <article class="story-card ${read ? "is-read" : ""}" id="story-${escapeHtml(story.id)}">
-                    <div class="kicker-row">
-                      <span class="badge">${escapeHtml(story.badge || section.title)}</span>
-                    </div>
-                    <h3 class="story-headline">${escapeHtml(story.headline)}</h3>
-                    <p class="story-summary">${escapeHtml(story.summary)}</p>
-                    ${
-                      story.why_it_matters
-                        ? `<div class="why-box"><span class="why-label">${whyLabel}</span>${escapeHtml(story.why_it_matters)}</div>`
-                        : ""
-                    }
-                    ${renderSources(story.sources)}
-                    ${renderActions(story, section.id, section.title, ed.date)}
-                  </article>
-                `;
-              })
-              .join("")}
-          </div>
-        </section>
+    if (filter === "wire" && (ed.wire_briefs || []).length > 0) {
+      tiles.push(`
+        <div class="section-divider" id="section-wire">
+          <h2 class="section-divider-title">The Wire</h2>
+          <span class="section-count">${ed.wire_briefs.length} quick hits</span>
+        </div>
+        <div class="col-12 wire-grid">
+          ${ed.wire_briefs
+            .map(
+              (brief) => `
+              <div class="wire-item" id="story-${escapeHtml(brief.id)}">
+                <span class="badge">${escapeHtml(brief.tag || "Wire")}</span>
+                <span>${escapeHtml(brief.text)}</span>
+                ${
+                  brief.source?.url
+                    ? `<a class="wire-source" href="${escapeHtml(brief.source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(brief.source.label || "Source")} ↗</a>`
+                    : ""
+                }
+              </div>
+            `
+            )
+            .join("")}
+        </div>
       `);
     }
 
-    // The Wire
-    if ((filter === "all" || filter === "wire") && (ed.wire_briefs || []).length > 0) {
-      pieces.push(`
-        <section class="news-section" id="section-wire">
-          <div class="section-header">
-            <div class="section-title-group">
-              <h2 class="section-title">The Wire</h2>
-            </div>
-            <span class="section-count">${ed.wire_briefs.length} quick hits</span>
-          </div>
-          <div class="wire-grid">
-            ${ed.wire_briefs
-              .map(
-                (brief) => `
-                <div class="wire-item" id="story-${escapeHtml(brief.id)}">
-                  <span class="badge">${escapeHtml(brief.tag || "Wire")}</span>
-                  <span>${escapeHtml(brief.text)}</span>
-                  ${
-                    brief.source?.url
-                      ? `<a class="wire-source" href="${escapeHtml(brief.source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(brief.source.label || "Source")} ↗</a>`
-                      : ""
-                  }
-                </div>
-              `
-              )
-              .join("")}
-          </div>
-        </section>
-      `);
-    }
-
-    // Deep Dive
     if ((filter === "all" || filter === "deep-dive") && ed.deep_dive) {
-      const dd = ed.deep_dive;
-      pieces.push(`
-        <section class="deep-dive-box" id="story-${escapeHtml(dd.id)}">
-          <div class="kicker-row">
-            <span class="badge badge-accent">Deep Dive · Serendipity</span>
-            <span class="mono-meta">${escapeHtml(dd.source_label || "Essay")} ${dd.read_time ? `· ${escapeHtml(dd.read_time)}` : ""}</span>
-          </div>
-          <h2 class="deep-dive-headline">${escapeHtml(dd.headline)}</h2>
-          <p class="deep-dive-pitch">${escapeHtml(dd.pitch)}</p>
-          <a class="deep-dive-cta" href="${escapeHtml(dd.url)}" target="_blank" rel="noopener noreferrer">
-            Read Full Essay ↗
-          </a>
-        </section>
-      `);
+      tiles.push(renderDeepDiveTile(ed.deep_dive));
     }
 
-    main.innerHTML = pieces.join("");
+    const showRail = filter === "all" && (ed.wire_briefs || []).length > 0;
+    main.innerHTML = `
+      ${bannerHtml}
+      <div class="bento-workspace ${showRail ? "" : "bento-workspace--single"}">
+        <div class="bento-grid">${tiles.join("")}</div>
+        ${showRail ? renderWireRail(ed.wire_briefs) : ""}
+      </div>
+    `;
 
     // Sync active filter pill
     document.querySelectorAll(".nav-pill").forEach((pill) => {

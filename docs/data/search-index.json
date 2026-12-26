@@ -7,17 +7,17 @@
     "id": "lead-december-ai-showdown-2026",
     "badge": "Front Page Lead",
     "headline": "Frontier AI Ends 2026 in a Knife Fight as Open Weights Close the Gap",
-    "summary": "Claude Opus 5.6 edges onto the top of agentic benchmarks while GPT-6.3 Astra, Gemini Helium, and sub-$0.10 open-weight challengers squeeze the middle out of the market. Frontier models still hold the crown on hairy autonomous workflows, but open-weight and flash models now handle daily dev work at a fraction of the cost—and without leaving your machine."
+    "summary": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index while Qwen4, DeepSeek V4 Flash, and minimal terminal agents rewrite the economics of everyday coding. Frontier models still hold the crown on gnarly autonomous workflows, but open-weight MoEs and lean local runtimes now handle daily engineering work at a fraction of the cost."
   },
   {
     "date": "2026-12-25",
     "edition_number": 1,
     "section": "ai-tech",
     "section_title": "AI & Tech",
-    "id": "ai-opus-guardrails-hn",
-    "badge": "AI Model",
-    "headline": "Opus 5.6's cautious streak draws lively Christmas Day debate",
-    "summary": "Following Anthropic's December 21 rollout of Claude Opus 5.6, developers noticed the model taking an unusually paranoid tone around rules and guardrails. An Anthropic engineer confirmed the quirk publicly, turning the top-ranked coding model into Hacker News's favorite holiday post-mortem. Even the smartest agent loses flow if it over-indexes on hedging instead of executing clear engineering tasks."
+    "id": "ai-bash-agents-evil-attractors",
+    "badge": "AI Agents",
+    "headline": "Minimalist bash agents and 'evil attractor states' spark holiday HN debate",
+    "summary": "Two of Christmas Day's liveliest Hacker News threads tackled opposite poles of agent engineering: a viral case that plain bash is the only tool a coding agent truly needs, and LessWrong research documenting 'evil attractor states' in large language models. Together they capture the tension between dead-simple agent loops and stubbornly weird failure modes. Simpler tool surfaces cut agent friction, but model behavior under long-horizon prompts still demands careful guardrails."
   },
   {
     "date": "2026-12-25",
@@ -47,7 +47,7 @@
     "id": "gpu-memflation-crunch",
     "badge": "GPU Market",
     "headline": "GDDR 'memflation' keeps GPU street prices inflated heading into 2027",
-    "summary": "Memory makers shifting wafer capacity toward AI HBM continue to squeeze consumer GDDR6 and GDDR7 supply, keeping graphics cards well above MSRP and dragging desktop AIB shipments down 9.9% quarter-over-quarter. Radeon board partners postponed a December hike, though analysts expect another squeeze early next year. If your current GPU still runs what you play, holding out through early 2027 looks like the sanest upgrade move."
+    "summary": "Memory makers shifting wafer capacity toward AI hardware continue to squeeze consumer GDDR6 and GDDR7 supply, dragging Q3 desktop AIB shipments down 9.9% quarter-over-quarter to 11.22 million units according to Jon Peddie Research. Radeon partners paused planned December price hikes to clear year-end stock, though steeper retail adjustments are slated for January. If your current GPU still runs what you play, holding out past January's memory-driven price bump looks like the sanest move."
   },
   {
     "date": "2026-12-25",
@@ -56,8 +56,8 @@
     "section_title": "PC Hardware, Gaming & Scene",
     "id": "ps-portal-jailbreak-hardware-mods",
     "badge": "Hardware Mod",
-    "headline": "PlayStation Portal gets an open-source ESP32-C3 jailbreak—plus a Series S handheld",
-    "summary": "Developer Sy1ens dropped qLiteOut, an open-source hardware-assisted jailbreak giving temporary root access to Sony's PlayStation Portal via an inexpensive ESP32-C3 board. Elsewhere in tinkering, a modder stuffed an Xbox Series S into a 7-inch AMOLED handheld with dual NVMe SSDs. Hobbyist hardware hacking keeps turning locked-down living-room devices into surprisingly capable Linux and homebrew toys."
+    "headline": "PlayStation Portal gets an ESP32-C3 jailbreak—and modders stream Steam to it",
+    "summary": "Developer Sy1ens released qLiteOut, an open-source hardware-assisted jailbreak giving temporary root access to Sony's PlayStation Portal via an inexpensive ESP32-C3 board, while another tinkerer demonstrated root on firmware 8.0.0 running Steam Link, Moonlight, and Chrome. Elsewhere, a modder stuffed an Xbox Series S into a 7-inch AMOLED handheld with dual NVMe SSDs. Hobbyist hardware hacking keeps turning locked-down living-room devices into surprisingly capable Linux and streaming toys."
   },
   {
     "date": "2026-12-25",
@@ -66,8 +66,18 @@
     "section_title": "PC Hardware, Gaming & Scene",
     "id": "scene-voices38-denuvo-lawsuit",
     "badge": "Scene",
-    "headline": "Denuvo's hunt for 'voices38' stalls as Valve and Reddit push back on privacy",
-    "summary": "Irdeto's federal DMCA lawsuit targeting anonymous Denuvo cracker voices38 hit procedural friction after judges and platforms balked at overly broad subpoenas seeking payment histories and comment logs. The legal heat helped push hypervisor group DenuvOwO to disband, yet voices38 continues drawing heavy discussion across r/CrackWatch. A landmark test of how aggressively DRM vendors can unmask anonymous scene figures—without cracking open broader user privacy."
+    "headline": "Denuvo's hunt for 'voices38' stalls after Valve, Discord, and Reddit subpoenas",
+    "summary": "Irdeto's U.S. federal DMCA lawsuit targeting anonymous Denuvo cracker voices38 hit a procedural wall: Discord lacked identifying details, Reddit pushed back on privacy grounds, and Valve's handover of seven Steam accounts still failed to produce a real-world name or address. With Denuvo requesting a 90-day extension, voices38 signaled releases will resume in early 2027. A revealing stress test of how far DRM vendors can push platform subpoenas without unmasking anonymous scene actors."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "decomp-vanilla-deluxe-dolphin",
+    "badge": "Decomps",
+    "headline": "New Super Mario Bros. DS gets 'Vanilla Deluxe' PC port as Dolphin ships 2612",
+    "summary": "The r/decomps community wrapped up Christmas week with Vanilla Deluxe, a native PC port built on the nsmbds decompilation featuring widescreen, unlocked frame rates, and split-screen co-op, alongside tooling like Decomp Buddy for one-click checksum verification. On the emulator side, Dolphin dropped its year-end Release 2612 progress report. Native recompilations and automated setup utilities are turning niche preservation projects into plug-and-play PC releases."
   },
   {
     "date": "2026-12-25",
@@ -77,7 +87,7 @@
     "id": "lfc-boxing-day-hull-preview",
     "badge": "Liverpool FC",
     "headline": "Iraola takes a 22-2 Boxing Day record to Hull—with a makeshift back line",
-    "summary": "Liverpool travel to Hull City tomorrow (11:30 AM CRC) facing a real center-back headache: captain Virgil van Dijk missed sessions with a knee doubt, Ronald Araújo is suspended after five yellows, and Ryan Gravenberch won't return from his heel issue until January. On the bright side, Andoni Iraola carries an absurd 22-2 record on Boxing Day into the fixture. Surviving the festive stretch with a patched defense will set the tone ahead of January's transfer and pre-contract window."
+    "summary": "Liverpool travel to Hull City's MKM Stadium tomorrow facing a real center-back headache: Virgil van Dijk missed opening training sessions with an ongoing knee issue, Ronald Araújo is suspended after five yellows, and Ryan Gravenberch won't be ready from his fractured heel despite training in boots again. On top of a minor illness wave affecting Dominik Szoboszlai, Victor Muñoz, and Jérémy Jacquet, Andoni Iraola carries an absurd 22-2 Boxing Day record into the clash. Surviving the festive stretch with a patched defense—and a possible U21 graduation for Giovanni Leoni—sets the tone for January."
   },
   {
     "date": "2026-12-25",
@@ -87,7 +97,7 @@
     "id": "epl-transfers-richarlison-vinicius",
     "badge": "Premier League",
     "headline": "Richarlison agrees £10m Spurs exit as January gossip revs up early",
-    "summary": "Tottenham forward Richarlison is set to leave for Trabzonspor in a £10m deal when the window opens on January 1. Meanwhile, Friday's European gossip column has Arsenal eyeing another swing at Vinicius Jr and Liverpool keeping tabs on expiring 2027 contracts before foreign clubs can open talks. Expect early January maneuvering as squads patch winter injuries and test contract leverage."
+    "summary": "Tottenham striker Richarlison will join Trabzonspor in a £10m deal when the window opens on January 1, ending four years of highs and lows in north London. Meanwhile, Friday's transfer gossip has Arsenal eyeing another January swing at Vinicius Jr and Roma checking in on Chelsea's Jamie Gittens. Expect brisk early-January maneuvering as Premier League contenders patch winter injuries and test squad depth."
   },
   {
     "date": "2026-12-25",
@@ -97,7 +107,7 @@
     "id": "ufc-2027-opening-slate",
     "badge": "UFC / MMA",
     "headline": "UFC resets for 2027 after Lopes' 58-second BMF shock at UFC 335",
-    "summary": "Still echoing off Diego Lopes' blistering 58-second TKO of Charles Oliveira and Alex Pereira's knockout of Sergei Pavlovich, the UFC turns straight into a stacked January slate: Yair Rodriguez vs. Steve Garcia headlines Dallas (Jan 16), followed by UFC 336 in Toronto (Joshua Van vs. Manel Kape, Jan 30) and Strickland vs. Imavov 2 in February. Featherweight and middleweight title pictures are both wide open heading into the promotion's Paramount+ era."
+    "summary": "Still echoing off Diego Lopes' blistering 58-second TKO of Charles Oliveira and Alex Pereira's second-round knockout of Sergei Pavlovich at UFC 335, the promotion heads into a packed January slate: Yair Rodriguez vs. Steve Garcia headlines Dallas (Jan 16), followed by Sean Brady vs. Gabriel Bonfim (Jan 23), UFC 336 in Toronto (Joshua Van vs. Manel Kape, Jan 30), and Strickland vs. Imavov 2 in February. Featherweight and middleweight title pictures are both wide open heading into the promotion's 2027 calendar."
   },
   {
     "date": "2026-12-25",
@@ -107,7 +117,7 @@
     "id": "geo-ukraine-finland-nato",
     "badge": "Europe",
     "headline": "Kyiv hit by missiles as Christmas truce expires; NATO bolsters eastern flank",
-    "summary": "Russia rejected calls to extend a brief holiday ceasefire and launched fresh missile strikes on Kyiv Friday night, prompting shelter alerts across the capital. Separately, NATO pledged to reinforce eastern air defenses after Finland intercepted what it assessed to be a Russian cruise missile in its airspace. Any illusion of a lasting holiday pause evaporated within hours, putting NATO air-defense readiness back at center stage."
+    "summary": "Russia rejected Ukrainian and European calls to extend a 48-hour holiday ceasefire and launched fresh ballistic missile strikes on Kyiv Friday night, prompting shelter alerts across the capital. Separately, NATO pledged to reinforce eastern air defenses after Finland intercepted what it assessed to be a Russian cruise missile in its airspace. Any illusion of a lasting holiday pause evaporated within hours, putting NATO air-defense readiness back at center stage."
   },
   {
     "date": "2026-12-25",
@@ -117,7 +127,7 @@
     "id": "geo-us-china-chips",
     "badge": "Tech & Trade",
     "headline": "Beijing warns of global economic fallout over tougher U.S. AI chip law",
-    "summary": "China threatened steep retaliation over proposed U.S. legislation tightening restrictions on advanced AI semiconductor exports—legislation President Trump himself acknowledged could ignite a broader trade war. Both governments remain balanced on a fragile, temporary trade truce. Silicon export rules are directly tied to consumer hardware supply chains, GPU pricing, and open-weight AI competition."
+    "summary": "China warned of global economic chaos over proposed U.S. legislation tightening restrictions on advanced semiconductor exports—legislation President Trump himself acknowledged would likely spark a large-scale trade war. Both governments remain balanced on a fragile trade standoff heading into 2027. Silicon export rules are directly tied to consumer hardware supply chains, GPU pricing, and global AI competition."
   },
   {
     "date": "2026-12-25",
@@ -137,7 +147,17 @@
     "id": "cr-clorotalonil-agua-conaflu",
     "badge": "Agua y Salud",
     "headline": "CONAFLU exige frenar la reautorización del clorotalonil y alerta por agua potable",
-    "summary": "La confederación de acueductos comunales (CONAFLU) pidió dejar sin efecto el decreto que permite el uso temporal del plaguicida clorotalonil en ocho cantones bananeros. Organizaciones como UNARCAR advierten que la medida no resuelve la crisis agrícola y eleva el riesgo de contaminación del agua para consumo humano. El debate vuelve a chocar la presión del sector exportador bananero con la protección directa de las nacientes comunales."
+    "summary": "La confederación de acueductos comunales (CONAFLU) pidió dejar sin efecto el decreto que permite el uso temporal del plaguicida clorotalonil en ocho cantones bananeros. Organizaciones como UNARCAR advierten que la medida no resuelve la crisis agrícola y eleva el riesgo de contaminación del agua para consumo humano. El debate vuelve a enfrentar la presión del sector exportador bananero con la protección directa de las nacientes comunales."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-emergencias-acuaticas-navidad",
+    "badge": "Sucesos",
+    "headline": "Emergencias acuáticas en playas y ríos dejan tres fallecidos y dos desaparecidos en Navidad",
+    "summary": "La Cruz Roja Costarricense reportó una tarde de Navidad crítica en el Pacífico y el Caribe, con tres personas fallecidas y dos desaparecidas tras ser arrastradas por corrientes en Playa Hermosa (Garabito), La Cuesta (Corredores) y Cahuita (Talamanca). A ello se sumaron al menos tres decesos atendidos entre la noche del 24 y la madrugada del 25 por hechos violentos y un choque vial en La Fortuna. Las autoridades reiteran el llamado de precaución ante corrientes de resaca y traslados en carretera durante la semana de fin de año."
   },
   {
     "date": "2026-12-25",
@@ -164,10 +184,10 @@
     "edition_number": 1,
     "section": "wire",
     "section_title": "The Wire",
-    "id": "wire-linux-amd-patch",
-    "badge": "Linux",
-    "headline": "Meta and Intel engineers teamed up to delete 67 lines in Linux 7.5—giving older AMD CPUs a tidy little speedup.",
-    "summary": "TechPowerUp"
+    "id": "wire-hyperbox-email",
+    "badge": "Dev",
+    "headline": "Hyperbox, a fast cross-platform email client for Linux, macOS, and Windows, climbed Hacker News's front page on Christmas Day.",
+    "summary": "GitHub"
   },
   {
     "date": "2026-12-25",
@@ -206,7 +226,7 @@
     "section_title": "The Wire",
     "id": "wire-vvd-kop",
     "badge": "Liverpool",
-    "headline": "Virgil van Dijk told supporters he '100% guarantees' he'll stand on The Kop—a nice festive sweetener amid contract talk.",
+    "headline": "Virgil van Dijk told supporters he '100% guarantees' he'll stand on The Kop—a nice festive sweetener while sidelined with a knee issue.",
     "summary": "This Is Anfield"
   },
   {

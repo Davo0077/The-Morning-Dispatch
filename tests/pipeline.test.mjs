@@ -274,3 +274,61 @@ test("buildSite generates manifest, edition bundles, search index, and .nojekyll
 
   fs.rmSync(tmpRoot, { recursive: true, force: true });
 });
+
+test("validateEdition supports optional takeaway_tier, story image, and deep_dive image", () => {
+  const ed = makeValidEdition();
+  ed.lead.takeaway_tier = "high";
+  ed.sections[0].stories[0].takeaway_tier = "standard";
+  ed.sections[0].stories[0].image = {
+    src: "https://example.com/section-ai.jpg",
+    alt: "Editorial illustration for AI section",
+    caption: "Illustration · The Morning Dispatch",
+  };
+  ed.sections[2].stories[0].takeaway_tier = "high";
+  ed.deep_dive.image = {
+    src: "https://www.quantamagazine.org/example-cover.jpg",
+    alt: "Feature illustration",
+    caption: "Quanta Magazine",
+  };
+
+  const result = validateEdition(ed);
+  assert.equal(result.valid, true);
+  assert.deepEqual(result.errors, []);
+  assert.deepEqual(result.warnings, []);
+});
+
+test("validateEdition flags invalid takeaway_tier and warns on multiple high-signal stories in one section", () => {
+  const ed = makeValidEdition();
+  ed.lead.takeaway_tier = "urgent";
+  ed.sections[0].stories.push({
+    id: "ai-2",
+    badge: "Policy",
+    headline: "Second AI story",
+    summary: "Summary text.",
+    takeaway_tier: "high",
+    sources: [{ label: "Ars Technica", url: "https://arstechnica.com/" }],
+  });
+  ed.sections[0].stories[0].takeaway_tier = "high";
+
+  const result = validateEdition(ed);
+  assert.equal(result.valid, false);
+  assert.ok(result.errors.some((e) => e.includes('takeaway_tier must be "standard" or "high"')));
+  assert.ok(result.warnings.some((w) => w.includes("has 2 high-signal takeaways; recommended max is 1 per section")));
+});
+
+test("validateEdition rejects blocked domains and invalid protocols in optional images", () => {
+  const ed = makeValidEdition();
+  ed.sections[1].stories[0].image = {
+    src: "https://fitgirl-repacks.site/banner.jpg",
+    alt: "Bad image",
+  };
+  ed.deep_dive.image = {
+    src: "javascript:alert(1)",
+    alt: "Invalid protocol",
+  };
+
+  const result = validateEdition(ed);
+  assert.equal(result.valid, false);
+  assert.ok(result.errors.some((e) => e.includes("sections[pc-gaming-scene].stories[0].image.src") && e.includes("blocked piracy/download domain")));
+  assert.ok(result.errors.some((e) => e.includes("deep_dive.image.src") && e.includes("must use http:// or https://")));
+});
