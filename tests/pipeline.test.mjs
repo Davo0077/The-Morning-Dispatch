@@ -6,6 +6,7 @@ import path from "node:path";
 import { parseFeedXml } from "../scripts/fetch_feeds.mjs";
 import { validateEdition } from "../scripts/validate_edition.mjs";
 import { buildSite } from "../scripts/build_site.mjs";
+import { shouldTriggerEdition } from "../scripts/check_edition_needed.mjs";
 
 function makeValidEdition(overrides = {}) {
   return {
@@ -331,4 +332,45 @@ test("validateEdition rejects blocked domains and invalid protocols in optional 
   assert.equal(result.valid, false);
   assert.ok(result.errors.some((e) => e.includes("sections[pc-gaming-scene].stories[0].image.src") && e.includes("blocked piracy/download domain")));
   assert.ok(result.errors.some((e) => e.includes("deep_dive.image.src") && e.includes("must use http:// or https://")));
+});
+
+test("shouldTriggerEdition enforces edition existence and cooldown window", () => {
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), "dispatch-gate-"));
+  const editionsDir = path.join(tmpRoot, "editions");
+  const tmpDir = path.join(tmpRoot, "tmp");
+  fs.mkdirSync(editionsDir, { recursive: true });
+  fs.mkdirSync(tmpDir, { recursive: true });
+
+  const dateStr = "2026-12-26";
+  const nowMs = 1_700_000_000_000;
+  const cooldownMs = 45 * 60 * 1000;
+
+  // Missing edition, no cooldown -> trigger
+  assert.deepEqual(shouldTriggerEdition({ editionsDir, tmpDir, dateStr, nowMs, cooldownMs }), {
+    trigger: true,
+    reason: "missing-edition",
+  });
+
+  // Active cooldown (< 45 min) -> skip
+  fs.writeFileSync(path.join(tmpDir, `last_trigger_${dateStr}.txt`), String(nowMs - 10 * 60 * 1000), "utf8");
+  assert.deepEqual(shouldTriggerEdition({ editionsDir, tmpDir, dateStr, nowMs, cooldownMs }), {
+    trigger: false,
+    reason: "cooldown-active",
+  });
+
+  // Expired cooldown (> 45 min) -> trigger
+  fs.writeFileSync(path.join(tmpDir, `last_trigger_${dateStr}.txt`), String(nowMs - 50 * 60 * 1000), "utf8");
+  assert.deepEqual(shouldTriggerEdition({ editionsDir, tmpDir, dateStr, nowMs, cooldownMs }), {
+    trigger: true,
+    reason: "missing-edition",
+  });
+
+  // Edition already exists -> skip
+  fs.writeFileSync(path.join(editionsDir, `${dateStr}.json`), "{}", "utf8");
+  assert.deepEqual(shouldTriggerEdition({ editionsDir, tmpDir, dateStr, nowMs, cooldownMs }), {
+    trigger: false,
+    reason: "edition-exists",
+  });
+
+  fs.rmSync(tmpRoot, { recursive: true, force: true });
 });
