@@ -125,6 +125,10 @@
     document.documentElement.setAttribute("data-theme", next);
     document.getElementById("theme-icon").textContent = next === "dark" ? "☀" : "☾";
     document.getElementById("theme-label").textContent = next === "dark" ? "Paper" : "Night";
+    const metaTheme = document.getElementById("meta-theme-color");
+    if (metaTheme) {
+      metaTheme.setAttribute("content", next === "dark" ? "#141413" : "#F7F3EA");
+    }
     saveJsonStorage(STORAGE_KEYS.theme, next);
   }
 
@@ -855,6 +859,10 @@
     applyFont(loadJsonStorage(STORAGE_KEYS.font, "md"));
     updateCounters();
     bindEvents();
+
+    if (window.location.protocol !== "file:" && "serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
 
     try {
       state.manifest = await getManifest();

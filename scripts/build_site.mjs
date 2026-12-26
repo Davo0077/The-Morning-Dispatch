@@ -37,10 +37,12 @@ export function buildSite({
     fs.copyFileSync(srcFile, path.join(docsDir, asset));
   }
 
-  // Copy optional favicon & static assets (preserving docs/assets/heroes/)
-  const faviconSrc = path.join(srcDir, "favicon.svg");
-  if (fs.existsSync(faviconSrc)) {
-    fs.copyFileSync(faviconSrc, path.join(docsDir, "favicon.svg"));
+  // Copy optional PWA shell, favicon & static assets (preserving docs/assets/heroes/)
+  for (const optionalFile of ["favicon.svg", "manifest.webmanifest", "sw.js"]) {
+    const optionalSrc = path.join(srcDir, optionalFile);
+    if (fs.existsSync(optionalSrc)) {
+      fs.copyFileSync(optionalSrc, path.join(docsDir, optionalFile));
+    }
   }
   const srcAssetsDir = path.join(srcDir, "assets");
   if (fs.existsSync(srcAssetsDir)) {
