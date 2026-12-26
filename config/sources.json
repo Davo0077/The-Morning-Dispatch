@@ -2,18 +2,6 @@
   "feeds": {
     "ai-tech": [
       {
-        "name": "r/LocalLLaMA",
-        "url": "https://www.reddit.com/r/LocalLLaMA/hot.rss",
-        "type": "reddit",
-        "max_items": 8
-      },
-      {
-        "name": "r/MachineLearning",
-        "url": "https://www.reddit.com/r/MachineLearning/hot.rss",
-        "type": "reddit",
-        "max_items": 6
-      },
-      {
         "name": "Hacker News",
         "url": "https://hnrss.org/frontpage",
         "type": "rss",
@@ -33,30 +21,6 @@
       }
     ],
     "pc-gaming-scene": [
-      {
-        "name": "r/hardware",
-        "url": "https://www.reddit.com/r/hardware/hot.rss",
-        "type": "reddit",
-        "max_items": 8
-      },
-      {
-        "name": "r/pcgaming",
-        "url": "https://www.reddit.com/r/pcgaming/hot.rss",
-        "type": "reddit",
-        "max_items": 6
-      },
-      {
-        "name": "r/decomps",
-        "url": "https://www.reddit.com/r/decomps/new.rss",
-        "type": "reddit",
-        "max_items": 8
-      },
-      {
-        "name": "r/CrackWatch",
-        "url": "https://www.reddit.com/r/CrackWatch/hot.rss",
-        "type": "reddit",
-        "max_items": 8
-      },
       {
         "name": "VideoCardz",
         "url": "https://videocardz.com/rss-feed",
@@ -84,24 +48,6 @@
     ],
     "sports": [
       {
-        "name": "r/LiverpoolFC",
-        "url": "https://www.reddit.com/r/LiverpoolFC/hot.rss",
-        "type": "reddit",
-        "max_items": 8
-      },
-      {
-        "name": "r/soccer",
-        "url": "https://www.reddit.com/r/soccer/hot.rss",
-        "type": "reddit",
-        "max_items": 8
-      },
-      {
-        "name": "r/MMA",
-        "url": "https://www.reddit.com/r/MMA/hot.rss",
-        "type": "reddit",
-        "max_items": 8
-      },
-      {
         "name": "This Is Anfield",
         "url": "https://www.thisisanfield.com/feed/",
         "type": "rss",
@@ -112,18 +58,6 @@
         "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
         "type": "rss",
         "max_items": 8
-      },
-      {
-        "name": "MMA Fighting",
-        "url": "https://www.mmafighting.com/rss/current",
-        "type": "rss",
-        "max_items": 6
-      },
-      {
-        "name": "MMA Junkie",
-        "url": "https://mmajunkie.usatoday.com/feed",
-        "type": "rss",
-        "max_items": 6
       }
     ],
     "geopolitics": [
@@ -158,12 +92,6 @@
         "url": "https://semanariouniversidad.com/feed/",
         "type": "rss",
         "max_items": 6
-      },
-      {
-        "name": "CRHoy",
-        "url": "https://www.crhoy.com/feed/",
-        "type": "rss",
-        "max_items": 8
       }
     ],
     "deep-dive": [
@@ -181,7 +109,7 @@
       },
       {
         "name": "Works in Progress",
-        "url": "https://worksinprogress.co/feed/",
+        "url": "https://www.worksinprogress.news/feed",
         "type": "rss",
         "max_items": 4
       }

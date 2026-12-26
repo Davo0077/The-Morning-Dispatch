@@ -258,51 +258,92 @@ export async function runFetchFeeds() {
   const sources = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "config", "sources.json"), "utf8"));
   const dateStr = getCostaRicaDate();
 
-  let weather = null;
+  const items_by_section = {};
   const failed_feeds = [];
-  try {
-    weather = await fetchWeather(profile.weather);
-  } catch (err) {
+  const sectionEntries = Object.entries(sources.feeds || {});
+  const nonRedditTasks = [];
+  const redditTasks = [];
+
+  for (const [sectionId, feedList] of sectionEntries) {
+    items_by_section[sectionId] = [];
+    for (const feed of feedList) {
+      const isReddit = feed.type === "reddit" || feed.url.includes("reddit.com");
+      if (isReddit) {
+        redditTasks.push({ sectionId, feed });
+      } else {
+        nonRedditTasks.push({ sectionId, feed });
+      }
+    }
+  }
+
+  const total_feeds = nonRedditTasks.length + redditTasks.length;
+  let succeeded_feeds = 0;
+  let total_items = 0;
+
+  const weatherPromise = fetchWeather(profile.weather)
+    .then((data) => ({ ok: true, data }))
+    .catch((err) => ({ ok: false, error: err.message }));
+
+  const nonRedditPromise = Promise.all(
+    nonRedditTasks.map(async ({ sectionId, feed }) => {
+      try {
+        const items = await fetchSingleFeed(feed);
+        return { ok: true, sectionId, feed, items };
+      } catch (err) {
+        return { ok: false, sectionId, feed, error: err.message };
+      }
+    })
+  );
+
+  const redditPromise = (async () => {
+    const results = [];
+    let lastRedditAt = 0;
+    for (const { sectionId, feed } of redditTasks) {
+      const elapsed = Date.now() - lastRedditAt;
+      if (elapsed < REDDIT_STAGGER_MS) {
+        await sleep(REDDIT_STAGGER_MS - elapsed);
+      }
+      lastRedditAt = Date.now();
+      try {
+        const items = await fetchSingleFeed(feed);
+        results.push({ ok: true, sectionId, feed, items });
+      } catch (err) {
+        results.push({ ok: false, sectionId, feed, error: err.message });
+      }
+    }
+    return results;
+  })();
+
+  const [weatherResult, nonRedditResults, redditResults] = await Promise.all([
+    weatherPromise,
+    nonRedditPromise,
+    redditPromise,
+  ]);
+
+  let weather = null;
+  if (weatherResult.ok) {
+    weather = weatherResult.data;
+  } else {
     failed_feeds.push({
       section: "weather",
       name: "Open-Meteo",
       url: "https://api.open-meteo.com/",
-      error: err.message,
+      error: weatherResult.error,
     });
   }
 
-  const items_by_section = {};
-  let total_feeds = 0;
-  let succeeded_feeds = 0;
-  let total_items = 0;
-  let lastRedditAt = 0;
-
-  for (const [sectionId, feedList] of Object.entries(sources.feeds || {})) {
-    items_by_section[sectionId] = [];
-    for (const feed of feedList) {
-      total_feeds += 1;
-      const isReddit = feed.type === "reddit" || feed.url.includes("reddit.com");
-      if (isReddit) {
-        const elapsed = Date.now() - lastRedditAt;
-        if (elapsed < REDDIT_STAGGER_MS) {
-          await sleep(REDDIT_STAGGER_MS - elapsed);
-        }
-        lastRedditAt = Date.now();
-      }
-
-      try {
-        const items = await fetchSingleFeed(feed);
-        items_by_section[sectionId].push(...items);
-        succeeded_feeds += 1;
-        total_items += items.length;
-      } catch (err) {
-        failed_feeds.push({
-          section: sectionId,
-          name: feed.name,
-          url: feed.url,
-          error: err.message,
-        });
-      }
+  for (const res of [...nonRedditResults, ...redditResults]) {
+    if (res.ok) {
+      items_by_section[res.sectionId].push(...res.items);
+      succeeded_feeds += 1;
+      total_items += res.items.length;
+    } else {
+      failed_feeds.push({
+        section: res.sectionId,
+        name: res.feed.name,
+        url: res.feed.url,
+        error: res.error,
+      });
     }
   }
 

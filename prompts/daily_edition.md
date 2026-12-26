@@ -7,20 +7,21 @@ Follow every step below in order to produce, validate, build, and publish today'
 2. Determine today's date in `America/Costa_Rica` (`YYYY-MM-DD`).
 3. List `editions/*.json` and set `edition_number` to `(highest existing edition_number) + 1` (or `1` if none exist yet).
 
-## 2. Gather Fresh News (Hybrid)
+## 2. Gather Fresh News (Hybrid + Parallel Helium Desks)
 1. Run:
    ```powershell
    node scripts/fetch_feeds.mjs
    ```
-   This writes `tmp/feed_digest_YYYY-MM-DD.json` containing recent RSS/Atom/Reddit items, San José / GAM weather from Open-Meteo, and any `failed_feeds`.
+   This concurrently fetches RSS/Atom feeds and San José / GAM weather from Open-Meteo, writing `tmp/feed_digest_YYYY-MM-DD.json` (plus any `failed_feeds`).
 2. Read `tmp/feed_digest_YYYY-MM-DD.json`.
-3. Use `search_web` to cover any `failed_feeds` and fill breaking/time-sensitive beats:
-   - **AI & Tech:** new model releases, benchmarks, notable developer tools, standout real-world uses.
-   - **PC Hardware, Gaming & Scene:** GPU market/releases, PC gaming, `r/decomps` projects/milestones, and Denuvo / `r/CrackWatch` / scene news & drama (e.g., voices38).
-   - **Sports:** **Liverpool FC** press conferences, transfers, club news, latest result & upcoming fixture; Premier League & Champions League / top European clubs; **UFC / MMA** upcoming card, matchups, interviews, results.
-   - **World & Geopolitics:** major international developments.
-   - **Costa Rica (`es`):** top national headlines in Spanish (Delfino.cr, CRHoy, Semanario Universidad, Teletica, La Nación).
-   - **Deep Dive:** one standout long-form essay or feature read.
+3. In a **single parallel turn**, launch **4 `research` subagents** using `invoke_subagent` with `TypeName: "research"` and `Model: "Gemini Helium (Medium)"` (one per newsroom desk):
+   - **`AI & Tech Desk`:** covers `ai-tech` (new model releases, benchmarks, `r/LocalLLaMA`, notable developer tools, standout real-world uses). Returns a Lead candidate + 2–4 stories + 1–2 `wire_briefs`.
+   - **`PC Hardware & Scene Desk`:** covers `pc-gaming-scene` (GPU market/releases, PC gaming, `r/decomps` projects/milestones, and Denuvo / `r/CrackWatch` / scene news & drama such as voices38, strictly under the editorial guardrail). Returns 2–4 stories + `scene_decomp_watch` widget + 1–2 `wire_briefs`.
+   - **`Sports Desk`:** covers `sports` (**Liverpool FC** press conferences, injuries, transfers, club news, latest result & upcoming fixture in CRC time; Premier League & Champions League / top European clubs; **UFC / MMA** upcoming card, matchups, interviews, results). Returns 2–4 stories + `liverpool` & `ufc` widgets + 1–2 `wire_briefs`.
+   - **`World, Costa Rica & Deep Dive Desk`:** covers `geopolitics` (English), `costa-rica` (Spanish — Delfino.cr, CRHoy, Semanario Universidad, Teletica, La Nación), and 1 standout long-form `deep_dive` essay. Returns `geopolitics` & `costa-rica` stories + `deep_dive` + 1–2 `wire_briefs`.
+   - Instruct each subagent to read `tmp/feed_digest_YYYY-MM-DD.json`, run targeted `search_web` queries for breaking/missing beats (plus any `failed_feeds`), strictly follow the no-hallucination and Scene/DRM guardrails, and return concise structured JSON with exact source URLs (flagging any `vertexaisearch` redirect URLs).
+   - *(If `invoke_subagent` is unavailable, run those same `search_web` queries directly in parallel.)*
+4. Once all 4 desks reply, resolve any `vertexaisearch` redirect URLs (and optionally fetch the `deep_dive` article's `og:image`) in one quick concurrent `node` check so every citation in the edition is a verified destination URL. Then write the unified `editions/YYYY-MM-DD.json`, applying the 2-Tier Takeaway Policy globally across all sections.
 
 ## 3. Editorial Guardrails
 - **Bilingual split:** Only the `costa-rica` section (and `weather.summary_es`) is written in **Spanish** (`"lang": "es"`). All other sections, Lead, Widgets, Wire Briefs, and Deep Dive are written in **English**.
@@ -138,7 +139,7 @@ Use this exact schema:
 Include all 5 required sections (`ai-tech`, `pc-gaming-scene`, `sports`, `geopolitics`, `costa-rica`), with `costa-rica` marked `"lang": "es"`. Aim for 2–4 strong stories per section and 6–10 `wire_briefs`.
 
 ## 5. Visual & Image Policy
-- **Lead + 1 Custom Illustration per Section (up to 6 bespoke woodcuts/edition):** If `image-generator` is available, generate:
+- **Lead + 1 Custom Illustration per Section (up to 6 bespoke woodcuts/edition):** If `image-generator` is available, launch all 6 `image-generator` subagent calls **in parallel in a single turn** as soon as the Lead and #1 section headlines are finalized (instead of generating them one by one):
   1. One editorial print-newspaper woodcut/copperplate engraving for the Front-Page Lead (`docs/assets/heroes/YYYY-MM-DD.jpg`).
   2. One engraving for the #1 featured story of each of the 5 sections (`docs/assets/sections/YYYY-MM-DD-<section-id>.jpg`).
   - **Style spec:** Clean `#F7F3EA` warm cream newsprint background, fine charcoal ink crosshatch linework, delicate `#9E2A2B` crimson geometric accent lines, generous negative space, landscape 3:2 aspect ratio, **strictly zero text, letters, or numbers**.
