@@ -1,0 +1,215 @@
+{
+  "feeds": {
+    "ai-tech": [
+      {
+        "name": "r/LocalLLaMA",
+        "url": "https://www.reddit.com/r/LocalLLaMA/hot.rss",
+        "type": "reddit",
+        "max_items": 8
+      },
+      {
+        "name": "r/MachineLearning",
+        "url": "https://www.reddit.com/r/MachineLearning/hot.rss",
+        "type": "reddit",
+        "max_items": 6
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://hnrss.org/frontpage",
+        "type": "rss",
+        "max_items": 8
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "Ars Technica Tech",
+        "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+        "type": "rss",
+        "max_items": 6
+      }
+    ],
+    "pc-gaming-scene": [
+      {
+        "name": "r/hardware",
+        "url": "https://www.reddit.com/r/hardware/hot.rss",
+        "type": "reddit",
+        "max_items": 8
+      },
+      {
+        "name": "r/pcgaming",
+        "url": "https://www.reddit.com/r/pcgaming/hot.rss",
+        "type": "reddit",
+        "max_items": 6
+      },
+      {
+        "name": "r/decomps",
+        "url": "https://www.reddit.com/r/decomps/new.rss",
+        "type": "reddit",
+        "max_items": 8
+      },
+      {
+        "name": "r/CrackWatch",
+        "url": "https://www.reddit.com/r/CrackWatch/hot.rss",
+        "type": "reddit",
+        "max_items": 8
+      },
+      {
+        "name": "VideoCardz",
+        "url": "https://videocardz.com/rss-feed",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/rss/news",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/rss/",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "TorrentFreak",
+        "url": "https://torrentfreak.com/feed/",
+        "type": "rss",
+        "max_items": 6
+      }
+    ],
+    "sports": [
+      {
+        "name": "r/LiverpoolFC",
+        "url": "https://www.reddit.com/r/LiverpoolFC/hot.rss",
+        "type": "reddit",
+        "max_items": 8
+      },
+      {
+        "name": "r/soccer",
+        "url": "https://www.reddit.com/r/soccer/hot.rss",
+        "type": "reddit",
+        "max_items": 8
+      },
+      {
+        "name": "r/MMA",
+        "url": "https://www.reddit.com/r/MMA/hot.rss",
+        "type": "reddit",
+        "max_items": 8
+      },
+      {
+        "name": "This Is Anfield",
+        "url": "https://www.thisisanfield.com/feed/",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "BBC Sport Football",
+        "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+        "type": "rss",
+        "max_items": 8
+      },
+      {
+        "name": "MMA Fighting",
+        "url": "https://www.mmafighting.com/rss/current",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "MMA Junkie",
+        "url": "https://mmajunkie.usatoday.com/feed",
+        "type": "rss",
+        "max_items": 6
+      }
+    ],
+    "geopolitics": [
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "type": "rss",
+        "max_items": 8
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/rss",
+        "type": "rss",
+        "max_items": 6
+      }
+    ],
+    "costa-rica": [
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/feed",
+        "type": "rss",
+        "max_items": 8
+      },
+      {
+        "name": "Semanario Universidad",
+        "url": "https://semanariouniversidad.com/feed/",
+        "type": "rss",
+        "max_items": 6
+      },
+      {
+        "name": "CRHoy",
+        "url": "https://www.crhoy.com/feed/",
+        "type": "rss",
+        "max_items": 8
+      }
+    ],
+    "deep-dive": [
+      {
+        "name": "Aeon Essays",
+        "url": "https://aeon.co/feed.rss",
+        "type": "rss",
+        "max_items": 4
+      },
+      {
+        "name": "Quanta Magazine",
+        "url": "https://api.quantamagazine.org/feed/",
+        "type": "rss",
+        "max_items": 4
+      },
+      {
+        "name": "Works in Progress",
+        "url": "https://worksinprogress.co/feed/",
+        "type": "rss",
+        "max_items": 4
+      }
+    ]
+  },
+  "web_search_queries": {
+    "ai-tech": [
+      "latest AI model release benchmarks today",
+      "open weight LLM release r/LocalLLaMA news"
+    ],
+    "pc-gaming-scene": [
+      "GPU market news NVIDIA AMD Intel graphics card releases",
+      "site:reddit.com/r/decomps game decompilation release progress",
+      "Denuvo CrackWatch voices38 scene news DRM"
+    ],
+    "sports": [
+      "Liverpool FC latest news press conference transfers fixture result",
+      "Premier League Champions League top news today",
+      "UFC upcoming event card main event MMA news interviews"
+    ],
+    "geopolitics": [
+      "top world geopolitics international news today"
+    ],
+    "costa-rica": [
+      "Costa Rica noticias nacionales hoy Delfino CRHoy Teletica La Nacion"
+    ],
+    "deep-dive": [
+      "best longform essay technology science history this week"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-font="md">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Morning Dispatch</title>
+    <meta
+      name="description"
+      content="The Morning Dispatch — a personalized, bilingual broadsheet daily newspaper covering AI, PC hardware, decomps & scene news, Liverpool FC, UFC/MMA, geopolitics, and Costa Rica."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="utility-bar" role="region" aria-label="Reader utilities">
+      <div class="container utility-inner">
+        <div class="utility-left">
+          <button type="button" class="util-btn" id="btn-archive" title="Browse past editions">
+            <span class="util-icon" aria-hidden="true">▤</span>
+            <span class="util-label">Archive</span>
+          </button>
+          <button type="button" class="util-btn" id="btn-search" title="Search all editions (/)">
+            <span class="util-icon" aria-hidden="true">⌕</span>
+            <span class="util-label">Search</span>
+            <kbd class="util-kbd" aria-hidden="true">/</kbd>
+          </button>
+          <button type="button" class="util-btn" id="btn-bookmarks" title="Saved stories">
+            <span class="util-icon" aria-hidden="true">☆</span>
+            <span class="util-label">Reading List</span>
+            <span class="count-pill" id="bookmarks-count" hidden>0</span>
+          </button>
+          <button type="button" class="util-btn" id="btn-tuning" title="Topic tuning feedback">
+            <span class="util-icon" aria-hidden="true">⇅</span>
+            <span class="util-label">Tune</span>
+            <span class="count-pill count-pill-accent" id="tuning-count" hidden>0</span>
+          </button>
+        </div>
+
+        <div class="utility-right">
+          <div class="font-switcher" role="group" aria-label="Text size">
+            <button type="button" class="font-btn" data-font-size="sm" title="Small text">S</button>
+            <button type="button" class="font-btn active" data-font-size="md" title="Medium text">M</button>
+            <button type="button" class="font-btn" data-font-size="lg" title="Large text">L</button>
+          </div>
+          <button type="button" class="util-btn theme-btn" id="btn-theme" title="Toggle newsprint light / dark mode">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+            <span class="util-label" id="theme-label">Night</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="container">
+        <div class="masthead-top-rule">
+          <span class="mono-meta" id="masthead-edition">VOL. I · NO. 1</span>
+          <span class="masthead-motto" id="masthead-motto">Loading today’s edition…</span>
+          <span class="mono-meta" id="masthead-readtime">— MIN READ</span>
+        </div>
+
+        <div class="masthead-brand-row">
+          <a href="#latest" class="masthead-title-link" id="masthead-home">
+            <h1 class="masthead-title">The Morning Dispatch</h1>
+          </a>
+        </div>
+
+        <div class="masthead-bottom-rule">
+          <span class="mono-meta" id="masthead-date">—</span>
+          <span class="masthead-weather" id="masthead-weather" aria-live="polite">San José / GAM · —</span>
+          <span class="mono-meta">SAN JOSÉ · EN / ES</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="section-nav" id="section-nav" aria-label="Edition sections">
+      <div class="container section-nav-inner" id="section-nav-items">
+        <button type="button" class="nav-pill active" data-filter="all">Full Edition</button>
+        <button type="button" class="nav-pill" data-filter="ai-tech">AI &amp; Tech</button>
+        <button type="button" class="nav-pill" data-filter="pc-gaming-scene">PC &amp; Scene</button>
+        <button type="button" class="nav-pill" data-filter="sports">Sports</button>
+        <button type="button" class="nav-pill" data-filter="geopolitics">Geopolitics</button>
+        <button type="button" class="nav-pill" data-filter="costa-rica">Costa Rica</button>
+        <button type="button" class="nav-pill" data-filter="wire">The Wire</button>
+        <button type="button" class="nav-pill" data-filter="deep-dive">Deep Dive</button>
+      </div>
+    </nav>
+
+    <main class="container main-content" id="main-content">
+      <div class="loading-state" id="loading-state">
+        <p class="loading-title">Setting type for today’s issue…</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong class="footer-brand">The Morning Dispatch</strong>
+          <p class="footer-note">
+            Personal bilingual broadsheet · Published daily at 8:00 AM America/Costa_Rica · Read states, bookmarks, and tuning notes stay local in your browser.
+          </p>
+        </div>
+        <div class="footer-actions">
+          <button type="button" class="util-btn" id="footer-archive">Past Editions</button>
+          <button type="button" class="util-btn" id="footer-top">Back to Top ↑</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Backdrop -->
+    <div class="overlay-backdrop" id="overlay-backdrop" hidden></div>
+
+    <!-- Archive Drawer -->
+    <aside class="drawer" id="drawer-archive" aria-label="Past Editions Archive" hidden>
+      <div class="drawer-header">
+        <div>
+          <p class="drawer-kicker">Edition Archive</p>
+          <h2 class="drawer-title">Past Issues</h2>
+        </div>
+        <button type="button" class="close-btn" data-close-overlay aria-label="Close archive">✕</button>
+      </div>
+      <div class="drawer-body" id="archive-list"></div>
+    </aside>
+
+    <!-- Bookmarks Drawer -->
+    <aside class="drawer" id="drawer-bookmarks" aria-label="Reading List" hidden>
+      <div class="drawer-header">
+        <div>
+          <p class="drawer-kicker">Saved Locally</p>
+          <h2 class="drawer-title">Reading List</h2>
+        </div>
+        <button type="button" class="close-btn" data-close-overlay aria-label="Close reading list">✕</button>
+      </div>
+      <div class="drawer-body" id="bookmarks-list"></div>
+    </aside>
+
+    <!-- Tuning Drawer -->
+    <aside class="drawer" id="drawer-tuning" aria-label="Topic Tuning" hidden>
+      <div class="drawer-header">
+        <div>
+          <p class="drawer-kicker">Editorial Feedback</p>
+          <h2 class="drawer-title">Tune Your Dispatch</h2>
+        </div>
+        <button type="button" class="close-btn" data-close-overlay aria-label="Close tuning">✕</button>
+      </div>
+      <div class="drawer-body" id="tuning-body"></div>
+    </aside>
+
+    <!-- Search Modal -->
+    <div class="modal" id="modal-search" role="dialog" aria-modal="true" aria-label="Search all editions" hidden>
+      <div class="modal-header">
+        <div class="search-input-wrap">
+          <span class="search-glyph" aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search Liverpool, Denuvo, decomp, Gemini, Costa Rica…"
+            autocomplete="off"
+          />
+        </div>
+        <button type="button" class="close-btn" data-close-overlay aria-label="Close search">✕</button>
+      </div>
+      <div class="modal-body" id="search-results">
+        <p class="empty-hint">Type a keyword to search across every published edition.</p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

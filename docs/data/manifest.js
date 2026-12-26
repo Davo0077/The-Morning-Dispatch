@@ -1,0 +1,1 @@
+window.__DISPATCH_MANIFEST__ = {"generated_at":"2026-12-26T01:10:25.810Z","latest_date":"2026-12-25","edition_count":1,"editions":[{"date":"2026-12-25","display_date":"Friday, December 25, 2026","edition_number":1,"lead_headline":"Frontier AI Ends 2026 in a Knife Fight as Open Weights Close the Gap","reading_time_minutes":8,"weather_summary":"San José / GAM: 21°C · Clear sky"}]};

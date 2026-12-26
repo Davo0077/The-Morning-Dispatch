@@ -1,0 +1,252 @@
+[
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "ai-tech",
+    "section_title": "Front Page Lead",
+    "id": "lead-december-ai-showdown-2026",
+    "badge": "Front Page Lead",
+    "headline": "Frontier AI Ends 2026 in a Knife Fight as Open Weights Close the Gap",
+    "summary": "Claude Opus 5.6 edges onto the top of agentic benchmarks while GPT-6.3 Astra, Gemini Helium, and sub-$0.10 open-weight challengers squeeze the middle out of the market. Frontier models still hold the crown on hairy autonomous workflows, but open-weight and flash models now handle daily dev work at a fraction of the cost—and without leaving your machine."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "ai-opus-guardrails-hn",
+    "badge": "AI Model",
+    "headline": "Opus 5.6's cautious streak draws lively Christmas Day debate",
+    "summary": "Following Anthropic's December 21 rollout of Claude Opus 5.6, developers noticed the model taking an unusually paranoid tone around rules and guardrails. An Anthropic engineer confirmed the quirk publicly, turning the top-ranked coding model into Hacker News's favorite holiday post-mortem. Even the smartest agent loses flow if it over-indexes on hedging instead of executing clear engineering tasks."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "ai-ny-datacenter-moratorium",
+    "badge": "Policy",
+    "headline": "New York extends its moratorium on large data centers through 2027",
+    "summary": "Governor Kathy Hochul extended New York's pause on new large-scale data center builds until the end of 2027, pitching the move as the nation's toughest energy and grid safeguard. Critics argue the freeze still leaves loopholes as power demand from AI clusters surges nationwide. Power grid politics are quietly becoming the real throttle on frontier AI expansion in the U.S."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "ai-simon-datasette-dbshare",
+    "badge": "Dev Tools",
+    "headline": "Lightweight SQLite tooling shines: dbshare.town and Datasette plugins",
+    "summary": "For its Advent finale, Simon Willison highlighted dbshare.town—publishing SQLite databases over the AT Protocol with zero central hosting—alongside a crisp walkthrough on shipping inline chart plugins with Datasette and Claude Code. Small, local-first tools keep punching far above their weight for personal apps and quick dashboards."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "gpu-memflation-crunch",
+    "badge": "GPU Market",
+    "headline": "GDDR 'memflation' keeps GPU street prices inflated heading into 2027",
+    "summary": "Memory makers shifting wafer capacity toward AI HBM continue to squeeze consumer GDDR6 and GDDR7 supply, keeping graphics cards well above MSRP and dragging desktop AIB shipments down 9.9% quarter-over-quarter. Radeon board partners postponed a December hike, though analysts expect another squeeze early next year. If your current GPU still runs what you play, holding out through early 2027 looks like the sanest upgrade move."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "ps-portal-jailbreak-hardware-mods",
+    "badge": "Hardware Mod",
+    "headline": "PlayStation Portal gets an open-source ESP32-C3 jailbreak—plus a Series S handheld",
+    "summary": "Developer Sy1ens dropped qLiteOut, an open-source hardware-assisted jailbreak giving temporary root access to Sony's PlayStation Portal via an inexpensive ESP32-C3 board. Elsewhere in tinkering, a modder stuffed an Xbox Series S into a 7-inch AMOLED handheld with dual NVMe SSDs. Hobbyist hardware hacking keeps turning locked-down living-room devices into surprisingly capable Linux and homebrew toys."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "scene-voices38-denuvo-lawsuit",
+    "badge": "Scene",
+    "headline": "Denuvo's hunt for 'voices38' stalls as Valve and Reddit push back on privacy",
+    "summary": "Irdeto's federal DMCA lawsuit targeting anonymous Denuvo cracker voices38 hit procedural friction after judges and platforms balked at overly broad subpoenas seeking payment histories and comment logs. The legal heat helped push hypervisor group DenuvOwO to disband, yet voices38 continues drawing heavy discussion across r/CrackWatch. A landmark test of how aggressively DRM vendors can unmask anonymous scene figures—without cracking open broader user privacy."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "lfc-boxing-day-hull-preview",
+    "badge": "Liverpool FC",
+    "headline": "Iraola takes a 22-2 Boxing Day record to Hull—with a makeshift back line",
+    "summary": "Liverpool travel to Hull City tomorrow (11:30 AM CRC) facing a real center-back headache: captain Virgil van Dijk missed sessions with a knee doubt, Ronald Araújo is suspended after five yellows, and Ryan Gravenberch won't return from his heel issue until January. On the bright side, Andoni Iraola carries an absurd 22-2 record on Boxing Day into the fixture. Surviving the festive stretch with a patched defense will set the tone ahead of January's transfer and pre-contract window."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "epl-transfers-richarlison-vinicius",
+    "badge": "Premier League",
+    "headline": "Richarlison agrees £10m Spurs exit as January gossip revs up early",
+    "summary": "Tottenham forward Richarlison is set to leave for Trabzonspor in a £10m deal when the window opens on January 1. Meanwhile, Friday's European gossip column has Arsenal eyeing another swing at Vinicius Jr and Liverpool keeping tabs on expiring 2027 contracts before foreign clubs can open talks. Expect early January maneuvering as squads patch winter injuries and test contract leverage."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "ufc-2027-opening-slate",
+    "badge": "UFC / MMA",
+    "headline": "UFC resets for 2027 after Lopes' 58-second BMF shock at UFC 335",
+    "summary": "Still echoing off Diego Lopes' blistering 58-second TKO of Charles Oliveira and Alex Pereira's knockout of Sergei Pavlovich, the UFC turns straight into a stacked January slate: Yair Rodriguez vs. Steve Garcia headlines Dallas (Jan 16), followed by UFC 336 in Toronto (Joshua Van vs. Manel Kape, Jan 30) and Strickland vs. Imavov 2 in February. Featherweight and middleweight title pictures are both wide open heading into the promotion's Paramount+ era."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "geo-ukraine-finland-nato",
+    "badge": "Europe",
+    "headline": "Kyiv hit by missiles as Christmas truce expires; NATO bolsters eastern flank",
+    "summary": "Russia rejected calls to extend a brief holiday ceasefire and launched fresh missile strikes on Kyiv Friday night, prompting shelter alerts across the capital. Separately, NATO pledged to reinforce eastern air defenses after Finland intercepted what it assessed to be a Russian cruise missile in its airspace. Any illusion of a lasting holiday pause evaporated within hours, putting NATO air-defense readiness back at center stage."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "geo-us-china-chips",
+    "badge": "Tech & Trade",
+    "headline": "Beijing warns of global economic fallout over tougher U.S. AI chip law",
+    "summary": "China threatened steep retaliation over proposed U.S. legislation tightening restrictions on advanced AI semiconductor exports—legislation President Trump himself acknowledged could ignite a broader trade war. Both governments remain balanced on a fragile, temporary trade truce. Silicon export rules are directly tied to consumer hardware supply chains, GPU pricing, and open-weight AI competition."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "geo-us-cuba-tensions",
+    "badge": "Americas",
+    "headline": "Rising Washington-Havana tension rattles U.S. foreign-policy debate",
+    "summary": "Escalating economic sanctions and fresh warnings of potential military action from the White House have pushed U.S.-Cuba tensions to their sharpest point in years, sparking rare pushback from anti-interventionist voices inside the president's own coalition. Any abrupt escalation in the Caribbean would ripple rapidly across regional diplomacy, migration, and trade in Latin America."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-clorotalonil-agua-conaflu",
+    "badge": "Agua y Salud",
+    "headline": "CONAFLU exige frenar la reautorización del clorotalonil y alerta por agua potable",
+    "summary": "La confederación de acueductos comunales (CONAFLU) pidió dejar sin efecto el decreto que permite el uso temporal del plaguicida clorotalonil en ocho cantones bananeros. Organizaciones como UNARCAR advierten que la medida no resuelve la crisis agrícola y eleva el riesgo de contaminación del agua para consumo humano. El debate vuelve a chocar la presión del sector exportador bananero con la protección directa de las nacientes comunales."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-coopesantos-proteccion-agua",
+    "badge": "Ambiente",
+    "headline": "Coopesantos convierte 10 hectáreas de cafetal en bosque para proteger agua en Acosta y Mora",
+    "summary": "La cooperativa destinó diez hectáreas que pasarán a regeneración con especies nativas bajo la administración de la ASADA de Palmichal. El proyecto busca asegurar el abastecimiento hídrico de unos 9.000 habitantes de ambos cantones. Una buena noticia concreta en medio de la presión climática y de desarrollo urbano que enfrenta el sur del GAM."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-cidh-medidas-cautelares",
+    "badge": "Derechos Humanos",
+    "headline": "CIDH otorga medidas cautelares a favor de niña costarricense en Nicaragua",
+    "summary": "La Comisión Interamericana de Derechos Humanos fijó un plazo de 15 días para que el Estado nicaragüense informe sobre las acciones ejecutadas para localizar y proteger a una menor de nacionalidad costarricense. El caso mantiene en alerta a las autoridades y defensores de derechos de la niñez. Eleva la presión diplomática e internacional en un contexto de relación bilateral sumamente delicado."
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-linux-amd-patch",
+    "badge": "Linux",
+    "headline": "Meta and Intel engineers teamed up to delete 67 lines in Linux 7.5—giving older AMD CPUs a tidy little speedup.",
+    "summary": "TechPowerUp"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-minisforum-ai6000",
+    "badge": "Hardware",
+    "headline": "MINISFORUM teased a single-slot AI 6000 accelerator packing 96GB of memory aimed straight at local-LLM builders.",
+    "summary": "VideoCardz"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-anbernic-nand",
+    "badge": "Handhelds",
+    "headline": "ANBERNIC and MANGMI buyers report up to 60% NAND wear on supposedly new handhelds, sparking recycled-chip scrutiny.",
+    "summary": "VideoCardz"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-wikipedia-annas",
+    "badge": "Scene",
+    "headline": "Hijacked Wikipedia accounts pushed fake Anna's Archive links across 28 articles before Wikimedia locked them down.",
+    "summary": "TorrentFreak"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-vvd-kop",
+    "badge": "Liverpool",
+    "headline": "Virgil van Dijk told supporters he '100% guarantees' he'll stand on The Kop—a nice festive sweetener amid contract talk.",
+    "summary": "This Is Anfield"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-thermalright-lcd",
+    "badge": "PC Build",
+    "headline": "Thermalright slapped a 4.58-inch LCD screen onto a $59.90 GPU anti-sag bracket, because apparently nothing is safe from telemetry.",
+    "summary": "VideoCardz"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-cr-harvard-mun",
+    "badge": "Costa Rica",
+    "headline": "Cuatro estudiantes de colegios públicos y privados de Costa Rica representaron al país en el Harvard Online Model UN.",
+    "summary": "Delfino.cr"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-yemen-hormuz",
+    "badge": "World",
+    "headline": "An air strike hit a vessel at Yemen's Ras Isa fuel port while Iran claimed mines set two tankers ablaze near the Strait of Hormuz.",
+    "summary": "Al Jazeera"
+  },
+  {
+    "date": "2026-12-25",
+    "edition_number": 1,
+    "section": "deep-dive",
+    "section_title": "Deep Dive",
+    "id": "dd-quanta-math-2026",
+    "badge": "Quanta Magazine",
+    "headline": "The Year Mathematics Changed Forever",
+    "summary": "Forget another hype thread about chatbots writing marketing copy—2026 was the year AI-assisted reasoning models started knocking over decades-old math conjectures. Quanta's crisp year-end dispatch captures why mathematicians are split between exhilaration and whiplash."
+  }
+]

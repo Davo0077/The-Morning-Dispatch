@@ -1,0 +1,61 @@
+{
+  "masthead": "The Morning Dispatch",
+  "edition_prefix": "Vol. I",
+  "timezone": "America/Costa_Rica",
+  "weather": {
+    "city": "San José / GAM",
+    "latitude": 9.9281,
+    "longitude": -84.0907
+  },
+  "voice": "Sharp & Conversational Insider — smart, concise, zero-fluff journalism with dry wit where fitting",
+  "target_reading_minutes": 8,
+  "sections": [
+    {
+      "id": "ai-tech",
+      "title": "AI & Tech",
+      "short_title": "AI & Tech",
+      "lang": "en",
+      "focus": "New AI models, benchmarks, releases, developer tooling, and standout practical uses."
+    },
+    {
+      "id": "pc-gaming-scene",
+      "title": "PC Hardware, Gaming & Scene",
+      "short_title": "PC & Scene",
+      "lang": "en",
+      "focus": "GPU market, PC hardware releases/reviews/leaks, PC gaming, game decompilations (r/decomps), and DRM/Denuvo/warez scene news & drama (strictly journalism and community commentary — never piracy download links)."
+    },
+    {
+      "id": "sports",
+      "title": "Sports: Football & MMA",
+      "short_title": "Sports",
+      "lang": "en",
+      "focus": "Dedicated Liverpool FC spotlight (press conferences, transfers, club news, results and fixtures), Premier League & Champions League / top European teams, plus UFC/MMA (matchups, upcoming events, interviews, results)."
+    },
+    {
+      "id": "geopolitics",
+      "title": "World & Geopolitics",
+      "short_title": "Geopolitics",
+      "lang": "en",
+      "focus": "Major international affairs, diplomacy, trade, conflict, and geopolitical shifts."
+    },
+    {
+      "id": "costa-rica",
+      "title": "Costa Rica",
+      "short_title": "Costa Rica",
+      "lang": "es",
+      "focus": "Noticias nacionales y locales de Costa Rica redactadas en español claro, directo y sin relleno."
+    }
+  ],
+  "widgets": {
+    "liverpool": true,
+    "ufc": true,
+    "scene_decomp_watch": true
+  },
+  "mute_topics": [
+    "crypto price hype",
+    "celebrity gossip",
+    "generic listicles",
+    "unverified tabloid clickbait"
+  ],
+  "tuning_notes": []
+}
