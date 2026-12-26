@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -60,6 +61,61 @@ function parseArgs(argv) {
   return { dryRun, force, date };
 }
 
+export function parseAgentApiBat(content = "") {
+  for (const rawLine of content.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith("@") || /^rem\b/i.test(line)) continue;
+    const match = line.match(/^"([^"]+\.exe)"(?:\s+([a-zA-Z0-9_-]+))?(?:\s+%\*)?\s*$/i);
+    if (match) {
+      return {
+        cmd: match[1],
+        prefixArgs: match[2] ? [match[2]] : [],
+      };
+    }
+  }
+  return null;
+}
+
+export function resolveAgentApiCommand({
+  platform = process.platform,
+  envPath = process.env.PATH || "",
+  homeDir = os.homedir(),
+} = {}) {
+  if (platform !== "win32") {
+    return { cmd: "agentapi", prefixArgs: [] };
+  }
+
+  const dirs = envPath
+    .split(";")
+    .map((d) => d.trim().replace(/^"|"$/g, ""))
+    .filter(Boolean);
+  const fallbackDir = path.join(homeDir, ".gemini", "antigravity", "bin");
+  if (!dirs.some((d) => d.toLowerCase() === fallbackDir.toLowerCase())) {
+    dirs.push(fallbackDir);
+  }
+
+  for (const dir of dirs) {
+    const exePath = path.join(dir, "agentapi.exe");
+    if (fs.existsSync(exePath)) {
+      return { cmd: exePath, prefixArgs: [] };
+    }
+  }
+
+  for (const dir of dirs) {
+    const batPath = path.join(dir, "agentapi.bat");
+    if (fs.existsSync(batPath)) {
+      const content = fs.readFileSync(batPath, "utf8");
+      const parsed = parseAgentApiBat(content);
+      if (parsed) {
+        return parsed;
+      }
+      return { cmd: "cmd.exe", prefixArgs: ["/d", "/s", "/c", batPath] };
+    }
+  }
+
+  return { cmd: "agentapi", prefixArgs: [] };
+}
+
 function main() {
   const { dryRun, force, date: requestedDate } = parseArgs(process.argv.slice(2));
   const dateStr = requestedDate || getCostaRicaDate();
@@ -72,8 +128,11 @@ function main() {
     return;
   }
 
+  const { cmd, prefixArgs } = resolveAgentApiCommand();
   if (dryRun) {
-    console.log(`[gate] DRY RUN: would invoke agentapi new-conversation for ${dateStr} (${decision.reason}).`);
+    console.log(
+      `[gate] DRY RUN: would invoke "${cmd}" ${JSON.stringify([...prefixArgs, "new-conversation", "--", "<prompt>"])} for ${dateStr} (${decision.reason}).`
+    );
     return;
   }
 
@@ -82,8 +141,8 @@ function main() {
   fs.writeFileSync(cooldownPath, String(Date.now()), "utf8");
 
   try {
-    console.log(`[gate] ${dateStr}: triggering daily edition (${decision.reason}).`);
-    execFileSync("agentapi", ["new-conversation", "--", DEFAULT_PROMPT], {
+    console.log(`[gate] ${dateStr}: triggering daily edition (${decision.reason}) via "${cmd}".`);
+    execFileSync(cmd, [...prefixArgs, "new-conversation", "--", DEFAULT_PROMPT], {
       cwd: ROOT_DIR,
       stdio: "inherit",
       env: process.env,

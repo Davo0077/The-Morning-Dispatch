@@ -6,7 +6,11 @@ import path from "node:path";
 import { parseFeedXml } from "../scripts/fetch_feeds.mjs";
 import { validateEdition } from "../scripts/validate_edition.mjs";
 import { buildSite } from "../scripts/build_site.mjs";
-import { shouldTriggerEdition } from "../scripts/check_edition_needed.mjs";
+import {
+  shouldTriggerEdition,
+  parseAgentApiBat,
+  resolveAgentApiCommand,
+} from "../scripts/check_edition_needed.mjs";
 
 function makeValidEdition(overrides = {}) {
   return {
@@ -373,4 +377,31 @@ test("shouldTriggerEdition enforces edition existence and cooldown window", () =
   });
 
   fs.rmSync(tmpRoot, { recursive: true, force: true });
+});
+
+test("parseAgentApiBat extracts executable and subcommand from Windows shim", () => {
+  const bat = '@echo off\r\n"C:\\Users\\Test\\AppData\\Local\\Programs\\antigravity\\resources\\bin\\language_server.exe" agentapi %*\r\n';
+  assert.deepEqual(parseAgentApiBat(bat), {
+    cmd: "C:\\Users\\Test\\AppData\\Local\\Programs\\antigravity\\resources\\bin\\language_server.exe",
+    prefixArgs: ["agentapi"],
+  });
+  assert.equal(parseAgentApiBat("@echo off\r\necho hello\r\n"), null);
+});
+
+test("resolveAgentApiCommand finds and parses agentapi.bat on Windows", () => {
+  const tmpBin = fs.mkdtempSync(path.join(os.tmpdir(), "dispatch-bin-"));
+  const batContent = '@echo off\n"C:\\Mock\\language_server.exe" agentapi %*\n';
+  fs.writeFileSync(path.join(tmpBin, "agentapi.bat"), batContent, "utf8");
+
+  assert.deepEqual(
+    resolveAgentApiCommand({ platform: "win32", envPath: tmpBin, homeDir: tmpBin }),
+    { cmd: "C:\\Mock\\language_server.exe", prefixArgs: ["agentapi"] }
+  );
+
+  assert.deepEqual(
+    resolveAgentApiCommand({ platform: "linux", envPath: tmpBin, homeDir: tmpBin }),
+    { cmd: "agentapi", prefixArgs: [] }
+  );
+
+  fs.rmSync(tmpBin, { recursive: true, force: true });
 });
