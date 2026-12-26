@@ -37,6 +37,22 @@ export function buildSite({
     fs.copyFileSync(srcFile, path.join(docsDir, asset));
   }
 
+  // Copy optional favicon & static assets (preserving docs/assets/heroes/)
+  const faviconSrc = path.join(srcDir, "favicon.svg");
+  if (fs.existsSync(faviconSrc)) {
+    fs.copyFileSync(faviconSrc, path.join(docsDir, "favicon.svg"));
+  }
+  const srcAssetsDir = path.join(srcDir, "assets");
+  if (fs.existsSync(srcAssetsDir)) {
+    const outAssetsDir = path.join(docsDir, "assets");
+    fs.mkdirSync(outAssetsDir, { recursive: true });
+    for (const entry of fs.readdirSync(srcAssetsDir, { withFileTypes: true })) {
+      if (entry.isFile()) {
+        fs.copyFileSync(path.join(srcAssetsDir, entry.name), path.join(outAssetsDir, entry.name));
+      }
+    }
+  }
+
   // Load and validate all editions
   const files = fs
     .readdirSync(editionsDir)
