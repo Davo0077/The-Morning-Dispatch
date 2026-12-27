@@ -22,7 +22,7 @@
       "title": "PC Hardware, Gaming & Scene",
       "short_title": "PC & Scene",
       "lang": "en",
-      "focus": "GPU market, PC hardware releases/reviews/leaks, PC gaming, game decompilations (r/decomps), and DRM/Denuvo/warez scene news & drama (strictly journalism and community commentary — never piracy download links)."
+      "focus": "Concrete Denuvo/DRM crack releases, major patch/DLC cracks (e.g., voices38), bypass/hypervisor breakthroughs, and r/CrackWatch / r/PiratedGames scene news & drama (strictly editorial commentary — never piracy download links; deprioritize movie/IPTV legal briefs unless major). Major r/decomps breakthroughs & milestones (e.g., full C++ decompilations like Fallout 4 / f4decomp.com), static PC recompilations & native console-to-PC port releases (e.g., Hookshot, N64Recomp, XenonRecomp, notable forks/updates), plus standout emulation & console jailbreak/homebrew releases. High-signal PC hardware & gaming only (major GPU/CPU/handheld launches, architecture/driver shifts, standout hardware mods — skip year-end award lists, affiliate deals, sponsored PR, obscure industrial boards, and opinion fluff)."
     },
     {
       "id": "sports",
@@ -57,5 +57,9 @@
     "generic listicles",
     "unverified tabloid clickbait"
   ],
-  "tuning_notes": []
+  "tuning_notes": [
+    "PC & Scene: Prioritize concrete Denuvo/DRM crack drops and version/DLC cracks (e.g., voices38 cracking Crimson Desert 2.0, hypervisor/traditional bypasses on r/CrackWatch and r/PiratedGames) over generic TorrentFreak movie/IPTV legal news. Keep strict no-piracy-download-links guardrail.",
+    "PC & Scene: Prioritize major game decompilation milestones (e.g., r/decomps posts like 'Huge Fallout 4 News' / f4decomp.com), static PC recompilation & native port releases (e.g., Hookshot and forks, N64Recomp, XenonRecomp), and notable emulation/console homebrew milestones.",
+    "PC & Scene: Cut hardware filler (affiliate deals, generic award roundups, sponsored press releases, obscure industrial motherboards, and op-ed fluff) so scene releases, decomps, and recomp ports earn full stories instead of being skipped or buried in a single widget line."
+  ]
 }

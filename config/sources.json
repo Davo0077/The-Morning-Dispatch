@@ -121,9 +121,11 @@
       "open weight LLM release r/LocalLLaMA news"
     ],
     "pc-gaming-scene": [
-      "GPU market news NVIDIA AMD Intel graphics card releases",
-      "site:reddit.com/r/decomps game decompilation release progress",
-      "Denuvo CrackWatch voices38 scene news DRM"
+      "site:reddit.com/r/CrackWatch OR site:reddit.com/r/PiratedGames Denuvo crack release voices38 bypass",
+      "site:reddit.com/r/decomps release OR milestone OR news OR \"PC port\" OR recomp",
+      "static recompilation PC port release OR Hookshot OR N64Recomp OR XenonRecomp OR emulation milestone",
+      "Denuvo cracked new release hypervisor bypass PC gaming scene",
+      "GPU market NVIDIA AMD Intel graphics card major hardware release leak"
     ],
     "sports": [
       "Liverpool FC latest news press conference transfers fixture result",

@@ -1,0 +1,553 @@
+{
+  "edition_number": 3,
+  "date": "2026-12-27",
+  "display_date": "Sunday, December 27, 2026",
+  "masthead_note": "Issue No. 3 — Sunday broadsheet: Beirut's fragile truce tested, DeepMind draws a line on code-breaking, and Halo 2 rebuilt byte-for-byte.",
+  "reading_time_minutes": 9,
+  "weather": {
+    "city": "San José / GAM",
+    "temp_c": 26,
+    "high_c": 27,
+    "low_c": 18,
+    "precip_prob": 8,
+    "condition": "Mainly clear",
+    "summary_es": "Mayormente despejado · Máx 27° / Mín 18° · Lluvia 8%"
+  },
+  "lead": {
+    "id": "lead-beirut-hezbollah-commander-funeral",
+    "section": "geopolitics",
+    "badge": "Front Page Lead",
+    "headline": "Crowds Rally in Beirut for Hezbollah Commander Killed in First Major Strike Under Israeli PM Eisenkot",
+    "dek": "Tens of thousands marched south of Beirut after an Israeli airstrike killed Hezbollah's top military commander—the closest strike to the capital since June's ceasefire and a sharp test for Israel's new leadership.",
+    "body_paragraphs": [
+      "Tens of thousands of Hezbollah supporters packed southern Beirut on Sunday for the funeral of the group's top military commander and chief of staff, Mohammed Ali Sharaf, killed in an Israeli airstrike on an apartment building in the Dohet al-Hoss area of Mount Lebanon. The strike is the most consequential Israeli attack on Hezbollah since Gadi Eisenkot took office as prime minister on December 10, 2026, and the closest targeted hit to Beirut since June's U.S.-brokered ceasefire took hold.",
+      "Tensions spilled directly into the capital's transit arteries before the procession began: street protests amid the fiercest showdown between Hezbollah and Lebanon's central government in years briefly halted operations at Beirut's international airport before flights resumed. Lebanese President Joseph Aoun condemned the strike as a \"dangerous escalation,\" underscoring how thin the margin remains between contained friction and another open cross-border campaign.",
+      "For Eisenkot's weeks-old government, the operation signals a willingness to strike senior command figures deep inside Lebanon despite the political cost in Washington and Beirut. For Hezbollah and Lebanon's fragile state institutions, the immediate question is whether Sunday's funeral crowds mark the end of the mourning—or the opening act of retaliation."
+    ],
+    "why_it_matters": "A high-profile assassination just south of Beirut tests both Lebanon's fragile domestic truce and the new Israeli government's appetite for wider regional escalation.",
+    "takeaway_tier": "high",
+    "hero_image": {
+      "src": "assets/heroes/2026-12-27.jpg",
+      "alt": "Editorial woodcut engraving of a coastal Mediterranean skyline with cedar silhouettes beneath tense crimson geometric horizon lines on warm cream newsprint.",
+      "caption": "Illustration · The Morning Dispatch"
+    },
+    "sources": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "BBC World (Beirut Flights)",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+      }
+    ]
+  },
+  "widgets": {
+    "liverpool": {
+      "title": "Liverpool FC",
+      "last_result": "Hull City 1–1 Liverpool (Dec. 26 · Mac Allister 45+1', Egan 60')",
+      "next_fixture": "at Aston Villa · Premier League · Wed. Dec. 30, 2:15 PM CRC",
+      "pulse": "Iraola fumes over the Gomez injury-law equalizer while Alisson backs Isak through a seven-game league goal drought; Van Dijk stays doubtful ahead of Villa."
+    },
+    "ufc": {
+      "title": "UFC / MMA Radar",
+      "next_event": "UFC Fight Night: Rodriguez vs. Garcia · Jan. 16, 2027 (Dallas)",
+      "main_event": "Yair Rodriguez vs. Steve Garcia",
+      "notes": "Gaethje shuts down an immediate Topuria rematch after UFC.com crowns their bout 2026 Fight of the Year; Curtis Blaydes vs. Tyrell Fortune added to Jan. 23."
+    },
+    "scene_decomp_watch": {
+      "title": "Decomp & Scene Watch",
+      "decomp_highlight": "Rockstar Games Presents Table Tennis (Xbox 360) hit 100% function coverage in tt-decomp (~85% formally proven equivalent), adding native macOS/Metal builds and self-hosted tt-server online play.",
+      "scene_highlight": "voices38 cracked Crimson Desert Enhanced (v2.07.01) and Denuvo Secure DLC natively without a hypervisor; EZTV was hit by a Windows-malware hijack following compromises at Vimm's Lair and Ziperto."
+    }
+  },
+  "sections": [
+    {
+      "id": "ai-tech",
+      "title": "AI & Tech",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "ai-deepmind-cryptanalysis-safeguards",
+          "badge": "AI Security",
+          "headline": "Google DeepMind draws a hard line on AI code-breaking with dedicated Gemini safeguards",
+          "summary": "In a post climbing Hacker News today, Google DeepMind announced targeted cryptanalysis safeguards and an updated Generative AI Prohibited Use Policy—rolling out starting with its Carbon and Neon models—that bar users from weakening widely deployed encryption or narrowing complexity-class gaps against real-world systems. DeepMind framed the move around joint NSA, CISA, and ONCD advisories urging a faster shift to post-quantum cryptography. Crucially, the lab says general math, formal proof verification, textbook cryptanalysis, and defensive post-quantum migration remain explicitly allowed.",
+          "why_it_matters": "Frontier labs are moving past blunt refusal filters toward surgical cryptographic guardrails as reasoning models approach research-grade math.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2026-12-27-ai-tech.jpg",
+            "alt": "Editorial woodcut engraving of an intricate mechanical cipher wheel and padlock crossed by fine crimson geometric keylines on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "label": "Unite.AI",
+              "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+            }
+          ]
+        },
+        {
+          "id": "ai-sha512-collision-attacks",
+          "badge": "Cryptography",
+          "headline": "Tsinghua researchers push practical SHA-512 collisions to 38 steps—production hashes still safe",
+          "summary": "A newly posted IACR preprint from Sitong Yuan and Hongbo Yu at Tsinghua University advances round-reduced cryptanalysis of SHA-512, delivering concrete colliding message pairs at both 37 and 38 steps (up from the previous practical ceiling of 36). Using SAT-guided characteristic search and cache-grouped window-bitmap matching, they hit 38 steps in 2^53.58 compressions and 7.06 GiB of RAM while cutting the 39-step theoretical bound to 2^93.01. Full production SHA-512 runs 80 steps, leaving a comfortable 42-step safety margin.",
+          "why_it_matters": "Even with real-world hashes untouched, automated SAT-guided search keeps steadily chipping away at legacy cryptographic margins.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "IACR ePrint 2026/3595",
+              "url": "https://eprint.iacr.org/2026/3595"
+            },
+            {
+              "label": "MLQ.ai",
+              "url": "https://mlq.ai/news/tsinghua-researchers-achieve-first-practical-37-and-38-step-collision-attacks-on-sha-512/"
+            }
+          ]
+        },
+        {
+          "id": "ai-nvidia-euv-capacity-share",
+          "badge": "Silicon",
+          "headline": "Nvidia's AI chips now eat 6–9% of global EUV lithography capacity, up from ~1% in 2023",
+          "summary": "New analysis from Epoch AI quantifies how aggressively AI accelerators have crowded leading-edge fabs: manufacturing Nvidia's flagship AI silicon now consumes an estimated 6% to 9% of the entire world's extreme ultraviolet (EUV) lithography capacity. That represents a six-to-ninefold jump from roughly 1% just three years ago—meaning one company's data-center roadmap is absorbing a meaningful chunk of the scarcest bottleneck in semiconductor manufacturing.",
+          "why_it_matters": "EUV capacity expands on a multi-year clock; Nvidia's share explains why leading-node wafer allocation dictates pricing and supply across all chip tiers heading into 2027.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Epoch AI",
+              "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+            },
+            {
+              "label": "MLQ.ai",
+              "url": "https://mlq.ai/news/nvidia-ai-chips-consume-6-to-9-of-global-euv-lithography-capacity-epoch-ai-finds/"
+            }
+          ]
+        },
+        {
+          "id": "ai-ling-33-flash-open-weight",
+          "badge": "Open Weight",
+          "headline": "Ant Group drops MIT-licensed Ling-3.3-flash (560B MoE, 1M context) and Ling-Harness agent",
+          "summary": "While Western labs wind down for the holidays, Ant Group's inclusionAI shipped an open-weight holiday release on December 26: Ling-3.3-flash, a native multimodal Mixture-of-Experts model with 560 billion total parameters (25 billion active per token), text/image/video ingestion, a 1-million-token context window, and an MIT license. Alongside the weights, the team open-sourced Ling-Harness, a terminal coding agent framework engineered to keep autonomous, multi-hour runs stable without drifting off-task.",
+          "why_it_matters": "Permissively licensed multimodal MoEs paired with long-horizon terminal harnesses keep narrowing the gap between self-hosted stacks and closed flagship APIs.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "AF.net",
+              "url": "https://af.net/realtime/ai-model-releases-december-2026/"
+            },
+            {
+              "label": "Hermes AI",
+              "url": "https://hermes-ai.net/news/inclusionai-opens-ling-harness-to-keep-coding-agents-stable-for-hours/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-gaming-scene",
+      "title": "PC Hardware, Gaming & Scene",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "halo-2-retail-xbox-full-decompilation",
+          "badge": "Decomps",
+          "headline": "Halo 2 retail Xbox hits 100% byte-for-byte decompilation with native builds across four platforms",
+          "summary": "On December 24, the retail Xbox Halo 2 (2004) decompilation project achieved a 100% byte-for-byte match across all 11,326 original game functions plus all 1,436 functions in its integrated Havok physics library. The reconstructed C/C++ codebase compiles back to the exact bytes of the original retail disc. Early emulator-free native test builds are already running on Windows, macOS (Apple Silicon), Linux, and Android for players supplying their own legal game assets.",
+          "why_it_matters": "A byte-exact match of a flagship sixth-generation console FPS clears the way for native preservation, modern input support, and cross-platform ports free of emulation overhead.",
+          "takeaway_tier": "standard",
+          "image": {
+            "src": "assets/sections/2026-12-27-pc-gaming-scene.jpg",
+            "alt": "Editorial woodcut engraving of an angular tactical helmet visor surrounded by crosshatched circuit traces and crimson geometric vector lines on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "GitHub (halo2-decompiled)",
+              "url": "https://github.com/kirklandsig/halo2-decompiled"
+            },
+            {
+              "label": "Reddit (r/halo)",
+              "url": "https://www.reddit.com/r/halo/comments/1ysbyh6/the_halo_2_decompilation_achieved_a_100_function/"
+            }
+          ]
+        },
+        {
+          "id": "voices38-crimson-desert-enhanced-denuvo-dlc",
+          "badge": "Scene · DRM",
+          "headline": "voices38 cracks Crimson Desert Enhanced (v2.07.01) and Denuvo Secure DLC without a hypervisor",
+          "summary": "Independent cracker voices38 released a native crack for Crimson Desert Enhanced (December 2026 patch 2.07.01), bundling the Charting the Unknown expansion along with Deluxe, Ultimate, and pre-order content. In release notes, voices38 said the release reverse-engineers Denuvo Secure DLC protecting post-launch expansions. Unlike 2026's wave of Ring -1 hypervisor bypasses, the crack runs natively without requiring users to weaken Windows security features.",
+          "why_it_matters": "Breaking Denuvo Secure DLC natively—without risky system-level virtualization tweaks—shows traditional reverse-engineering remains viable even as Denuvo hardens against hypervisor workarounds.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "VGTimes",
+              "url": "https://vgtimes.com/gaming-news/178757-crimson-desert-enhanced-and-its-dlc-reportedly-cracked-by-voices38.html"
+            },
+            {
+              "label": "PCMRace",
+              "url": "https://www.pcmrace.com/2026/12/26/crimson-desert-charting-voices38-crack/"
+            }
+          ]
+        },
+        {
+          "id": "gtx-1080-ti-doom-dark-ages-doompascal",
+          "badge": "Hardware Mod",
+          "headline": "GTX 1080 Ti runs DOOM: The Dark Ages at 64 FPS via DoomPascal compatibility layer",
+          "summary": "Developer MrKrut0y released DoomPascal, an experimental open-source Vulkan proxy and SPIR-V shader translator bringing unofficial Pascal GPU support to DOOM: The Dark Ages. By bypassing id Tech 8's mandatory hardware ray-tracing check, translating FP16 operations to FP32, and returning 'miss' responses for inline ray queries, a GTX 1080 Ti paired with a Ryzen 5 5600 averaged 64 FPS at native 1080p on the Handheld PC preset—at the cost of broken reflections, missing shadows, and menu flicker.",
+          "why_it_matters": "Community shader translation layers are extending the life of beloved non-RT GPUs even as modern AAA engines lock out legacy silicon at launch.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "VideoCardz",
+              "url": "https://videocardz.com/newz/geforce-gtx-1080-ti-runs-doom-the-dark-ages-at-64-fps-despite-not-meeting-minimum-requirements"
+            }
+          ]
+        },
+        {
+          "id": "steam-deck-2026-sales-drop-76",
+          "badge": "PC Hardware",
+          "headline": "Steam Deck sales reportedly fell 76% in 2026 amid memory shortages and price hikes",
+          "summary": "A year-end analysis from Boiling Steam estimates Valve sold roughly 270,000 Steam Deck units in 2026 through December 8, down from an estimated 1.13 million in 2025—a 76% slide. The drop followed early-year component shortages that emptied regional stock and May price hikes that pushed the 512GB OLED from $549 to $789 and the 1TB model from $649 to $949. Because Valve does not publish hardware sales figures, the estimates are derived from weekly Steam top-seller chart rankings.",
+          "why_it_matters": "Even the category-defining PC handheld isn't insulated from 2026's memory-cost crunch and steep retail repricing.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "VideoCardz",
+              "url": "https://videocardz.com/newz/steam-deck-sales-reportedly-fell-by-76-in-2026-amid-price-hikes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports: Football & MMA",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "liverpool-hull-fallout-isak-drought",
+          "badge": "Liverpool FC",
+          "headline": "Gomez injury-law farce mars Hull draw as Alisson rallies squad behind goalless Isak",
+          "summary": "Liverpool's Boxing Day trip to the MKM Stadium ended in a frustrating 1–1 draw after Hull City's John Egan canceled out Alexis Mac Allister's first-half stoppage-time header (45+1', assisted by Dominik Szoboszlai). The 60th-minute equalizer arrived while Joe Gomez was sidelined off the pitch under the Premier League's mandatory treatment law, prompting Match of the Day pundits Wayne Rooney and Glenn Murray to question why Liverpool were forced down to 10 men. Scrutiny also sharpened on record signing Alexander Isak—now seven league games without a goal after firing seven shots and hitting the crossbar—with Alisson Becker urging the squad to give him better service.",
+          "why_it_matters": "Dropped points via a controversial rule quirk and a cold center-forward turn Wednesday's trip to Aston Villa into an immediate test of Liverpool's top-four nerve.",
+          "takeaway_tier": "standard",
+          "image": {
+            "src": "assets/sections/2026-12-27-sports.jpg",
+            "alt": "Editorial woodcut engraving of a classic stitched football and stadium floodlight over pitch lines accented with crimson tactical arrows on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "BBC Sport Football (MOTD)",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "This Is Anfield",
+              "url": "https://www.thisisanfield.com/2026/12/alisson-alexander-isak-needs-help-verdict-drought/"
+            }
+          ]
+        },
+        {
+          "id": "pl-city-donnarumma-chelsea-coventry",
+          "badge": "Premier League",
+          "headline": "Doku bails out Donnarumma at St James' Park while João Pedro hat-trick lifts Chelsea",
+          "summary": "Manchester City escaped Newcastle with a 2–1 Boxing Day win behind goals from Erling Haaland and Jérémy Doku, though another costly error from goalkeeper Gianluigi Donnarumma gifted Jacob Murphy an equalizer—prompting Wayne Rooney and Glenn Murray on Match of the Day to urge City to drop the Italian. Sunday's early fixture saw Chelsea defeat Frank Lampard's Coventry City 3–1 away via a João Pedro hat-trick (7', 56', 62') before the forward limped off injured; Crystal Palace vs. Arsenal closes Sunday's slate at 1:00 PM CRC.",
+          "why_it_matters": "City are grinding out festive points despite shaky goalkeeping, while Chelsea's clinical away win comes with an anxious wait on João Pedro's fitness.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "BBC Sport Football (Donnarumma)",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+            },
+            {
+              "label": "beIN Sports",
+              "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/all-goals-coventry-vs-chelsea-premier-league-2026-12-27"
+            }
+          ]
+        },
+        {
+          "id": "liverpool-january-balde-vandijk-gakpo",
+          "badge": "Transfers",
+          "headline": "Liverpool hold Alejandro Balde talks as Van Dijk uncertainty shapes January shortlist",
+          "summary": "With the January window opening in five days, Liverpool are exploring defensive reinforcements—including initial talks with agent Jorge Mendes over Barcelona left-back Alejandro Balde, a profile admired by manager Andoni Iraola—even as Hansi Flick and Joan Laporta move to block any mid-season departure. At center-back, Liverpool are tracking market targets amid contract uncertainty around injured captain Virgil van Dijk (sidelined with a knee issue since December 5), while Anfield executives weigh their stance on Cody Gakpo amid fresh Tottenham links.",
+          "why_it_matters": "Defensive injuries and unresolved contract talks mean January won't just be opportunistic browsing for Iraola's back line.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "This Is Anfield (Balde Talks)",
+              "url": "https://www.thisisanfield.com/2026/12/liverpool-hold-alejandro-balde-talks-iraola/"
+            },
+            {
+              "label": "This Is Anfield (Van Dijk & CBs)",
+              "url": "https://www.thisisanfield.com/2026/12/liverpool-monitoring-centre-backs-virgil-van-dijk/"
+            },
+            {
+              "label": "This Is Anfield (Gakpo)",
+              "url": "https://www.thisisanfield.com/2026/12/cody-gakpo-sale-stance-liverpool-january-transfer-window/"
+            }
+          ]
+        },
+        {
+          "id": "ufc-gaethje-shuts-down-topuria-rematch",
+          "badge": "UFC / MMA",
+          "headline": "Gaethje shuts down immediate Topuria rematch as UFC crowns White House war 2026 Fight of the Year",
+          "summary": "Just as UFC.com named June's lightweight unification clash between Justin Gaethje and Ilia Topuria its 2026 Fight of the Year, the champion and his camp flatly ruled out an immediate sequel. After Topuria—who took a fourth-round corner stoppage in his first pro defeat—floated a rematch or a bout with Paddy Pimblett, Gaethje and manager Ali Abdelaziz insisted there is \"no chance\" of running it back yet, arguing Topuria is undersized for 155 pounds. Pundits including Joe Rogan and Daniel Cormier remain split on whether Topuria should drop back to featherweight for his 2027 return.",
+          "why_it_matters": "With Gaethje eyeing fresh lightweight contenders like Arman Tsarukyan, Topuria's next weight-class call will reshape two marquee UFC divisions in 2027.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "MMA News",
+              "url": "https://www.mmanews.com/article/justin-gaethje-says-ilia-topuria-has-no-chance-immediate"
+            },
+            {
+              "label": "Sports Illustrated",
+              "url": "https://www.si.com/fannation/mma/news/ilia-topuria-s-wish-for-justin-gaethje-ufc-rematch-gets-unceremonious-shutdown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geopolitics",
+      "title": "World & Geopolitics",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "geo-riyadh-houthi-missile-debris",
+          "badge": "Gulf Security",
+          "headline": "Two women killed by intercepted Houthi missile debris in Riyadh",
+          "summary": "Saudi authorities confirmed Sunday that two women were killed in Riyadh by falling debris from an intercepted Houthi missile launched from Yemen. The fatalities mark the first deaths inside the Saudi capital linked to fighting with the Iran-backed rebel movement since October, puncturing months of relative calm over the kingdom's air defense shield.",
+          "why_it_matters": "Lethal spillover inside Riyadh raises immediate pressure for sharper military retaliation across Gulf and Red Sea corridors.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2026-12-27-geopolitics.jpg",
+            "alt": "Editorial woodcut engraving of a compass rose and parabolic radar arc over desert dunes with crimson trajectory lines on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "geo-russia-ukraine-strikes-dec27",
+          "badge": "Ukraine",
+          "headline": "Russian attacks kill at least 12 across Ukraine as Kyiv strikes missile components factory",
+          "summary": "Russian drone and aerial bomb strikes killed at least 12 people across Ukraine on Sunday, even as Kyiv reported hitting a Russian factory that manufactures missile components. In Kharkiv, municipal crews finished installing anti-drone netting over an outdoor public ice rink to shield skaters from loitering munitions.",
+          "why_it_matters": "Long-range winter strikes—and drone nets draped over civic skating rinks—underscore that escalation, not diplomacy, is setting the pace heading into 2027.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera (Kharkiv Rink)",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "geo-el-nino-global-extremes",
+          "badge": "Climate · Global",
+          "headline": "El Niño extremes batter the Himalayas and South America, killing dozens",
+          "summary": "Severe weather linked to El Niño is overwhelming emergency crews on two continents. Record snow and rain across the Himalayas killed at least 12 people in 48 hours and triggered avalanche and landslide warnings, while Bolivia recorded 13 heatwave deaths as temperatures surged to 40°C, President Rodrigo Paz said, alongside destructive floods across Paraguay, Brazil, and Ecuador.",
+          "why_it_matters": "Simultaneous heat, snow, and flood emergencies are hitting infrastructure already stretched thin on power, transport, and water.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "BBC World (Himalayas)",
+              "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World (Bolivia)",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "Al Jazeera (South America)",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "costa-rica",
+      "title": "Costa Rica",
+      "lang": "es",
+      "stories": [
+        {
+          "id": "cr-colon-cierre-2026-dolar",
+          "badge": "Economía",
+          "headline": "El colón cierra 2026 como la moneda más fuerte de América Latina tras apreciarse 12,78% frente al dólar",
+          "summary": "Reportes económicos de este domingo destacan que el colón costarricense cierra 2026 como la divisa de mayor apreciación en América Latina, con un alza acumulada del 12,78% frente al dólar estadounidense y un tipo de cambio en mínimos por debajo de los ₡450. El fuerte ingreso de divisas por turismo y exportaciones sostiene la estabilidad cambiaria, aunque agudiza la presión sobre los márgenes de exportadores y operadores turísticos.",
+          "why_it_matters": "Un dólar barato alivia deudas en moneda extranjera, pero estrecha la competitividad y el empleo en sectores generadores de divisas rumbo a 2027.",
+          "takeaway_tier": "standard",
+          "image": {
+            "src": "assets/sections/2026-12-27-costa-rica.jpg",
+            "alt": "Grabado editorial en xilografía de montañas cafetaleras, una balanza equilibrada y un motivo de rueda de carreta con líneas geométricas carmesí sobre papel crema.",
+            "caption": "Ilustración · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Infobae",
+              "url": "https://www.infobae.com/costa-rica/2026/12/27/el-colon-costarricense-cerro-2026-como-la-moneda-mas-fuerte-de-america-latina-tras-apreciarse-un-1278/"
+            }
+          ]
+        },
+        {
+          "id": "cr-eeuu-despliegue-cuba-afp",
+          "badge": "Región · Seguridad",
+          "headline": "Análisis de AFP reporta oleada de aviones militares de EE. UU. desplegándose cerca de Cuba",
+          "summary": "Un análisis de la agencia AFP reproducido por Semanario Universidad documenta un incremento sostenido en el despliegue de aeronaves militares estadounidenses en las inmediaciones de Cuba. En respuesta, el presidente cubano Miguel Díaz-Canel aseguró el sábado que su país no se rendirá ante la presión de Washington, según publicó el diario oficial Granma.",
+          "why_it_matters": "La fricción militar y diplomática en el Caribe añade un factor de tensión regional sobre rutas comerciales, migración y seguridad en Centroamérica.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Semanario Universidad",
+              "url": "https://semanariouniversidad.com/mundo/oleada-de-aviones-militares-estadounidenses-desplegandose-cerca-de-cuba-analisis-de-afp/"
+            }
+          ]
+        },
+        {
+          "id": "cr-costa-rica-de-fiesta-sjo",
+          "badge": "Cultura · GAM",
+          "headline": "San José estrena este domingo el desfile «Costa Rica de Fiesta» rumbo a La Sabana",
+          "summary": "El Ministerio de Cultura y Juventud celebra por primera vez este domingo 27 de diciembre el desfile «Costa Rica de Fiesta», reuniendo a 28 delegaciones de bandas, autos antiguos y expresiones culturales de las siete provincias. El recorrido avanza por Avenida Segunda y Paseo Colón desde la Plaza de la Democracia hasta el Parque Metropolitano La Sabana, donde culmina con un concierto gratuito.",
+          "why_it_matters": "La jornada cierra la agenda festiva de fin de año en la capital con cierres viales y operativos de tránsito en el centro de San José.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Delfino.cr",
+              "url": "https://delfino.cr/2026/12/cultura-ofrecera-actividades-gratuitas-en-san-jose-durante-navidad-y-el-fin-de-semana"
+            }
+          ]
+        },
+        {
+          "id": "cr-clorotalonil-agua-cartago",
+          "badge": "Ambiente · Cartago",
+          "headline": "Acueductos comunales de Cartago advierten que legalizar el clorotalonil amenaza el agua potable",
+          "summary": "La Unión de Acueductos Comunales de la Región de Cartago (UNARCAR) emitió un pronunciamiento esta semana señalando que legalizar el fungicida clorotalonil no resuelve la crisis agrícola y expone las fuentes de abastecimiento humano en la provincia a contaminación persistente.",
+          "why_it_matters": "El pulso por los agroquímicos mantiene enfrentadas las demandas de productividad agrícola con la protección de nacientes y ASADAS en Cartago.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Semanario Universidad",
+              "url": "https://semanariouniversidad.com/opinion/la-legalizacion-del-clorotalonil-no-resuelve-la-crisis-agricola-y-amenaza-la-contaminacion-del-agua-para-consumo-humano/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wire_briefs": [
+    {
+      "id": "wire-onedrive-ronacher-agents",
+      "tag": "Dev Tools",
+      "text": "Microsoft's OneDrive and SharePoint teams are now shipping code with AI agents, the same day Flask creator Armin Ronacher warned veteran devs not to cede open source's agentic future to corporate slop.",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+      }
+    },
+    {
+      "id": "wire-git-static-hosting",
+      "tag": "Git",
+      "text": "Developer Alex Chan migrated public Git repositories off GitHub onto plain static HTTP hosting using Git's read-only \"dumb protocol\"—no forge or backend required.",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+      }
+    },
+    {
+      "id": "wire-tinyapps-under-144mb",
+      "tag": "Software",
+      "text": "Tinyapps.org is trending on Hacker News with a curated catalog of Windows and Mac utilities weighing under 1.44MB—proof useful software doesn't require an Electron runtime.",
+      "source": {
+        "label": "Tinyapps.org",
+        "url": "https://tinyapps.org/"
+      }
+    },
+    {
+      "id": "wire-anbernic-mangmi-worn-ufs",
+      "tag": "Handhelds",
+      "text": "New Anbernic RG DDS (40–50% wear, Samsung UFS chip dated Nov. 2022), RG 476H, and Mangmi Air Y Pro handhelds are reportedly shipping with heavily worn internal storage out of the box.",
+      "source": {
+        "label": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips"
+      }
+    },
+    {
+      "id": "wire-eztv-malware-hack",
+      "tag": "Scene Security",
+      "text": "Torrent site EZTV was hacked, replacing nearly all checked TV listings with .zip archives carrying Windows malware—days after December compromises hit ROM sites Vimm's Lair and Ziperto.",
+      "source": {
+        "label": "TorrentFreak",
+        "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/"
+      }
+    },
+    {
+      "id": "wire-edinburgh-derby-hearts-hibs",
+      "tag": "Scotland",
+      "text": "Hearts edged Hibernian 1–0 in the Edinburgh derby behind an Altena winner that BBC Sport said exposed the widening gap between the city rivals.",
+      "source": {
+        "label": "BBC Sport Football",
+        "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "id": "wire-liverpool-danns-kelly-exits",
+      "tag": "Transfers",
+      "text": "Liverpool youngster Jayden Danns is drawing permanent-transfer interest from French and German clubs ahead of January, while midfielder Kyle Kelly could also depart.",
+      "source": {
+        "label": "This Is Anfield",
+        "url": "https://www.thisisanfield.com/2026/12/jayden-danns-permanent-transfer-france-germany/"
+      }
+    },
+    {
+      "id": "wire-mcgregor-usada-blaydes",
+      "tag": "UFC",
+      "text": "Conor McGregor topped the UFC's 2026 anti-doping list with 15 test sessions despite fighting once, while Curtis Blaydes vs. Tyrell Fortune was booked for January 23 in Las Vegas.",
+      "source": {
+        "label": "NDTV Sports",
+        "url": "https://sports.ndtv.com/us/mma/conor-mcgregor-reacts-after-finding-himself-on-top-of-a-surprising-ufc-list-in-2026-12517052"
+      }
+    },
+    {
+      "id": "wire-cameroon-stadium-crush",
+      "tag": "World",
+      "text": "At least 21 people were killed and 31 injured in a stadium crush in Cameroon before a concert by French-Congolese rapper Tiakola after crowds surged through narrow gates.",
+      "source": {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      }
+    }
+  ],
+  "deep_dive": {
+    "id": "dd-quanta-eth-disproof",
+    "source_label": "Quanta Magazine",
+    "headline": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "pitch": "Erica Klarreich unpacks how OpenAI's reported refutation of the Exponential Time Hypothesis (ETH)—shared by MIT theoretical computer scientist Ryan Williams—showed the foundational 3SAT problem can be solved significantly faster than expected. Because ETH has acted as a load-bearing pillar across computational complexity and cryptography for decades, upending it leaves core assumptions about computational hardness on shaky ground. If you read one essay this Sunday on the state of computer science, make it this one.",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "read_time": "12 min read",
+    "image": {
+      "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+      "alt": "Editorial illustration for Quanta Magazine on the disproof of the Exponential Time Hypothesis.",
+      "caption": "Nash Weerasekera · Quanta Magazine",
+      "credit": "Quanta Magazine"
+    }
+  }
+}

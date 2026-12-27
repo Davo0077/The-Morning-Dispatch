@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-26T14:39:08.661Z",
-  "latest_date": "2026-12-26",
-  "edition_count": 2,
+  "generated_at": "2026-12-27T17:05:14.257Z",
+  "latest_date": "2026-12-27",
+  "edition_count": 3,
   "editions": [
+    {
+      "date": "2026-12-27",
+      "display_date": "Sunday, December 27, 2026",
+      "edition_number": 3,
+      "lead_headline": "Crowds Rally in Beirut for Hezbollah Commander Killed in First Major Strike Under Israeli PM Eisenkot",
+      "reading_time_minutes": 9,
+      "weather_summary": "San José / GAM: 26°C · Mainly clear"
+    },
     {
       "date": "2026-12-26",
       "display_date": "Saturday, December 26, 2026",
