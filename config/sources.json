@@ -51,13 +51,13 @@
         "name": "This Is Anfield",
         "url": "https://www.thisisanfield.com/feed/",
         "type": "rss",
-        "max_items": 6
+        "max_items": 8
       },
       {
         "name": "BBC Sport Football",
         "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
         "type": "rss",
-        "max_items": 8
+        "max_items": 10
       }
     ],
     "geopolitics": [
@@ -125,12 +125,13 @@
       "site:reddit.com/r/decomps release OR milestone OR news OR \"PC port\" OR recomp",
       "static recompilation PC port release OR Hookshot OR N64Recomp OR XenonRecomp OR emulation milestone",
       "Denuvo cracked new release hypervisor bypass PC gaming scene",
-      "GPU market NVIDIA AMD Intel graphics card major hardware release leak"
+      "GPU market NVIDIA AMD Intel graphics card major hardware release leak",
+      "PC hardware mod OR GPU compatibility layer OR older GPU running modern game OR driver workaround"
     ],
     "sports": [
-      "Liverpool FC latest news press conference transfers fixture result",
-      "Premier League Champions League top news today",
-      "UFC upcoming event card main event MMA news interviews"
+      "Liverpool FC latest news transfers shortlist injury lineup preview press conference",
+      "Premier League transfer news deals gossip window BBC Sport",
+      "UFC MMA news fighter interview callout rematch title picture upcoming event"
     ],
     "geopolitics": [
       "top world geopolitics international news today"
