@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-28T20:24:00.576Z",
-  "latest_date": "2026-12-28",
-  "edition_count": 4,
+  "generated_at": "2026-12-29T15:04:51.417Z",
+  "latest_date": "2026-12-29",
+  "edition_count": 5,
   "editions": [
+    {
+      "date": "2026-12-29",
+      "display_date": "Tuesday, December 29, 2026",
+      "edition_number": 5,
+      "lead_headline": "Holiday Break-In: Attacker Copies Gemini 4 Hydrogen and Carbon Code From Google Test Rig",
+      "reading_time_minutes": 9,
+      "weather_summary": "San José / GAM: 25°C · Mainly clear"
+    },
     {
       "date": "2026-12-28",
       "display_date": "Monday, December 28, 2026",

@@ -1,5 +1,305 @@
 [
   {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "ai-tech",
+    "section_title": "Front Page Lead",
+    "id": "lead-google-gemini-4-exfiltration",
+    "badge": "Front Page Lead",
+    "headline": "Holiday Break-In: Attacker Copies Gemini 4 Hydrogen and Carbon Code From Google Test Rig",
+    "summary": "An external intruder used a compromised employee credential over Christmas to slip into a standalone cloud testing environment—highlighting a surge in attempts to lift frontier model code. Frontier AI labs now have to defend model code and anti-distillation boundaries with the same paranoia once reserved for production databases—and even a standalone test environment is fair game."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "anthropic-umber-finch",
+    "badge": "Privacy",
+    "headline": "Anthropic Yanks 'Umber Finch,' the Hidden Device Scanner Inside Claude Desktop",
+    "summary": "Independent researchers reverse-engineered Claude Desktop for Windows and macOS and uncovered `umberfinch.bin`, an undisclosed encrypted module Anthropic's servers could trigger after login. Offline analysis showed it could run over 150 system queries and compile 136 data fields—including hardware IDs, security chip keys, antivirus and disk-encryption status, open network ports, VM checks, usernames, and a 5-second tally of mouse and keyboard activity (with no evidence it logged actual typed text). Following intense backlash, Anthropic said it was a fraud-prevention test active from December 15 to 27, admitted it was broader than necessary, deleted the collected data, apologized, and pushed an update removing the code. Even well-intentioned anti-abuse telemetry looks indistinguishable from spyware when it ships encrypted and undocumented inside a developer's desktop app."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "sony-psn-ai-privacy",
+    "badge": "Policy",
+    "headline": "PlayStation's Updated Privacy Policy Lets Sony Train AI on Personal Data—With No Opt-Out Toggle",
+    "summary": "Sony Interactive Entertainment's Version 10 global privacy policy took effect on September 29, though many players are only now receiving late-December emails noting that \"no action is needed from you for these changes to take effect.\" The updated clause allows Sony to use personal information—covering account details, gameplay recordings, purchase history, device info, and message content—to train AI and machine learning models. There is no universal opt-out toggle in PlayStation privacy controls, leaving users outside jurisdictions with statutory objection rights like the UK, EEA, and Switzerland with few options beyond accepting or leaving. Delayed notification emails paired with default-on AI training clauses are becoming the standard playbook for turning consumer platforms into training pipelines."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "kanti-tts-tiny",
+    "badge": "Open Source",
+    "headline": "Kanti TTS Squeezes Open-Source Neural Speech Into 254 KB, No GPU Required",
+    "summary": "A Show HN launch is proving you don't need a data center to make a machine talk: Kanti Tiny weighs just 254 KB (259,878 bytes)—engine, dictionary, and linguistic rules included—alongside a 5.4 MB Kanti Small model still in training. Written in plain C99 with zero dynamic memory allocation, it generates 24 kHz audio entirely on CPUs, targeting microcontrollers like the ESP32-C3, Raspberry Pis, wearables, and zero-telemetry browser apps. Sub-megabyte neural TTS that fits on an embedded microcontroller opens up private, offline voice interfaces where cloud APIs are a non-starter."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "december-model-benchmark-race",
+    "badge": "Models",
+    "headline": "December's Model Sprint Ends With Claude Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra Neck-and-Neck",
+    "summary": "The mid-December release wave reshaped LiveBench 2.0's long-horizon agent leaderboard, where Claude Opus 5.6 leads at 87.4 ahead of Gemini 4 Neon (85.7), Claude Fable 5.2 xhigh (85.1), GPT-6.3 Astra (85.0), and Gemini 4 Carbon (82.2). Even Anthropic's Sholto Douglas admits 5.6 has quirks, calling it \"the smartest model available, but it is also too paranoid about rules, laws and guardrails\"—a drag on internal productivity unless you prune the self-imposed rules it invents. Meanwhile, open-weight labs closed the year strong with Alibaba's Qwen4-35B-A3B, NVIDIA's Cascade-3, Meta's Muse Glimmer 1.5, and DeepSeek V4.1 Flash pushing agentic benchmark runs down to roughly $0.16. The gap at the top is now measured in single-point margins and usability friction, while open-weight and flash-tier models are making continuous agent workflows cheap."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "f4decomp-fallout4-100-percent",
+    "badge": "Decompilation",
+    "headline": "Fallout 4 Hits 100% C++ Decompilation—and Immediately Spawns a DX12 + Ray Tracing Port",
+    "summary": "The community-driven, AI-assisted f4decomp project wrapped its biggest milestone in December, rewriting 273,058 of 273,101 functions (100.0%, roughly 39.8 MB of code—about four times Fallout 3's footprint) of PC version 1.10.163 into clean C++ that compiles byte-for-byte identical to the shipped MSVC 2012 x64 executable. Publicly hosted at momusdigital/f4_decomp (source only; players must supply their own legal copy), the repo enforces strict quality tiers to keep out raw inline-assembly hacks. Within days of release, modders demonstrated a proof-of-concept Direct3D 12 renderer swap featuring native DXR ray tracing, DLSS, and HDR10—far beyond what DLL injection or script extenders could ever pull off. Full byte-accurate C++ source for a modern AAA RPG turns engine modding from fragile binary patching into true open-surgery rebuilds."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "voices38-crimson-desert-enhanced-secure-dlc",
+    "badge": "Scene & DRM",
+    "headline": "voices38 Cracks Crimson Desert Enhanced—and Breaks Through Denuvo Secure DLC",
+    "summary": "Proving traditional reverse engineering isn't dead amid Irdeto's legal blitz and hypervisor crackdowns, anonymous cracker voices38 dropped a clean, non-hypervisor crack for Crimson Desert Enhanced (v2.07.01) on December 25–26. Unlike August's base-game release, this update unlocks the upgraded Enhanced edition, Deluxe/Ultimate bonuses, and the newly launched 'Charting the Unknown' expansion. Most notably, voices38 bypassed Denuvo Secure DLC—the extra verification layer shielding paid post-launch add-ons—without forcing users to disable Windows security features or run Ring -1 hooks. Even with Ring -1 hypervisor workarounds under heavy pressure, true ring-3 reverse engineering continues to neutralize Denuvo's toughest post-launch DLC protections."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "moore-threads-mtt-s180-x500-mtagr",
+    "badge": "GPU Hardware",
+    "headline": "Moore Threads Unveils 96GB MTT S180 Gaming GPU, 192GB X500 & DLSS Rival MTAGR",
+    "summary": "At the MUSA Developer Conference 2026 in Beijing, China's Moore Threads revealed its fifth-generation 'Huagang' GPU lineup headlined by the MTT S180 desktop card packing a staggering 96GB of VRAM on a 768-bit bus (920 GB/s bandwidth)—triple the RTX 5090's memory pool. Built on dual-tile silicon rated at 57.6 TFLOPS FP32 and 920 TFLOPS dense AI compute (FP4), the DX12 Ultimate card arrives alongside the 192GB MTT X500 workstation GPU (supporting 16x 4K displays) and MTAGR, a proprietary AI upscaling and frame-generation stack. Treat Moore Threads' DLSS comparison slides with salt for now: pricing, TDP, retail dates, and independent benchmarks are all still MIA. Even if gaming drivers lag, a 96GB DX12 desktop GPU signals how aggressively domestic Chinese silicon is chasing local-LLM demand amid global VRAM shortages."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "rtx4080-full-10240-cuda-unlock",
+    "badge": "Hardware Mod",
+    "headline": "Overclocker Unlocks All 10,240 CUDA Cores on Standard GeForce RTX 4080",
+    "summary": "Following Monday's initial 256-core Ada Lovelace unlocks (which pushed a base RTX 4080 to 9,984 cores), overclocker Madness! has gone all the way—waking every disabled Streaming Multiprocessor on a standard GeForce RTX 4080 to hit 10,240 CUDA cores. Using the pre-boot `nv-uefi-unlocker` soft mod to patch volatile registers before the NVIDIA driver loads, the card effectively matches the full AD103 configuration of an RTX 4080 SUPER without flashing a signed VBIOS. Because it reverts on reboot and depends on whether factory-disabled SMs are actually healthy, mileage comes down to pure silicon lottery. Fully unlocking a lower-tier SKU to match its SUPER sibling via a reversible UEFI loader proves fused-off Ada silicon can occasionally be reclaimed in software."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "liverpool-villa-preview",
+    "badge": "Liverpool FC · Match Preview",
+    "headline": "Villa Park Gut-Check: Bug-Hit Liverpool Face Red-Hot Aston Villa With Top Four on the Line",
+    "summary": "Liverpool walk into Villa Park on Wednesday, December 30 (2:15 p.m. CRC / 20:15 GMT) with just two points separating 4th-placed Reds (30 pts) from 5th-placed Aston Villa (28 pts). Unai Emery's side is riding a 13-match Premier League unbeaten streak with three straight clean-sheet wins, while Andoni Iraola is juggling a relentless squad bug that has hit the AXA Training Centre \"almost every day.\" Milos Kerkez is suspended after his fifth yellow card in the 1-1 Boxing Day draw at Hull City, though Ronald Araujo returns from his ban and Virgil van Dijk plus Cody Gakpo face late fitness tests; meanwhile, Conor Bradley targets U21s minutes in January and Liverpool are recalling young striker Djylian N'Guessan from Brest after just 103 minutes. A loss drops Liverpool out of the top four entering 2027, right as Iraola tries to stabilize a bruised squad ahead of January reinforcements."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "liverpool-january-window",
+    "badge": "Liverpool FC · Transfers",
+    "headline": "Camara Door Opens, Minteh Stays Warm, and Gakpo Brushes Off Spurs Links",
+    "summary": "Liverpool's January shortlist is suddenly flashing green: AS Monaco reportedly need to raise over €50 million to satisfy French financial watchdog DNCG, reopening the door for a winter move for 22-year-old Senegal midfielder Lamine Camara. On the wing, Brighton are said to be softening their stance on long-term target Yankuba Minteh now that they have a full January window to line up a replacement. Going the other way, Cody Gakpo has no plans to leave mid-season despite reported Spurs interest, and internal checks eased fears over his recent calf setback. With camp illness and injuries stretching Andoni Iraola's rotation thin, Liverpool finally have realistic January leverage on two players who fit their exact midfield-and-wing profile."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "premier-league-transfer-window",
+    "badge": "Premier League · Window",
+    "headline": "January 1 Countdown: Richarlison Out at Spurs, Arsenal Weigh Restraint, and Chelsea Reset",
+    "summary": "With the winter transfer window opening Friday, January 1, Tottenham Hotspur have already locked in a permanent exit for Brazilian forward Richarlison to Trabzonspor for a reported €10m guaranteed fee plus €2.1m in add-ons. Across North London, BBC Sport notes Arsenal are weighing youth development, potential departures, and left-side depth rather than feeling forced into a panic striker buy. Meanwhile, Chelsea defender Wesley Fofana apologized to supporters over his silence following a controversial YouTuber interview last month, and Hibernian are linked with Tottenham centre-back Alfie Dorrington. Early confirmed exits like Richarlison's tend to break the January dam—expect Premier League clubs to pivot quickly once Friday's opening bell rings."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "ufc-2026-wrap-and-2027-horizon",
+    "badge": "UFC / MMA",
+    "headline": "Gaethje Sweeps 2026 Awards as Jon Jones Teases Comeback and McGregor Faces Knee Scan",
+    "summary": "Justin Gaethje is walking away with both UFC.com's Fighter of the Year and Fight of the Year honors for his corner-stoppage win over Ilia Topuria at UFC Freedom 250 on the White House South Lawn. Looking ahead to 2027, retired heavyweight legend Jon Jones stirred the pot by admitting he is tempted to return against reigning heavyweight champ Ciryl Gane, while Conor McGregor has a pivotal right-knee scan scheduled this week to determine his comeback timeline after tearing his ACL and meniscus against Max Holloway in July. Fresh off UFC 335—where Diego Lopes knocked out Charles Oliveira in 58 seconds for the BMF belt and Alex Pereira stopped Sergei Pavlovich at heavyweight—the promotion resets with Joshua Van vs. Manel Kape headlining UFC 336 in Toronto on January 30. Between heavyweight tease drama, McGregor's medical crossroads, and fresh title fights queued up for January, 2027's MMA calendar is already loaded with leverage plays."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "geo-cuba-unsc-war-powers-2026",
+    "badge": "UN & U.S. Congress",
+    "headline": "UN Security Council Meets on Havana Strikes as Democrats Push War Powers Measure",
+    "summary": "Following Monday's U.S. bombing of a Cuban naval shipyard, the UN Security Council is holding an emergency session Tuesday at 15:00 GMT (9:00 a.m. CRC) requested by Cuba with backing from Russia and China. In Washington, Democrats are pressing a war powers measure and threatening military funding limits over the lack of congressional consultation, while defense analysts question whether Cuba's drones and weapons could actually threaten the U.S. mainland. Traditional allies remain split—expressing concern over international law without uniformly condemning Washington's strike, even as Secretary of State Marco Rubio drives the White House's hardline Cuba strategy. The diplomatic pushback is shifting from initial shock to formal institutional challenges at both the United Nations and Capitol Hill."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "geo-trump-taiwan-ai-chip-curbs",
+    "badge": "Trade & Taiwan",
+    "headline": "Trump Snubs AI Chip Curbs and Calls Taiwan Part of China Ahead of Jan. 1 Rules",
+    "summary": "With new U.S. semiconductor export restrictions set to take effect on January 1 after passing Congress without his signature, President Donald Trump sparked a diplomatic clash by calling Taiwan part of China in remarks tied to the chip supply chain. Taiwan's Foreign Ministry pushed back forcefully—reaffirming that Taiwan and China are not subordinate to each other—while Beijing warned of retaliation over the incoming export controls. Mixing new statutory AI chip curbs with off-the-cuff rhetoric challenging decades of U.S. strategic ambiguity injects fresh volatility into the Taiwan Strait and global semiconductor supply chains."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "geo-ukraine-zaporizhzhia-pow-swap",
+    "badge": "Ukraine",
+    "headline": "Russian Attacks Kill Three in Zaporizhzhia Ahead of Planned 700-for-700 Prisoner Swap",
+    "summary": "Russian strikes killed three people in Ukraine's Zaporizhzhia region on Tuesday even as Kyiv and Moscow prepare to exchange 700 prisoners of war each. Alongside the swap preparations, Ukrainian officials warned that Russia may be readying another major barrage before any New Year's truce talks take hold. Deadly frontline strikes immediately before a large prisoner swap underscore how fragile year-end humanitarian channels remain in the war."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "geo-sudan-ethiopia-un-warning",
+    "badge": "Horn of Africa",
+    "headline": "UN Warns of 'Alarming' Reports From Sudan as Ethiopia Border Fears Escalate",
+    "summary": "Following Khartoum's decision to brand Ethiopia an 'aggressor state,' the UN humanitarian chief raised the alarm Tuesday over mounting casualties and thousands of civilians fleeing renewed fighting near the Sudan–Ethiopia border. Humanitarian agencies warn that cross-border escalation deepens risks for displaced populations already sheltering in eastern Sudan. Sudan's civil war is inching dangerously close to open regional spillover, threatening fragile aid corridors in the Horn of Africa."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-fernandez-incursion-militar",
+    "badge": "Política Exterior",
+    "headline": "Laura Fernández evita llamar «ataque» al bombardeo en Cuba y lo define como «incursión militar»",
+    "summary": "En su pronunciamiento sobre el operativo estadounidense contra La Habana, la presidenta Laura Fernández evitó condenar, respaldar o utilizar la palabra «ataque» y optó por referirse al hecho como una «incursión militar de EE. UU. en Cuba», reiterando su llamado a la prudencia y al diálogo. Mientras tanto, la Facultad de Ciencias Sociales de la Universidad de Costa Rica (UCR) condenó enérgicamente la acción armada, en la antesala de la reunión de urgencia del Consejo de Seguridad de la ONU convocada para este martes a las 15:00 GMT. El matiz semántico del Ejecutivo refleja la presión política por sostener la tradición pacifista costarricense sin chocar de frente con la Casa Blanca."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-omi-lista-blanca-stcw",
+    "badge": "Comercio y Mar",
+    "headline": "Costa Rica entra a la Lista Blanca de la OMI para formación y certificación marítima",
+    "summary": "El Comité de Seguridad Marítima de la Organización Marítima Internacional (OMI) aprobó el 17 de diciembre la incorporación de Costa Rica a la llamada Lista Blanca del Convenio STCW, según analizó esta semana Delfino.cr. El reconocimiento valida que el país cumple con los estándares internacionales de formación, titulación y guardia para la gente de mar, un proceso impulsado junto con la carrera de Marina Civil de la UCR. Estar en la Lista Blanca abre oportunidades laborales internacionales para marinos costarricenses y eleva la credibilidad regulatoria del país en el sector marítimo."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-ia-politica-ina",
+    "badge": "Educación y Tecnología",
+    "headline": "«La IA genera, usted decide»: urge una política pública para formar talento en Costa Rica",
+    "summary": "Un artículo publicado en Delfino.cr a partir de un bootcamp con docentes del Instituto Nacional de Aprendizaje (INA) subraya que la capacitación en inteligencia artificial no puede seguir esperando en el país, pero requiere lineamientos claros y política institucional. La premisa resume la brecha actual en la mayoría de los centros de trabajo: el acceso a herramientas avanza más rápido que las reglas y criterios para usarlas con rigor. Sin formación formal y políticas claras en entidades como el INA, la adopción de IA corre el riesgo de profundizar desigualdades en el mercado laboral costarricense."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "cr-balance-democracia-2027",
+    "badge": "Política Nacional",
+    "headline": "Tras la participación récord desde 1998, el debate político gira hacia las instituciones en 2027",
+    "summary": "Al cierre de 2026, análisis en Delfino.cr destacan que el 1.° de febrero la participación electoral alcanzó el 69,08%, con un abstencionismo del 30,92% —el más bajo desde 1998—, pero advierten que la salud democrática se juega durante el resto del cuatrienio. Otra columna plantea que la oposición corre el riesgo de responder a provocaciones coyunturales mientras el foco real recae sobre tres pilares de la alternancia: el Tribunal Supremo de Elecciones (TSE), el Poder Judicial y el reglamento legislativo. El balance de fin de año fija la agenda institucional de 2027 en medio de una polarización creciente entre el Ejecutivo y la oposición."
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "lean-langlands-riemann",
+    "badge": "Math / AI",
+    "headline": "A GitHub repository (`constantterm/gln`) claiming Lean-formalized proofs of Langlands reciprocity for GLₙ and the Grand Riemann Hypothesis is drawing scrutiny on Hacker News while awaiting independent verification.",
+    "summary": "GitHub"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "ars-ai-security-year",
+    "badge": "Security",
+    "headline": "Ars Technica closes out 2026 by dissecting how AI reshaped security regimens this year, separating genuine defensive and offensive shifts from vendor hype.",
+    "summary": "Ars Technica"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "meta-libgen-unredacted-filing",
+    "badge": "Copyright",
+    "headline": "Unredacted filings in the authors' lawsuit against Meta quote an engineer saying \"I'm a pirate!\" right after torrenting millions of books from LibGen, while another created a \"secret file.\"",
+    "summary": "TorrentFreak"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "project-tournament-ue5-ut99",
+    "badge": "Fan Remake",
+    "headline": "Ex-Bethesda developers Troy Edwards and Ryan Zaki (Trygentic) launched a free Unreal Engine 5 remake of Unreal Tournament 99 (Project Tournament) in public beta, playable directly in a browser tab.",
+    "summary": "TechPowerUp"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "konate-exit-remarks",
+    "badge": "LFC / La Liga",
+    "headline": "Ibrahima Konaté told BBC Sport his free transfer from Liverpool to Real Madrid was \"not what the fans think,\" adding he still loves the Reds while aiming to become the world's best centre-back.",
+    "summary": "BBC Sport"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "pogba-man-utd-legends",
+    "badge": "Premier League",
+    "headline": "Paul Pogba urged former Manchester United legends to stop \"killing\" the current squad in the media amid the club's turbulent 2026-27 campaign.",
+    "summary": "BBC Sport"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-uk-demographics-65-over",
+    "badge": "Demographics",
+    "headline": "PwC projects people aged 65 and over will outnumber under-18s in the UK for the first time in 2027, as annual population growth slows to 47,000—its lowest this century.",
+    "summary": "The Guardian"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-cr-canciones-calendario",
+    "badge": "Costa Rica",
+    "headline": "Costa Rican singer-songwriter Deiby Panyagua completed his \"Canciones del Calendario\" project, a 12-track original series chronicling national customs and identity month by month.",
+    "summary": "Delfino.cr"
+  },
+  {
+    "date": "2026-12-29",
+    "edition_number": 5,
+    "section": "deep-dive",
+    "section_title": "Deep Dive",
+    "id": "deep-dive-eth-disproof-quanta",
+    "badge": "Quanta Magazine",
+    "headline": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "summary": "For 25 years, the Exponential Time Hypothesis (ETH) stood as a load-bearing pillar of theoretical computer science—anchoring hundreds of proofs about how hard fundamental problems like 3SAT must be. This riveting Quanta report chronicles how researchers at OpenAI and Anthropic independently refuted ETH with subexponential algorithms, sending shockwaves through complexity theory and prompting cryptographers to double-check the mathematical foundations of modern security."
+  },
+  {
     "date": "2026-12-28",
     "edition_number": 4,
     "section": "geopolitics",
