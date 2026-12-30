@@ -1,5 +1,295 @@
 [
   {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "geopolitics",
+    "section_title": "Front Page Lead",
+    "id": "lead-cuba-defiance-switzerland-mediation",
+    "badge": "Front Page Lead",
+    "headline": "Díaz-Canel Vows Defiance After Havana Strike as Switzerland Offers to Mediate",
+    "summary": "Two days after U.S. F-35s bombed a naval facility in Havana, Cuba dismissed Washington's drone-threat claims as 'completely ridiculous' while European criticism mounted. A direct U.S. military strike on Havana marks the sharpest escalation in Western Hemisphere geopolitics in decades, leaving neutral Bern as one of the few viable diplomatic backchannels heading into 2027."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "toner-presses-google-gemini-4-weights",
+    "badge": "AI Security",
+    "headline": "'If the Weights Weren't Stolen, Say So': Toner Presses Google on Gemini 4 Breach",
+    "summary": "Following up on Alphabet's Christmas-week disclosure that attackers copied 'code' for Gemini 4 Hydrogen and Carbon from a standalone cloud test rig, former OpenAI board member Helen Toner publicly urged Google to clarify immediately whether the models' trained weights were taken. Google's Form 8-K conspicuously omitted the word 'weights' while denying tampering, insider involvement, or user/training data access. Toner warned that wholesale weight exfiltration from a security titan like Google would be the first known case at a leading AI lab—and a 'gaping hole' in the race-ahead-of-China playbook. Code can be rewritten or patched; leaked frontier model weights can't be un-stolen and would reset national-security assumptions across AI labs."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "meta-unredacted-libgen-seeding",
+    "badge": "AI Legal",
+    "headline": "'I'm a Pirate!': Unredacted Filings Detail Meta's Shadow-Library Seeding",
+    "summary": "Newly unredacted court filings in authors' copyright lawsuits (including Kadrey v. Meta) quote a Meta employee celebrating 'I'm a pirate!' right after starting torrent downloads of millions of books from LibGen—while another was reportedly told 'no one should know' and created a 'secret file.' Plaintiffs' expert reports allege Meta used upwards of 2,000 AWS servers between October 2022 and June 2024 to pull roughly 333 TiB from shadow libraries like LibGen and Anna's Archive, and crucially seeded roughly 82 TiB back out to the BitTorrent swarm. Having already won partial ground on fair-use training, Meta now faces a much thornier distribution fight in early-January 2027 summary judgment responses. Training on downloaded books is one legal argument; knowingly uploading 82 TiB of them back to a peer-to-peer piracy swarm is a completely different liability risk."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "snap-500m-child-safety-settlement",
+    "badge": "Tech Policy",
+    "headline": "Snap Agrees to Pay Up to $500M in Landmark U.S. Child Safety Settlement",
+    "summary": "Snap Inc. reached a sweeping settlement on Wednesday with a bipartisan coalition of U.S. state attorneys general, agreeing to pay an initial $350 million—rising to as much as $500 million if additional states and territories sign on—over eight years to resolve youth mental health and child safety claims. Starting February 1, 2027, Snapchat accounts for ages 13 to 17 in participating states will face a 90-minute default daily limit requiring parental approval to extend, a mandatory break after 60 continuous minutes, no content feeds between midnight and 6:00 a.m., and suppressed notifications during school hours. The pact also mandates automated blurring of potential nude images and retaining teen chats for at least seven days by default. Default product guardrails negotiated in state court settlements are rapidly becoming the de facto U.S. teen-social-media law while Congress remains stalled."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "ai-tech",
+    "section_title": "AI & Tech",
+    "id": "openai-skydive-bambu-studio-jarvis",
+    "badge": "Practical AI",
+    "headline": "Voice-to-Plastic: OpenAI's Skydive Brings 'Jarvis' Control to 3D Printing",
+    "summary": "Developer Simon Willison highlighted a striking real-world test of OpenAI's Skydive—the mid-December macOS voice-and-live-video computer-use interface inside ChatGPT desktop—driving Bambu Studio hands-free. Describing a simple 3D object out loud, Willison had Skydive navigate the app, model the part, and send it straight to his printer. Unlike sluggish screenshot-loop agents of the past, Skydive operates off a live desktop video feed and continuous audio stream, making hardware prototyping feel genuinely conversational. Fast, live-video computer use is finally pushing AI agents past browser demos and into specialized desktop CAD and maker software."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "ps-portal-q-hen-android-15",
+    "badge": "Homebrew",
+    "headline": "TheFloW Releases Q-HEN Jailbreak, Bringing Android 15 to PlayStation Portal",
+    "summary": "Security researcher Andy Nguyen (TheFloW) released Q-HEN, an open-source exploit and custom firmware installer that flashes an Android 15 Generic System Image onto Sony's streaming-only PlayStation Portal. The mod preserves native controls, haptics, dual virtual touchpads, the RGB lightbar, Bluetooth, and PlayStation Link audio while opening roughly 6.3 GB of usable storage for local emulation, Moonlight, and Steam Link. Compatibility is limited to original models (CFI-Y1000, CFI-Y1001, CFI-Y1016) running firmware 7.3.0 or earlier—Sony patched the underlying vulnerabilities in 7.3.2 and 8.0.0, and newer 128 GB revisions are unsupported. Turning Sony's tethered streaming accessory into an open Android handheld unlocks a massive second life for legacy-firmware units, though installation requires an x86-64 Linux host and wipes existing user data."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "ghost-of-yotei-kytyps5-pc-port",
+    "badge": "Emulation",
+    "headline": "Unofficial 'yotei-port' Boots Ghost of Yōtei on PC via Modified KytyPS5",
+    "summary": "Developer alielmorsy published yotei-port, an open-source Windows adaptation of Sony's PS5 sequel built on a specialized fork of the KytyPS5 emulator. Rather than a full static source recompilation, the hybrid setup runs the game's x86-64 CPU code natively while replacing PS5 system libraries and ahead-of-time recompiling shaders to Vulkan/SPIR-V using users' own legally dumped game files. Community patches already inject PC-exclusive features missing on console—NVIDIA DLSS upscaling, AMD FidelityFX Frame Generation, hardware ray tracing, and an unlocked Quality-mode frame rate—though early v0.4.0/v0.5.0 builds remain rough, hitting 28–40 FPS on a Ryzen 7 5700X3D/RTX 3070 Ti (dropping to 17–24 FPS in combat) and ~52 FPS on a 9800X3D/RTX 4080 Super amid missing water, black sun blocks, and crashes. Modern PS5 emulation is rapidly narrowing the gap to playable day-one PC adaptations by pairing native x86-64 execution with targeted shader-recompilation forks—even before official ports arrive."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "rtx-5090-unofficial-sli-3dmark",
+    "badge": "Hardware Mod",
+    "headline": "Overclockers Revive NVIDIA SLI Unofficially on GeForce RTX 5090",
+    "summary": "Enthusiast overclockers have enabled unofficial SLI multi-GPU support on NVIDIA's flagship GeForce RTX 5090, resurrecting a feature NVIDIA abandoned years ago for consumer cards. The setup is limited to synthetic benchmarks for now, but it was enough to capture second and third place on 3DMark leaderboards. It lands alongside a broader wave of late-December GeForce tinkering that also sees modders unlocking disabled CUDA cores on older Turing and Ada silicon. Even without official driver support, low-level multi-GPU hacks are still letting extreme benchmarkers extract headroom out of Blackwell silicon that NVIDIA leaves on the table."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "pc-gaming-scene",
+    "section_title": "PC Hardware, Gaming & Scene",
+    "id": "nova-lake-zen-6-npu-oc-medusa-point",
+    "badge": "Hardware",
+    "headline": "Intel 'Nova Lake-S' & AMD 'Zen 6' Point to NPU Overclocking Ahead of CES 2027",
+    "summary": "Pre-CES 2027 leaks indicate both CPU giants are opening up AI silicon tuning on desktop platforms: leaker Jaykihn reports Intel's upcoming Nova Lake-S chips will pair a 6th-gen NPU with an unlocked clock generator, while AMD's Zen 6 desktop lineup is also rumored to gain NPU overclocking. Separately, laptop vendor MECHREVO teased its CES 2027 gaming line confirming AMD's Ryzen AI 9 590HX 'Medusa Point' mobile processor—a 22-core, 44-thread Zen 6 chip—alongside GeForce RTX 5090 configurations. With consumer GPU launches squeezed by memory costs and AI datacenter demand, unlocked NPUs and higher-thread Zen 6 mobile silicon are shaping up to be the marquee enthusiast hooks at CES 2027."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "liverpool-villa-matchday-preview",
+    "badge": "Liverpool · Matchday",
+    "headline": "Flu Bug, Thin Bench, Top-Four Heat: Liverpool Walk Into Villa Park Shorthanded",
+    "summary": "Fourth-placed Liverpool (30 points) close out 2026 away at fifth-placed Aston Villa today (2:15 p.m. CRC / 20:15 GMT), trying to shake off a frustrating 1–1 Boxing Day draw against Hull City. Manager Andoni Iraola confirmed a rolling illness has swept the camp—\"we are now losing almost every day\" with \"someone new coming with a temperature\"—leaving Bradley Barcola (illness) and Cody Gakpo (\"niggles\") facing late fitness tests while Virgil van Dijk (knee) remains doubtful after missing five straight games. Milos Kerkez serves a one-match ban (fifth yellow) alongside sidelined Ryan Gravenberch, Hugo Ekitike (Achilles, likely out until February), Conor Bradley, Wataru Endo, and Vitezslav Jaros, though Ronald Araujo returns from suspension. Unai Emery's Villa have holes of their own, missing suspended Joao Gomes plus injured Amadou Onana and Leon Goretzka, with Victor Lindelof doubtful. With only one spot separating Liverpool (4th) and Villa (5th), a cobbled-together back line and makeshift midfield face a real six-pointer before the January window opens."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "liverpool-january-exits-contracts",
+    "badge": "Liverpool · Transfers",
+    "headline": "Chiesa Favors Roma Loan, Mac Allister Keeps His Cool, Red Bull Eyes Danns",
+    "summary": "Federico Chiesa has reportedly chosen AS Roma for a January escape after logging just 283 minutes across 20 games in 2026, with Liverpool open to a six-month loan if wage terms align. On the contract front, Alexis Mac Allister (deal through June 2028) played down stalled extension talks with classic deadpan calm: \"If Liverpool decides to renew my contract, that would be wonderful. But if they don't think it's worth renewing, I'll thank them for the time we shared.\" Elsewhere, Red Bull clubs (RB Leipzig and Red Bull Salzburg) remain keen on 20-year-old striker Jayden Danns following Jurgen Klopp's earlier influence before taking the Germany job, with Monaco and Marseille also watching. Out on loan at Valencia, Harvey Elliott pushed back on early-termination chatter, saying he hopes to stay despite limited La Liga minutes and no break clause. Between fringe exits, a core midfielder's stalled deal, and Ekitike's injury dragging toward February, Liverpool's January choices will test how aggressively FSG backs Iraola mid-season."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "premier-league-january-window-gossip",
+    "badge": "Premier League · Window",
+    "headline": "48 Hours to January: £50m Amad Links, Striker Scarcity, and Donnarumma Noise",
+    "summary": "With the winter transfer window opening January 1, Manchester United winger Amad Diallo (24) is linked with a £50m reunion under former United boss Ruben Amorim at AC Milan, while PSG are also monitoring the situation. BBC Sport flagged a glaring Premier League goalscorer shortage outside Manchester City, Aston Villa, Leeds United, and Chelsea, putting targets like Vangelis Pavlidis (linked with Tottenham) and Jean-Philippe Mateta (linked with Manchester United) under the microscope. Defensively, Juventus are reportedly open to moving Lloyd Kelly below his €40m clause (Man Utd and Crystal Palace watching), while John Stones faces fresh speculation amid depth concerns. In goal, Italian reports relayed in gossip roundups claim Gianluigi Donnarumma is open to a Serie A return after a shaky spell at Manchester City, with Inter Milan making early soundings. None of these are done deals yet, but the sheer scarcity of proven finishers across the league could make January prices ugly very quickly."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "sports",
+    "section_title": "Sports: Football & MMA",
+    "id": "ufc-2027-roadmap-mcgregor",
+    "badge": "UFC / MMA",
+    "headline": "UFC Flips to 2027 With Dallas Headliner, McGregor Knee Scan, and Heavyweight Tease",
+    "summary": "After wrapping 2026 with UFC 335 in Las Vegas and UFC Fight Night: Adesanya vs. Kopylov in Riyadh, the promotion opens its 2027 slate in Dallas on January 16 with UFC Fight Night 296, headlined by Yair Rodriguez vs. Steve Garcia after the bout was shifted from late 2026. The card also features a welterweight clash between Daniel Rodriguez and Roberto Soldic at American Airlines Center. Away from the cage, Conor McGregor—sidelined since tearing his ACL and meniscus in his UFC 329 rematch with Max Holloway—announced a crucial medical scan on his surgically repaired right knee ahead of a targeted 2027 comeback, prompting Chael Sonnen to pitch a crossover-style scrap against Mike Perry. At heavyweight, Jon Jones has renewed talk of a comeback following Ciryl Gane's title defense over Josh Hokit at UFC 334. With featherweight contention shifting in Dallas and McGregor and Jones both teasing 2027 returns, Q1 matchmaking is about to get crowded—assuming everyone stays medically cleared."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "russia-ukraine-ceasefire-pow-swap",
+    "badge": "Conflict",
+    "headline": "Russia and Ukraine Trade Deadly Strikes Ahead of New Year Ceasefire and Major POW Swap",
+    "summary": "Hours before a fragile 48-hour New Year holiday ceasefire was set to take effect, Moscow and Kyiv exchanged long-range missile and drone attacks, even as both sides began a massive 1,400-person prisoner swap brokered with U.S. and UAE mediation. In the first phase on December 30, each side released 350 prisoners of war at the Belarus-Ukraine border. Localized holiday truces and prisoner swaps show narrow humanitarian channels remain open, even as core territorial talks stay stalled and infrastructure strikes continue."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "spain-king-nominates-pm-vote",
+    "badge": "Europe",
+    "headline": "Spain's King Nominates Right-Wing Leader to Face Parliamentary PM Vote",
+    "summary": "Spain's monarch has formally nominated the right-wing People's Party candidate to face a parliamentary confidence vote for prime minister. The far-right Vox party has pledged its full support for the bid, setting up a decisive shift in Madrid's governing coalition. A right-wing governing pact backed by Vox would reshape Spain's fiscal, immigration, and EU policy stances heading into 2027."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "geopolitics",
+    "section_title": "World & Geopolitics",
+    "id": "south-korea-blocks-naver-crypto-deal",
+    "badge": "Regulation",
+    "headline": "South Korean Regulator Blocks Naver's $11B Purchase of Crypto Exchange",
+    "summary": "South Korean competition regulators vetoed tech giant Naver's proposed $11 billion acquisition of a major cryptocurrency exchange. Officials warned the deal would have handed Naver undue vertical control over the issuance, distribution, and payment rails of stablecoins. Major Asian regulators are drawing hard antitrust lines around Big Tech controlling both consumer platforms and digital-asset payment infrastructure."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "florida-acusa-juan-carlos-tam-tigrillo",
+    "badge": "Justicia",
+    "headline": "Florida acusa a Juan Carlos Tam y a alias Tigrillo de vender cocaína a un agente encubierto",
+    "summary": "Autoridades en Florida presentaron acusaciones formales contra Guobin Tam Zhang (extraditado el 19 de diciembre), quien enfrenta siete cargos por tráfico de cocaína y lavado de dinero. Por su parte, Jeffry Oviedo Cerdas, alias Tigrillo, permanece en prisión preventiva en Costa Rica a la espera de su entrega a Estados Unidos. El caso refleja el avance de los procesos de extradición bilateral entre Costa Rica y EE. UU. en la persecución penal del narcotráfico transnacional."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "estadio-nacional-cooperacion-china",
+    "badge": "Política Exterior",
+    "headline": "Estadio Nacional recuperará su nombre para abrir la puerta a cooperación con China",
+    "summary": "El Instituto Costarricense del Deporte y la Recreación (Icoder) gestionó la terminación anticipada del contrato de patrocinio con el Instituto Nacional de Seguros (INS). Con el cambio, el inmueble retomará el nombre de Estadio Nacional ante la posibilidad de gestionar una inversión de mayor alcance con China. La decisión prioriza la relación de cooperación bilateral y posibles fondos chinos para infraestructura deportiva sobre un contrato local de patrocinio comercial."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "inspeccion-tecnica-vehicular-pendiente-2026",
+    "badge": "Transporte",
+    "headline": "Más de 180.000 vehículos siguen sin inspección técnica al cierre de 2026",
+    "summary": "Al cierre del año, más de 180.000 automotores mantienen pendiente la inspección técnica vehicular en el país. El operador confirmó citas disponibles en todas sus estaciones, horario especial el 31 de diciembre de 6:00 a. m. a 2:00 p. m., y ya permite adelantar la revisión de enero de 2027 para placas terminadas en 1. Conducir sin inspección al día expone a multas de tránsito y complica la circulación durante la temporada de vacaciones de fin e inicio de año."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "costa-rica",
+    "section_title": "Costa Rica",
+    "id": "ruta-27-ajuste-peajes-2027",
+    "badge": "Economía",
+    "headline": "Peajes de la Ruta 27 tendrán ajuste tarifario desde el 1.° de enero de 2027",
+    "summary": "A partir de las 00:00 horas del 1.° de enero entra en vigor la revisión ordinaria trimestral de los peajes en la Ruta 27. Con el ajuste, un vehículo liviano pagará ₡2.310 por sentido para completar el recorrido entre San José y Caldera. El ajuste impacta directamente a quienes viajan hacia el Pacífico central durante el arranque de la temporada seca y encarece los costos de transporte hacia el puerto de Caldera."
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-frostwire-ai-agents",
+    "badge": "P2P / AI",
+    "headline": "FrostWire shipped `fw`, a headless Rust BitTorrent client with `--json` output built for AI agents to keep open-weight models and datasets seeded after official download pages vanish.",
+    "summary": "TorrentFreak"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-ibm-visa-deadline",
+    "badge": "Workforce",
+    "headline": "IBM Consulting's December 31 deadline hits tomorrow for affected U.S. H-1B and green-card-sponsored employees to relocate to an international office or take roughly three months of severance.",
+    "summary": "Law Commentary"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-withings-grapheneos",
+    "badge": "Privacy",
+    "headline": "Withings reversed its ban on GrapheneOS following user backlash, restoring companion app access for owners running the privacy-hardened Android OS.",
+    "summary": "Withings Community"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-geforce-cuda-core-unlock",
+    "badge": "GPU Mod",
+    "headline": "Following the RTX 4080 unlock, GeForce modders are reactivating disabled CUDA cores on mainstream cards—turning GTX 1660 SUPER into 1660 Ti and giving an RTX 2060 nearly 50% more cores.",
+    "summary": "VideoCardz"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-bristol-city-ramsey",
+    "badge": "EFL",
+    "headline": "Bristol City appointed Oxford United boss Aaron Ramsey as their new head coach.",
+    "summary": "BBC Sport Football"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-freedman-diriyah-exit",
+    "badge": "Football",
+    "headline": "Dougie Freedman left his role at Saudi Arabian side Diriyah amid reports linking him with a return to the Premier League.",
+    "summary": "BBC Sport Football"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-pope-us-cuba-dialogue",
+    "badge": "Diplomacy",
+    "headline": "The Pope called for \"constructive dialogue\" between the United States and Cuba following the U.S. strike on a military facility in Havana.",
+    "summary": "Semanario Universidad"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "wire",
+    "section_title": "The Wire",
+    "id": "wire-cr-ian-martinez-athlete",
+    "badge": "Costa Rica",
+    "headline": "La Jornada named basketball player Ian Martínez Costa Rica's 2026 Athlete of the Year, with honorable mentions for Neshy Lindo and Alondra Ortiz.",
+    "summary": "Delfino.cr"
+  },
+  {
+    "date": "2026-12-30",
+    "edition_number": 6,
+    "section": "deep-dive",
+    "section_title": "Deep Dive",
+    "id": "aeon-what-is-a-non-foolish-risk",
+    "badge": "Aeon Essays",
+    "headline": "What Is a Non-Foolish Risk?",
+    "summary": "Philosopher Duncan Pritchard challenges how we usually weigh gambles—from everyday choices to life-altering bets. Rather than leaning solely on probabilities and expected payouts, he proposes a sharper theory of risk built around how easily things could have gone wrong, offering a practical compass for navigating uncertainty in 2027."
+  },
+  {
     "date": "2026-12-29",
     "edition_number": 5,
     "section": "ai-tech",

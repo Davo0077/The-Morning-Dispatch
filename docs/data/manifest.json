@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-29T15:04:51.417Z",
-  "latest_date": "2026-12-29",
-  "edition_count": 5,
+  "generated_at": "2026-12-30T18:44:22.440Z",
+  "latest_date": "2026-12-30",
+  "edition_count": 6,
   "editions": [
+    {
+      "date": "2026-12-30",
+      "display_date": "Wednesday, December 30, 2026",
+      "edition_number": 6,
+      "lead_headline": "Díaz-Canel Vows Defiance After Havana Strike as Switzerland Offers to Mediate",
+      "reading_time_minutes": 9,
+      "weather_summary": "San José / GAM: 28°C · Clear sky"
+    },
     {
       "date": "2026-12-29",
       "display_date": "Tuesday, December 29, 2026",
