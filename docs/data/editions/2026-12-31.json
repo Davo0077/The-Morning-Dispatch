@@ -1,0 +1,584 @@
+{
+  "edition_number": 7,
+  "date": "2026-12-31",
+  "display_date": "Thursday, December 31, 2026",
+  "masthead_note": "Issue No. 7 — New Year's Eve broadsheet: Hormuz crude jitters, a five-goal Villa Park ambush, and dormant Turing silicon woken from slumber.",
+  "reading_time_minutes": 9,
+  "weather": {
+    "city": "San José / GAM",
+    "temp_c": 27,
+    "high_c": 27,
+    "low_c": 19,
+    "precip_prob": 76,
+    "condition": "Mainly clear",
+    "summary_es": "Mayormente despejado · Máx 27° / Mín 19° · Lluvia 76%"
+  },
+  "lead": {
+    "id": "lead-iran-locked-loaded-trump-strikes-oil",
+    "section": "geopolitics",
+    "badge": "Front Page Lead",
+    "headline": "Iran Warns It Is 'Locked and Loaded' as Trump Weighs New Strikes, Sending Oil Up More Than 6%",
+    "dek": "Tehran threatens a severe regional response after reports the White House discussed resuming major combat operations, rattling global energy markets on the final day of 2026.",
+    "body_paragraphs": [
+      "Crude markets closed out 2026 on edge after reports on Thursday that U.S. President Donald Trump discussed resuming major combat operations against Iran during a Wednesday White House meeting aimed at forcing Tehran back to the negotiating table. Oil prices jumped more than 6% on the news, with Brent crude climbing toward $88–$89 a barrel amid fresh reports of tanker incidents in the Strait of Hormuz.",
+      "Iranian Foreign Minister Abbas Araghchi fired back from Minab, declaring that Iran's armed forces are \"locked and loaded\" and \"more ready for war than any time before.\" He warned that any renewed American military action would trigger a severe regional response.",
+      "The standoff caps a year defined by Middle East stalemate and Washington's economic pressure campaign on Iranian energy exports—leaving energy traders and Gulf capitals bracing for potential escalation as 2027 begins."
+    ],
+    "why_it_matters": "A renewed U.S. bombing campaign against Iran would immediately threaten Strait of Hormuz shipping lanes and inject fresh energy inflation into the global economy entering 2027.",
+    "takeaway_tier": "high",
+    "hero_image": {
+      "src": "assets/heroes/2026-12-31.jpg",
+      "alt": "Editorial woodcut illustration of an oil tanker passing through a narrow maritime strait flanked by cliffs and crimson radar trajectory lines on warm newsprint.",
+      "caption": "Illustration · The Morning Dispatch"
+    },
+    "sources": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+      }
+    ]
+  },
+  "widgets": {
+    "liverpool": {
+      "title": "Liverpool FC",
+      "last_result": "Aston Villa 2–5 Liverpool (Premier League · Dec 30, 2026)",
+      "next_fixture": "Coventry City (H) · Premier League · Sat, Jan 2 · 9:00 a.m. CRC (15:00 GMT)",
+      "pulse": "4th (30 pts, 17 GP). Van Dijk back running on grass; Monaco talks active for Lamine Camara; Leoni returns after 15 months out."
+    },
+    "ufc": {
+      "title": "UFC / MMA Radar",
+      "next_event": "UFC Fight Night: Rodríguez vs. Garcia · Jan 16, 2027 (Dallas)",
+      "main_event": "Yair Rodríguez vs. Steve Garcia",
+      "notes": "2027 opener leads into UFC 336 (Van vs. Kape, Jan 30) and UFC 337 (Strickland vs. Imavov 2, Feb 20); Costa–Stirling callout heats up."
+    },
+    "scene_decomp_watch": {
+      "title": "Decomp & Scene Watch",
+      "decomp_highlight": "Static recompilation closed 2026 well beyond N64: original Xbox toolkit xboxrecomp, PS3 native port effort HeavenlyPort (Heavenly Sword), and Wii Metroid Prime Trilogy recomp zebes pushed fresh C++/Vulkan milestones—while PS5 REBORN v2.1 Beta brought 1080p60 browser streaming to jailbroken PS5s.",
+      "scene_highlight": "Cracker voices38 closed the year with a native Denuvo crack for Crimson Desert Enhanced while pushing back against Ring -1 hypervisor shortcuts—even as Irdeto escalates federal DMCA subpoenas after Valve handed over seven Steam accounts and Reddit contested user-data demands."
+    }
+  },
+  "sections": [
+    {
+      "id": "ai-tech",
+      "title": "AI & Tech",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "claude-opus-5-6-vs-gpt-6-3-astra",
+          "badge": "Model Benchmarks",
+          "headline": "Claude Opus 5.6 Takes the Coding Crown; GPT-6.3 Astra Fires Back in Science & Multimodality",
+          "summary": "December's flagship showdown ends 2026 in a genuine split decision between Anthropic's Claude Opus 5.6 (Dec. 21) and OpenAI's GPT-6.3 Astra (Dec. 11). Both pack 1M-token context windows and adjustable reasoning effort, but Artificial Analysis's Intelligence Index (v5.1) gives Opus 5.6 (Max) a slight overall edge (~65 vs. ~61.4–64.0) alongside a commanding lead on Terminal-Bench 4.1 (~73.2% vs. 66.2%–67.3%) and stronger AA-Omniscience accuracy. GPT-6.3 Astra counters by winning Terminal-Bench-Science 0.1 (~78.9%–82.9%) and dense PDF reasoning while adding native audio and video comprehension—and Opus 5.6 undercuts Astra on API pricing at $4/$20 per million tokens versus $8/$40.",
+          "why_it_matters": "For builders shipping code and terminal agents, Opus 5.6 offers higher reliability at half the token cost, while OpenAI owns the multimodal and scientific bench—no single lab sweeps the board anymore.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2026-12-31-ai-tech.jpg",
+            "alt": "Editorial woodcut illustration of twin geometric balance scales weighing crystalline prisms with crimson precision lines on warm newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            },
+            {
+              "label": "Artificial Analysis",
+              "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "label": "Emergent.sh",
+              "url": "https://emergent.sh/learn/claude-opus-5-6-benchmarks"
+            }
+          ]
+        },
+        {
+          "id": "localllama-december-open-weights-haul",
+          "badge": "Open Weights",
+          "headline": "LocalLLaMA's December Haul: Qwen4-35B-A3B, DeepSeek DSV4.1 Flash, and MiniCPM-o 5.5",
+          "summary": "Open-weight releases closed 2026 squarely aimed at prosumer hardware. Alibaba shipped Qwen4-35B-A3B, a sparse Mixture-of-Experts model activating just 3B parameters per token across a 1M-token context window designed to fit 16GB–32GB VRAM setups with system RAM spillover. DeepSeek's DSV4.1 Flash 1214 drew heavy r/LocalLLaMA adoption for staying coherent even in aggressive 2-bit GGUF quants, while OpenBMB wrapped the month with MiniCPM-o 5.5, a full-duplex omni-modal agent tuned to run locally on consumer rigs and iPads.",
+          "why_it_matters": "Sparse MoEs and ultra-low-bit quantization have quietly pushed local open weights past mid-tier paid APIs for everyday coding and agent loops.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "PromptQuorum",
+              "url": "https://www.promptquorum.com/local-llms/local-llm-model-updates"
+            },
+            {
+              "label": "Reddit (r/LocalLLM)",
+              "url": "https://www.reddit.com/r/LocalLLM/comments/1ye2oer/which_is_the_best_local_llm_in_dec_2026_for_a_16/"
+            }
+          ]
+        },
+        {
+          "id": "us-agencies-crypto-risk-ai-recon-numa",
+          "badge": "AI Security",
+          "headline": "U.S. Agencies Flag Exposed Crypto Standards After AI Math Shortcuts as Recon Agents Probe Live APIs",
+          "summary": "Cybersecurity closed the year on two parallel AI fronts. On December 30, the NSA, CISA, and ONCD issued joint guidance naming legacy public-key standards—including DSA, older Diffie-Hellman groups, and pairing-based curves—that require immediate migration following recent AI-assisted mathematical shortcuts. Separately, threat researchers detailed how an autonomous AI harness dubbed Numa probed HaloPSA ticket APIs days before the Halo2Shell (CVE-2026-160777) exploit chain went public.",
+          "why_it_matters": "AI has moved out of security slide decks and into active operations, accelerating both cryptographic deprecation timelines and automated vulnerability discovery.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "AI TL;DR Digest",
+              "url": "https://buttondown.com/ai-tldr/archive/aitldr-daily-digest-december-31-2026/"
+            },
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+            },
+            {
+              "label": "Ars Technica",
+              "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-gaming-scene",
+      "title": "PC Hardware, Gaming & Scene",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "gtx-1650-tu106-cuda-tensor-unlock",
+          "badge": "Hardware Mod",
+          "headline": "Modder Unlocks 157% More CUDA Cores and Dormant Tensor Cores on Rare TU106 GeForce GTX 1650",
+          "summary": "GitHub tinkerer ZuzeTt used the open-source USB utility nv-uefi-unlocker—requiring no permanent VBIOS flash—to reawaken fused-off silicon on a rare TU106-based KFA2 GeForce GTX 1650 EX Plus. Active CUDA cores jumped 157% from 896 to 2,304, matching an RTX 2070, while dormant Tensor and Ray Tracing cores sprang back to life and pushed mixed-precision throughput from ~0.41 TFLOPS past 16 TFLOPS. In early Linux tests of Cyberpunk 2077 at 1080p, baseline performance rose roughly 39% before DLSS, though the card's physical 4 GB VRAM and 90 W cap keep heavy workloads in check and sleep-wake quirks remain.",
+          "why_it_matters": "Amid 2026's memory squeeze and steep GPU prices, pre-OS UEFI unlockers prove recycled mid-tier dies can still yield substantial dormant DLSS and local-compute headroom.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2026-12-31-pc-gaming-scene.jpg",
+            "alt": "Editorial woodcut illustration of a rectangular GPU silicon die with dark hatched blocks lighting up along crimson circuit traces on warm newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "VideoCardz",
+              "url": "https://videocardz.com/newz/modder-unlocks-157-more-cuda-cores-and-tensor-cores-on-geforce-gtx-1650"
+            },
+            {
+              "label": "TechPowerUp",
+              "url": "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool"
+            }
+          ]
+        },
+        {
+          "id": "ps5-reborn-v2-1-browser-streaming",
+          "badge": "PS5 Homebrew",
+          "headline": "PS5 REBORN v2.1 Beta Brings Capture-Card-Free 1080p60 Browser Streaming to Jailbroken Consoles",
+          "summary": "PlayStation 5 homebrew utility PS5 REBORN has reached version 2.1 Beta, letting jailbroken consoles stream gameplay directly to web browsers without an HDMI capture card or PC companion app. Built on the open-source PS5 Web Stream project, it taps the console's hardware H.264 encoder and AAC audio pipeline for up to 1080p at 60 FPS with configurable bitrates from 5 to 32 Mbps, private sharing links, chat overlays, and OBS browser-source support, plus experimental support for select 13.xx and 14.xx firmware versions.",
+          "why_it_matters": "Native hardware-encoded browser streaming strips away external capture gear for console researchers, modders, and homebrew developers.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "VideoCardz",
+              "url": "https://videocardz.com/newz/ps5-homebrew-adds-1080p60-gameplay-streaming-without-a-capture-card"
+            }
+          ]
+        },
+        {
+          "id": "voices38-native-denuvo-irdeto-subpoenas",
+          "badge": "DRM & Scene",
+          "headline": "Cracker voices38 Closes 2026 With Native Denuvo Drops While Irdeto Pushes Federal Subpoenas",
+          "summary": "While late-2026 Denuvo environment and CPU-timing checks have largely blunted the risky Ring -1 hypervisor workarounds that required disabling Windows Secure Boot, anonymous cracker voices38 ended December still shipping traditional reverse-engineered releases—including an updated crack for Crimson Desert Enhanced Edition and its DLC. On the legal front, Irdeto's September federal DMCA suit has widened into an unmasking campaign: court filings indicate Valve handed over data on seven Steam accounts and Discord provided limited logs, while Reddit resisted subpoenas on First Amendment and privacy grounds.",
+          "why_it_matters": "The DRM standoff enters 2027 split between tighter hardware-timing defenses and an escalating U.S. federal subpoena battle over platform anonymity.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "TweakTown",
+              "url": "https://www.tweaktown.com/news/114943/denuvo-still-hasnt-found-cracker-voices38-even-after-valve-handed-over-seven-steam-accounts/index.html"
+            },
+            {
+              "label": "iXBT Games",
+              "url": "https://ixbt.games/en/news/2026/12/26/hacker-voices38-cracks-denuvo-in-crimson-desert-again-now-the-enhanced-edition-and-charting-the-unknown-dlc.html"
+            },
+            {
+              "label": "Reddit (r/CrackWatch)",
+              "url": "https://www.reddit.com/r/CrackWatch/comments/1x9r40n/court_approves_voices38_subpoenas_after_denuvo/"
+            }
+          ]
+        },
+        {
+          "id": "thick-as-thieves-open-source-release",
+          "badge": "Open Source",
+          "headline": "Warren Spector's Co-Op Stealth Game 'Thick As Thieves' Goes Open-Source Seven Months After Launch",
+          "summary": "OtherSide Entertainment, led by Deus Ex veteran Warren Spector and Paul Neurath, has published the source code for its May 2026 stealth-heist game Thick As Thieves on GitHub under an MIT license, alongside asset packages licensed under Creative Commons (CC BY 4.0). Following earlier layoffs and an August pivot to peer-to-peer multiplayer, the studio stripped out proprietary Unreal Engine 5 binaries and select third-party middleware while keeping the Steam build playable via P2P and solo modes.",
+          "why_it_matters": "Open-sourcing both code and assets just seven months post-launch sets a rare preservation benchmark for commercial games winding down official support.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "TechPowerUp",
+              "url": "https://www.techpowerup.com/356294/co-op-stealth-game-thick-as-thieves-goes-open-source-just-7-months-after-launch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports: Football & MMA",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "liverpool-5-2-aston-villa-comeback",
+          "badge": "Liverpool · Matchday",
+          "headline": "Liverpool Erupt for Five Goals in Historic 5–2 Comeback at 10-Man Aston Villa",
+          "summary": "Liverpool closed out 2026 in chaotic style at Villa Park on Wednesday, erasing a 2–0 deficit from Pau Torres (21') and a John McGinn penalty (26') after Tyrone Mings was sent off via VAR upgrade for a straight-leg tackle on Alexis Mac Allister. Trey Nyoni (45+8'), Mac Allister (62'), Federico Chiesa (71', with his first touch off the bench), Lewis Koumas (87'), and Florian Wirtz (89') fired five unanswered goals—making Liverpool the first side in Premier League history to win an away game by three after trailing by two. Mings later insisted he was \"not sorry\" for the tackle itself, while 20-year-old defender Giovanni Leoni made an emotional late cameo after 15 months out with an ACL tear.",
+          "why_it_matters": "The rout keeps Liverpool 4th on 30 points (17 GP) heading into Saturday's home clash with Coventry City (Jan. 2, 9:00 a.m. CRC) while restoring crucial attacking confidence.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2026-12-31-sports.jpg",
+            "alt": "Editorial woodcut illustration of stadium floodlights illuminating a football goal net crossed by five sweeping crimson ball-trajectory arcs on warm newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Liverpool FC",
+              "url": "https://www.liverpoolfc.com/matches/mens-team/aston-villa-v-liverpool-english-premier-league-20261230"
+            },
+            {
+              "label": "beIN Sports",
+              "url": "https://www.beinsports.com/en-asia/football/premier-league/articles/iraola-liverpools-win-over-villa-was-like-having-three-different-games-2026-12-31"
+            },
+            {
+              "label": "This Is Anfield (Mings)",
+              "url": "https://www.thisisanfield.com/2026/12/tyrone-mings-red-card-tackle-mac-allister-apology-liverpool/"
+            },
+            {
+              "label": "This Is Anfield (Leoni)",
+              "url": "https://www.thisisanfield.com/2026/12/giovanni-leoni-liverpool-comeback-15-months-iraola/"
+            }
+          ]
+        },
+        {
+          "id": "liverpool-lamine-camara-van-dijk-grass",
+          "badge": "Liverpool · Window",
+          "headline": "Liverpool Hold Lamine Camara Talks With Monaco as Van Dijk Returns to Grass Training",
+          "summary": "Ahead of tomorrow's January window opening, Liverpool are in active discussions with AS Monaco over 22-year-old midfielder Lamine Camara, though the Ligue 1 club prefers a pre-agreement for a summer arrival similar to Liverpool's Jérémy Jacquet deal—even as Monaco face pressure to raise over €50 million for financial watchdogs. At the AXA Training Centre, captain Virgil van Dijk shared encouraging footage running with a ball on grass after missing six straight matches with persistent knee swelling, while Federico Chiesa remains linked with a January loan to Roma despite his Villa Park cameo.",
+          "why_it_matters": "Seeing Van Dijk back on grass eases immediate defensive alarm while Liverpool work the January market with an eye on summer midfield succession.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "This Is Anfield (Van Dijk)",
+              "url": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-injury-update-axa-training-centre/"
+            },
+            {
+              "label": "This Is Anfield (Camara)",
+              "url": "https://www.thisisanfield.com/2026/12/liverpool-lamine-camara-talks-monaco-summer-deal/"
+            },
+            {
+              "label": "Football365",
+              "url": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer"
+            }
+          ]
+        },
+        {
+          "id": "arsenal-six-clear-city-donnarumma-utd-pochettino",
+          "badge": "Premier League",
+          "headline": "Arsenal Stretch Lead to Six Points as City Bench Donnarumma and Man Utd 'Click' Under Pochettino",
+          "summary": "Arsenal rallied past Fulham 2–1 via Piero Hincapié and Christos Tzolis to stay six points clear atop the Premier League, capping a bright week in which 17-year-old Max Dowman signed his first pro contract through 2029. Manchester City stumbled to a 0–0 draw at Everton after Enzo Maresca dropped error-prone keeper Gianluigi Donnarumma—reportedly tracked by Inter Milan—for Gerónimo Rulli's debut clean sheet. Meanwhile, Manchester United beat Sunderland 2–0 to climb to 15th, with Kobbie Mainoo telling BBC Sport that Mauricio Pochettino's methods have finally \"clicked\" after 10 games.",
+          "why_it_matters": "Arsenal carry genuine breathing room into 2027 while City's goalkeeping shake-up adds fresh fuel to January transfer talk.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "BBC Sport (Mainoo)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC Sport (Dowman)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "dave.sport",
+              "url": "https://dave.sport/news/man-city-news-today-30-december-2026/"
+            }
+          ]
+        },
+        {
+          "id": "ufc-q1-2027-slate-van-kape-strickland-imavov",
+          "badge": "UFC / MMA",
+          "headline": "UFC Maps Out Loaded Q1 2027 Slate Led by Van–Kape and Strickland–Imavov 2",
+          "summary": "Coming off UFC 335's 58-second stunner where Diego Lopes knocked out Charles Oliveira for the BMF belt, the UFC's post-hiatus 2027 calendar opens fast: Yair Rodríguez vs. Steve Garcia headlines Dallas on January 16, followed by Sean Brady vs. Gabriel Bonfim in Las Vegas on January 23. Two major PPV cards anchor winter—UFC 336 in Toronto (Jan. 30, flyweight champion Joshua Van vs. Manel Kape) and UFC 337 in Orlando (Feb. 20, middleweight rematch Sean Strickland vs. Nassourdine Imavov 2 alongside Jorge Masvidal vs. Mike Perry)—while Paulo Costa fired back at Navajo Stirling's callout and Conor McGregor continues knee-surgery rehab.",
+          "why_it_matters": "Two title fights inside the first eight weeks of 2027 mean division logjams at flyweight and middleweight are about to clear in a hurry.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Forbes",
+              "url": "https://www.forbes.com/sites/brianmazique/2026/12/29/the-ufc-has-2-title-fights-booked-to-start-2027-but-jorge-masvidal-vs-mike-perry-may-be-the-one-casual-fans-watch/"
+            },
+            {
+              "label": "MMA News",
+              "url": "https://www.mmanews.com/article/mma-news-today-december-28-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geopolitics",
+      "title": "World & Geopolitics",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "ukraine-russia-new-year-truce-kharkiv-swap",
+          "badge": "Conflict",
+          "headline": "48-Hour New Year Truce Opens With 350-for-350 POW Swap—and a Fatal Kharkiv Drone Strike",
+          "summary": "A fragile U.S.- and UAE-brokered 48-hour New Year ceasefire between Russia and Ukraine opened under immediate strain on Thursday. Kharkiv's mayor reported a teenager was killed and two family members injured when a Russian Molniya drone struck a civilian car on the first day of the truce, while Moscow accused Kyiv of hundreds of front-line violations. Even so, both sides completed another 350-for-350 prisoner of war exchange across December 30–31, extending the largest winter swap series of the conflict.",
+          "why_it_matters": "Humanitarian POW channels are holding even as immediate truce violations underscore how far both capitals remain from a durable 2027 settlement.",
+          "takeaway_tier": "standard",
+          "image": {
+            "src": "assets/sections/2026-12-31-geopolitics.jpg",
+            "alt": "Editorial woodcut illustration of a winter border checkpoint gate divided by an olive branch and a broken crimson trajectory line on warm newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "Kyiv Independent",
+              "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
+            }
+          ]
+        },
+        {
+          "id": "jd-vance-absence-cuba-strikes-backlash",
+          "badge": "Americas",
+          "headline": "Questions Swirl Around JD Vance's Absence as Global Backlash to Cuba Strikes Deepens",
+          "summary": "Vice President JD Vance remained in Ohio and out of public view while President Trump, Secretary of State Marco Rubio, and Defense Secretary Pete Hegseth fronted Monday's U.S. strikes on a Cuban naval facility—prompting scrutiny given Vance's non-interventionist record, even as aides said he was briefed and supports the mission. At the United Nations, U.S. diplomats dubbed Cuba the \"Houthis of the Caribbean\" while Russia, China, and Latin American voices condemned the attack, and U.S. lawmakers demanded sworn testimony on the intelligence behind it.",
+          "why_it_matters": "The diplomatic fallout is widening across the UN and Latin America while exposing subtle fault lines inside Washington's own foreign-policy coalition.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss"
+            },
+            {
+              "label": "Semanario Universidad",
+              "url": "https://semanariouniversidad.com/mundo/potencias-hacen-fuertes-criticas-en-la-onu-al-ataque-de-eeuu-contra-cuba/"
+            },
+            {
+              "label": "CNN",
+              "url": "https://edition.cnn.com/2026/12/30/us/video/us-cuba-trump-permission-defend-intldsk"
+            }
+          ]
+        },
+        {
+          "id": "us-ban-chinese-connected-cars-2042",
+          "badge": "Trade & Tech",
+          "headline": "Why the U.S. Banned Chinese Connected Cars Until at Least 2042",
+          "summary": "Going well beyond earlier 100% tariffs, the U.S. Connected Vehicle Security Act prohibits the import, manufacture, and sale of Chinese motor vehicles and connected-vehicle technology until at least 2042, alongside restrictions covering Russia, Iran, and North Korea. Supporters framed internet-connected EVs as potential \"surveillance packages on wheels\" while shielding Detroit from heavily subsidized rivals; Beijing condemned the statute as politicizing trade and vowed to defend its rights.",
+          "why_it_matters": "Locking a statutory import ban into law through 2042 cements a multi-decade decoupling across automotive hardware and vehicle software.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "california-storm-rose-parade-postponed",
+          "badge": "Weather",
+          "headline": "Relentless Storm Forces First-Ever Postponement of California's Rose Parade",
+          "summary": "An extreme New Year's storm barreling across California knocked out power to more than 25,000 customers, delayed hundreds of flights, and forced Pasadena's Rose Parade to be postponed for the first time in its history. Forecasters warned of 3 to 8 inches of rain and potentially catastrophic flooding across Southern California over a 36-hour window, triggering evacuation orders across hundreds of properties.",
+          "why_it_matters": "An atmospheric river hitting peak holiday travel highlights the growing vulnerability of Southern California's drainage and power grid to extreme winter deluge.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "costa-rica",
+      "title": "Costa Rica",
+      "lang": "es",
+      "stories": [
+        {
+          "id": "el-pais-delfino-explotacion-banano-sixaola",
+          "badge": "Ambiente y Derechos",
+          "headline": "Fotorreportaje de El País expone trabajo infantil y agroquímicos tras el banano en Sixaola",
+          "summary": "Un fotorreportaje publicado en la sección América Futura del diario español El País —basado en el proyecto documental 'Peel it good' de la artista visual Glorianna Ximendaz— documentó graves denuncias laborales y ambientales en las fincas bananeras de Sixaola, Limón. La investigación recoge testimonios de menores que trabajan desde los 8 años en largas jornadas, afectaciones visuales y casos de ceguera vinculados a la exposición intensiva a agroquímicos, así como contaminación en los ríos de la cuenca fronteriza. Delfino.cr retomó el reportaje para cuestionar la brecha entre la imagen verde de Costa Rica y las condiciones en el Caribe.",
+          "why_it_matters": "Golpea de lleno la credibilidad internacional de la marca sostenible costarricense en una de sus principales industrias agrícolas de exportación.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2026-12-31-costa-rica.jpg",
+            "alt": "Ilustración editorial en grabado de hojas de banano junto a un río sinuoso atravesado por líneas geométricas carmesí sobre papel periódico.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Delfino.cr",
+              "url": "https://delfino.cr/2026/12/el-mito-del-paraiso-sostenible-explotacion-y-veneno-tras-el-banano-tico"
+            },
+            {
+              "label": "El País",
+              "url": "https://elpais.com/america-futura/2026-12-26/mas-alla-de-la-cascara-las-consecuencias-ambientales-y-sociales-de-la-produccion-bananera-en-costa-rica.html"
+            }
+          ]
+        },
+        {
+          "id": "empuje-frio-11-cancelan-fiesta-hispanidad",
+          "badge": "Clima y Fin de Año",
+          "headline": "Empuje Frío n.º 11 trae ráfagas de hasta 85 km/h y cancelan celebración en la Hispanidad",
+          "summary": "El Instituto Meteorológico Nacional (IMN) advirtió que el empuje frío n.º 11 cierra el año con ráfagas de entre 40 y 60 km/h en el Valle Central y de hasta 85 km/h en montañas y el Pacífico Norte, además de lluvias dispersas en el Caribe. En paralelo, la Municipalidad de Montes de Oca confirmó la cancelación oficial de la fiesta de Año Nuevo en la Fuente de la Hispanidad luego de que las empresas productoras desistieran por falta de tiempo operativo para garantizar la seguridad, aunque espera retomar el evento el 31 de diciembre de 2027.",
+          "why_it_matters": "El descenso térmico, los fuertes vientos y la suspensión del festejo masivo en San Pedro modifican el cierre de año en la Gran Área Metropolitana.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "CRHoy (Empuje frío)",
+              "url": "https://crhoy.com/nacionales/empuje-frio-se-acerca-fuertes-vientos-marcaran-el-ultimo-dia-del-ano/"
+            },
+            {
+              "label": "Monumental",
+              "url": "https://www.monumental.co.cr/2026/12/31/mucho-frio-y-viento-en-ultimo-dia-del-ano-empuje-frio-11-ya-esta-sobre-el-pais/"
+            },
+            {
+              "label": "CRHoy (Hispanidad)",
+              "url": "https://crhoy.com/entretenimiento/cancelan-celebracion-de-ano-nuevo-en-la-fuente-de-la-hispanidad/"
+            },
+            {
+              "label": "Teletica",
+              "url": "https://www.teletica.com/entretenimiento/cancelada-este-ano-no-habra-fiesta-de-ano-nuevo-en-la-fuente-de-la-hispanidad_423787"
+            }
+          ]
+        },
+        {
+          "id": "jedo-saturada-14-jueces-hasta-2028",
+          "badge": "Justicia",
+          "headline": "Jurisdicción contra el Crimen Organizado cierra 2026 con solo 14 jueces y agendas llenas hasta 2028",
+          "summary": "Un reporte de La Nación expone la saturación crítica que enfrenta la Jurisdicción Especializada en Delincuencia Organizada (JEDO) al cierre de 2026: opera con apenas 14 jueces para atender un volumen creciente de macroprocesos penales. El cuello de botella mantiene sus agendas de juicios prácticamente colapsadas hasta finales de 2028, presionando los plazos de prisión preventiva y la resolución de causas complejas.",
+          "why_it_matters": "La falta de capacidad judicial amenaza con diluir el impacto de los golpes policiales y extradiciones contra estructuras criminales.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "La Nación",
+              "url": "https://www.nacion.com/politica/la-matematica-imposible-de-la-jedo-14-jueces/6CEWDQTJKJE6PNWSDSIYH6M7OU/story/"
+            }
+          ]
+        },
+        {
+          "id": "jps-segundo-consolacion-ruta-27-reversibilidad",
+          "badge": "Servicios",
+          "headline": "JPS juega hoy el Segundo de Consolación a las 5:00 p. m. y Ruta 27 anuncia reversibilidad",
+          "summary": "La Junta de Protección Social (JPS) realizará hoy jueves 31 de diciembre el Segundo Sorteo de Consolación (N.° 4934) en horario especial de las 5:00 p. m., con un premio mayor de ₡900 millones en tres emisiones, un plan total de ₡2.947 millones y fracciones a ₡1.500. De cara al retorno de vacacionistas, la Ruta 27 confirmó operativo de reversibilidad hacia San José para este domingo 3 de enero, con cierre hacia Caldera de 1:00 p. m. a 7:00 p. m. y carril reversible de 2:00 p. m. a 6:00 p. m.",
+          "why_it_matters": "Dos fechas y horarios clave para quienes siguen los sorteos de fin de año o planifican su regreso desde el Pacífico este fin de semana.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Delfino.cr (JPS)",
+              "url": "https://delfino.cr/2026/12/jps-segundo-sorteo-de-consolacion-repartira-900-millones-en-premio-mayor-este-31-de-diciembre"
+            },
+            {
+              "label": "Delfino.cr (Ruta 27)",
+              "url": "https://delfino.cr/2026/12/ruta-27-aplicara-operativo-de-reversibilidad-hacia-san-jose-este-domingo-3-de-enero"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wire_briefs": [
+    {
+      "id": "wire-anthropic-removes-sift-fingerprinting",
+      "tag": "Privacy",
+      "text": "Anthropic removed a quietly bundled Sift Science device-fingerprinting module from Claude Desktop and mobile apps—and deleted the collected telemetry—following developer backlash.",
+      "source": {
+        "label": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+      }
+    },
+    {
+      "id": "wire-amd-rdna5-192-cus-leak",
+      "tag": "AMD Leak",
+      "text": "Driver strings spotted in Adrenalin 26.12.1 point to AMD's RDNA 5 (GFX 13) doubling its ceiling to 12 Shader Engines, implying up to 192 CUs on a flagship die.",
+      "source": {
+        "label": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356292/amd-rdna-5-could-pack-up-to-192-cus-in-flagship-gpu"
+      }
+    },
+    {
+      "id": "wire-ddr4-prices-plunge-china",
+      "tag": "Memory",
+      "text": "Used DDR4 prices fell over 70% from 2026 peaks at Shenzhen's Huaqiangbei electronics market, with second-hand Samsung 16 GB sticks dropping from roughly 800 RMB to just over 200 RMB.",
+      "source": {
+        "label": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356284/used-ddr4-memory-prices-plummet-in-china-some-modules-down-over-70"
+      }
+    },
+    {
+      "id": "wire-hwmonitor-169-nova-lake",
+      "tag": "PC Tools",
+      "text": "CPUID released HWMonitor 1.69 with GeForce RTX 50 VRM efficiency monitoring and preliminary Intel Nova Lake support after a 16-core, 5.2 GHz Core Ultra 9 4950H surfaced on Geekbench.",
+      "source": {
+        "label": "VideoCardz",
+        "url": "https://videocardz.com/newz/hwmonitor-1-69-adds-geforce-rtx-50-vrm-efficiency-monitoring-and-intel-nova-lake-support"
+      }
+    },
+    {
+      "id": "wire-rx-9050-low-profile-japan",
+      "tag": "Budget GPU",
+      "text": "In 10-game testing by Hermitage Akihabara in Japan, Crowxis's low-profile Radeon RX 9050 delivered 82% of GeForce RTX 5050 performance at 64% of its price.",
+      "source": {
+        "label": "VideoCardz",
+        "url": "https://videocardz.com/newz/low-profile-radeon-rx-9050-delivers-82-of-rtx-5050-performance-at-64-of-its-price-in-japan"
+      }
+    },
+    {
+      "id": "wire-farke-leeds-contract-2029",
+      "tag": "Football",
+      "text": "Leeds United manager Daniel Farke signed a new contract extending his stay at Elland Road through 2029.",
+      "source": {
+        "label": "BBC Sport Football",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "id": "wire-maguire-penalty-error-panel",
+      "tag": "VAR / PL",
+      "text": "The Premier League's Key Match Incidents Panel ruled Harry Maguire should not have been awarded a penalty in Manchester United's 3–2 defeat at Arsenal on December 2.",
+      "source": {
+        "label": "BBC Sport Football",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "id": "wire-sudan-journalist-killed-gedaref",
+      "tag": "Sudan",
+      "text": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel in Gedaref amid multiple explosions across the eastern Sudanese city.",
+      "source": {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  ],
+  "deep_dive": {
+    "id": "quanta-disproof-flagship-hypothesis",
+    "source_label": "Quanta Magazine",
+    "headline": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "pitch": "For decades, theoretical computer scientists treated the Exponential Time Hypothesis—the assumption that hard problems like 3SAT cannot be solved meaningfully faster than exponential time—as a load-bearing pillar for hundreds of proofs. Erica Klarreich unpacks the breakthrough that upended that cornerstone, shaking up computational complexity and redrawing the map near P versus NP.",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "read_time": "12 min read",
+    "image": {
+      "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+      "alt": "Editorial illustration for Quanta Magazine depicting the disproof of a foundational computer science hypothesis.",
+      "caption": "Quanta Magazine · Illustration by Nash Weerasekera",
+      "credit": "Quanta Magazine"
+    }
+  }
+}

@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-30T18:44:22.440Z",
-  "latest_date": "2026-12-30",
-  "edition_count": 6,
+  "generated_at": "2026-12-31T16:05:45.512Z",
+  "latest_date": "2026-12-31",
+  "edition_count": 7,
   "editions": [
+    {
+      "date": "2026-12-31",
+      "display_date": "Thursday, December 31, 2026",
+      "edition_number": 7,
+      "lead_headline": "Iran Warns It Is 'Locked and Loaded' as Trump Weighs New Strikes, Sending Oil Up More Than 6%",
+      "reading_time_minutes": 9,
+      "weather_summary": "San José / GAM: 27°C · Mainly clear"
+    },
     {
       "date": "2026-12-30",
       "display_date": "Wednesday, December 30, 2026",
