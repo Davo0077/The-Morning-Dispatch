@@ -25,7 +25,7 @@
         "name": "VideoCardz",
         "url": "https://videocardz.com/rss-feed",
         "type": "rss",
-        "max_items": 6
+        "max_items": 8
       },
       {
         "name": "TechPowerUp",
@@ -124,9 +124,10 @@
       "site:reddit.com/r/CrackWatch OR site:reddit.com/r/PiratedGames Denuvo crack release voices38 bypass",
       "site:reddit.com/r/decomps release OR milestone OR news OR \"PC port\" OR recomp",
       "static recompilation PC port release OR Hookshot OR N64Recomp OR XenonRecomp OR emulation milestone",
-      "Denuvo cracked new release hypervisor bypass PC gaming scene",
+      "Denuvo cracked OR \"Denuvo Secure DLC\" OR non-hypervisor bypass PC gaming scene",
       "GPU market NVIDIA AMD Intel graphics card major hardware release leak",
-      "PC hardware mod OR GPU compatibility layer OR older GPU running modern game OR driver workaround"
+      "GPU hardware mod OR CUDA core unlock OR UEFI unlocker OR VBIOS soft-mod OR overclocking mod",
+      "GPU compatibility layer OR older GPU running modern game OR legacy GPU driver workaround"
     ],
     "sports": [
       "Liverpool FC latest news transfers shortlist injury lineup preview press conference",

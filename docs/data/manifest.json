@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-31T16:05:45.512Z",
-  "latest_date": "2026-12-31",
-  "edition_count": 7,
+  "generated_at": "2027-01-01T16:44:43.495Z",
+  "latest_date": "2027-01-01",
+  "edition_count": 8,
   "editions": [
+    {
+      "date": "2027-01-01",
+      "display_date": "Friday, January 1, 2027",
+      "edition_number": 8,
+      "lead_headline": "Grok 5 and River-1-Base Close Out 2026 With Trillion-Parameter Bravado—and Real Trade-Offs",
+      "reading_time_minutes": 9,
+      "weather_summary": "San José / GAM: 24°C · Partly cloudy"
+    },
     {
       "date": "2026-12-31",
       "display_date": "Thursday, December 31, 2026",
