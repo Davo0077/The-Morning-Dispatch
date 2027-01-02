@@ -1,0 +1,582 @@
+{
+  "edition_number": 9,
+  "date": "2027-01-02",
+  "display_date": "Saturday, January 2, 2027",
+  "masthead_note": "Issue No. 9 — Weekend broadsheet: Persian Gulf escalation, GitHub bots gone rogue, and unlocked Pascal silicon.",
+  "reading_time_minutes": 9,
+  "weather": {
+    "city": "San José / GAM",
+    "temp_c": 22,
+    "high_c": 23,
+    "low_c": 19,
+    "precip_prob": 100,
+    "condition": "Overcast",
+    "summary_es": "Nublado · Máx 23° / Mín 19° · Lluvia 100%"
+  },
+  "lead": {
+    "id": "us-israel-iran-strikes-moab-retaliation",
+    "section": "geopolitics",
+    "badge": "Front Page Lead",
+    "headline": "US and Israel Launch Massive Strikes on Iran, Drop 'Mother of All Bombs' on Farsi Island",
+    "dek": "Joint raids targeted Supreme Leader Mojtaba Khamenei and killed at least 161 in Iran as Tehran fired retaliatory drones and missiles across eight countries.",
+    "body_paragraphs": [
+      "The United States and Israel unleashed a massive, coordinated wave of airstrikes across Iran early Saturday, reigniting open warfare after months of stalled diplomacy. US Central Command released footage confirming American forces dropped a GBU-43/B Massive Ordnance Air Blast munition—the 9.8-ton 'Mother of All Bombs,' the largest non-nuclear weapon in the US arsenal—on Iran's Farsi Island, an Islamic Revolutionary Guard Corps (IRGC) base in the Persian Gulf.",
+      "The Guardian and BBC report that the campaign targeted Iran's Supreme Leader, Mojtaba Khamenei, alongside senior military leadership, signaling an explicit shift toward regime-change objectives. Iran's National Emergency Management Organization reported at least 161 people killed and 765 wounded nationwide, including 27 fatalities at an automobile factory.",
+      "Tehran responded immediately with drone and missile barrages aimed at US embassies, regional bases, and Israel—striking or triggering alerts across at least eight Middle Eastern countries, with explosions reported in Dubai, Qatar, Bahrain, and Saudi Arabia, and air defenses active in Israel, Jordan, and Kuwait. Iran also moved to restrict oil tanker passage in the Persian Gulf and Gulf of Oman, raising immediate alarm over a global energy shock."
+    ],
+    "why_it_matters": "Deploying the MOAB in combat and targeting Iran's supreme leader removes virtually every remaining guardrail against a wider regional war—putting Gulf energy chokepoints and millions of civilians directly in the line of fire.",
+    "takeaway_tier": "high",
+    "hero_image": {
+      "src": "assets/heroes/2027-01-02.jpg",
+      "alt": "Editorial woodcut engraving of a Persian Gulf strait and island horizon framed by radar arcs and crimson trajectory lines on warm cream newsprint.",
+      "caption": "Illustration · The Morning Dispatch"
+    },
+    "sources": [
+      {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "label": "The Guardian (Campaign)",
+        "url": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran"
+      },
+      {
+        "label": "The Guardian (Retaliation)",
+        "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran"
+      },
+      {
+        "label": "Semanario Universidad",
+        "url": "https://semanariouniversidad.com/mundo/iran-anuncia-161-muertos-por-bombardeos-de-israel-y-ee-uu-27-muertes-en-una-fabrica-de-automoviles/"
+      }
+    ]
+  },
+  "widgets": {
+    "liverpool": {
+      "title": "Liverpool FC",
+      "last_result": "Dec 30: Won 5–2 at Aston Villa (PL) · LIVE Jan 2 HT: 0–1 vs. Coventry (Torp 42')",
+      "next_fixture": "Tue, Jan 5 · 2:15 p.m. CRC — at Sunderland (Premier League)",
+      "pulse": "Confirmed XI vs. Coventry: Alisson; Frimpong, Jacquet, Araujo, Kerkez; Mac Allister, Szoboszlai; Ngumoha, Wirtz, Barcola; Isak. Tracking Monaco's Lamine Camara; Wigan eyeing Will Wright on loan."
+    },
+    "ufc": {
+      "title": "UFC / MMA Radar",
+      "next_event": "Sat, Jan 16, 2027 — UFC Fight Night: Rodríguez vs. Garcia (Dallas)",
+      "main_event": "Yair Rodríguez vs. Steve Garcia · Next PPV: UFC 336 Van vs. Kape (Jan 30, Toronto)",
+      "notes": "Fresh New Year's callouts: ex-Bellator champ A.J. McKee pitched a UFC debut vs. Aljamain Sterling; Josh Hokit & LHW champ Carlos Ulberg traded jabs online; Fabian Edwards wants a MW shot."
+    },
+    "scene_decomp_watch": {
+      "title": "Decomp & Scene Watch",
+      "decomp_highlight": "2027 opened with a burst of native ports: Ratchet & Clank: Tools of Destruction hit v2.0.0 finale on ps3recomp, Sonic '06's Legend of Soleanna Recompiled reached v0.1 beta, plus native PC/Android ports for Hydro Thunder Hurricane and Sneaky Sasquatch (v2.2).",
+      "scene_highlight": "With Ring -1 hypervisors squeezed by Denuvo CPU-timing checks and Windows Core Isolation backlash, spotlight shifts to Irdeto's U.S. DMCA unmasking push against lone non-hypervisor cracker voices38—now extended to March 15 after Reddit objected and Valve records stayed inconclusive."
+    }
+  },
+  "sections": [
+    {
+      "id": "ai-tech",
+      "title": "AI & Tech",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "replicas-github-actions-breach-2027",
+          "badge": "Security Breach",
+          "headline": "AI Coding Platform Replicas Goes Dark After GitHub App Breach Targets Customer Secrets",
+          "summary": "Replicas pulled the plug on all cloud agent workspaces and platform services early Saturday after detecting an intrusion that began around 02:36 UTC. An attacker compromised a staffer's GitHub credentials to breach internal repositories, then pivoted to the official Replicas GitHub App (replicas-connector[bot]) to push unauthorized edits into customer repos designed to exfiltrate GitHub Actions secrets. Customers are being told to immediately rotate all API keys and tokens touched by Replicas and audit commits and workflow runs dating back to January 1.",
+          "why_it_matters": "Handing autonomous coding platforms broad GitHub App permissions turns a single hijacked employee login into a multi-tenant supply-chain blast radius—rotate keys before trusting the green build light.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2027-01-02-ai-tech.jpg",
+            "alt": "Editorial woodcut engraving of interconnected repository vaults breached by a severed mechanical circuit key with crimson warning lines on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Replicas Status",
+              "url": "https://status.replicas.dev/"
+            },
+            {
+              "label": "TMCnet",
+              "url": "https://insight.tmcnet.com/insight/breach-at-replicas-targets-customers-github-actions-secrets-be4f9e"
+            }
+          ]
+        },
+        {
+          "id": "microsoft-mai-cyber-2-flash",
+          "badge": "AI Security",
+          "headline": "Microsoft Rolls Out MAI Cyber 2 Flash to Cut Automated Vulnerability Hunting Costs by Nearly 90%",
+          "summary": "Moving into wider January 2027 deployment inside Microsoft's MDASH agentic discovery platform, MAI Cyber 2 Flash pairs a 1-million-token context window with an 85.14% internal eval success rate. While that trails OpenAI's GPT-6 Cyber (90.70%), Microsoft says the model runs at roughly 11% of the inference cost, with legacy MAI Cyber 1.1 profiles automatically upgrading across West US, France Central, and Japan East.",
+          "why_it_matters": "Blue teams lose the economics battle when attackers automate for pennies while defenders pay frontier token rates—cutting defense inference costs by 89% changes the math.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Microsoft Security Blog",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+            },
+            {
+              "label": "ET CIO",
+              "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/microsoft-launches-mai-cyber-2-flash-a-low-cost-ai-model-for-finding-software-vulnerabilities/137237724"
+            }
+          ]
+        },
+        {
+          "id": "open-weight-jan-2027-efficiency-guardrails",
+          "badge": "Open Weights",
+          "headline": "New Year's Open-Weight Drops Bet on Sparse 1M Context and Baked-In Agent Guardrails",
+          "summary": "Early January's open-weight releases trade raw parameter bloat for leaner execution. Singapore's Sapiens AI shipped Agnes 3.1 in Flash (~42B total / 4.4B active) and Pro (~147B total / 8.3B active) MoE tiers, pairing Gated DeltaNet linear attention with host-RAM n-gram tables to hit a 1-million-token context window without blowing up VRAM. Meanwhile, Abacus.AI released Apache-2.0 Smaug-gemma-4-31B-it-faithful-guard, baking its DIAL framework directly into Gemma-4 weights to slash AgentDojo prompt-injection adherence to 0.1%.",
+          "why_it_matters": "Long context that fits in sane VRAM budgets and prompt-injection resistance trained straight into weights are exactly what local agent stacks need.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "AF.net",
+              "url": "https://af.net/realtime/ai-model-releases-january-2027/"
+            },
+            {
+              "label": "MindStudio",
+              "url": "https://www.mindstudio.ai/blog/agnes-3-1-flash-vs-pro-release"
+            }
+          ]
+        },
+        {
+          "id": "dell-optiplex-27b-local-server",
+          "badge": "Local AI",
+          "headline": "Yes, an Old Dell Optiplex 9010 Can Still Run a 27B Model at 15 Tokens Per Second",
+          "summary": "While frontier labs boast about six-figure GPU clusters, a Hacker News favorite this morning shows the opposite pole: repurposing an aging Dell Optiplex 9010 desktop into a home AI server pushing a 27B-parameter model at a brisk 15 tokens per second. It is a timely reminder that thoughtful local setups can handle real daily tasks without paying recurring cloud API markups.",
+          "why_it_matters": "Usable inference speeds on office-surplus hardware keep self-hosted AI practical—especially right as cloud 'Flash' promo rates expire.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "georgovassilis.com",
+              "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51160922"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pc-gaming-scene",
+      "title": "PC Hardware, Gaming & Scene",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "nv-uefi-unlocker-gtx-1080-ti-rtx-2070-super",
+          "badge": "Hardware Mod",
+          "headline": "nv-uefi-unlocker Unlocks Full 3,840 CUDA Cores on GTX 1080 Ti and 3,072 on RTX 2070 Super",
+          "summary": "The open-source Rust utility nv-uefi-unlocker just extended its reach across two beloved NVIDIA generations. On nearly decade-old Pascal cards, ssdiag --pascal-unlock clears TPC-disable bits in volatile shadow registers and replays DEVINIT scripts on the PMU to unlock all 3,840 CUDA cores (30 SMs) on select GTX 1080 Ti boards—matching Titan Xp core counts with ~3% gains in Time Spy while reverting cleanly on reboot. On Turing, RTX 2070 Super owners are unlocking dormant TU104 clusters to jump from 2,560 to 3,072 CUDA cores (matching the RTX 2080 Super) for 10% to 18%+ uplifts in Unigine Superposition and compute runs.",
+          "why_it_matters": "Volatile, software-only register overrides replace risky permanent VBIOS flashes, letting budget tinkerers reclaim factory-binned silicon without bricking classic GPUs.",
+          "takeaway_tier": "standard",
+          "image": {
+            "src": "assets/sections/2027-01-02-pc-gaming-scene.jpg",
+            "alt": "Editorial woodcut engraving of an exposed GPU silicon die grid with illuminated crimson compute blocks and precision calipers on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "VideoCardz",
+              "url": "https://videocardz.com/newz/modders-unlock-all-3840-cuda-cores-on-nvidias-legendary-geforce-gtx-1080-ti"
+            },
+            {
+              "label": "TechPowerUp",
+              "url": "https://www.techpowerup.com/356319/free-tool-unlocks-rtx-2070-supers-hidden-cores-matching-the-rtx-2080-super"
+            }
+          ]
+        },
+        {
+          "id": "ratchet-clank-tools-of-destruction-ps3-recomp-v2",
+          "badge": "Static Recomp",
+          "headline": "'Ratchet & Clank: Tools of Destruction' Native PC Port Hits v2.0.0 Finale on ps3recomp",
+          "summary": "Developer Re-TeRo17 shipped version 2.0.0 of ratchet-tod-recomp on January 1—billed as the project's final major release—built atop the open-source sp00nznet/ps3recomp static recompilation toolkit. Translating PS3 PowerPC and SPU binaries ahead of time into a native Windows Direct3D 12 executable, the port targets 4K at 60+ FPS without runtime emulation. Version 2.0.0 resolves animation-loading freezes and zero-damage weapon bugs, adds optional remastered visual effects, and streamlines launches directly via tod.exe.",
+          "why_it_matters": "Hitting a polished 'feature-complete' release proves seventh-gen static recompilation can rescue PS3 exclusives from heavy emulator overhead for good.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "GitHub (ratchet-tod-recomp)",
+              "url": "https://github.com/Re-TeRo17/ratchet-tod-recomp"
+            },
+            {
+              "label": "GitHub (ps3recomp)",
+              "url": "https://github.com/sp00nznet/ps3recomp"
+            }
+          ]
+        },
+        {
+          "id": "denuvo-voices38-subpoena-deadline-march-15",
+          "badge": "DRM / Scene",
+          "headline": "Denuvo Extends 'voices38' Unmasking Deadline to March 15 After Mixed Subpoena Results",
+          "summary": "Irdeto/Denuvo's September 2026 DMCA anti-circumvention lawsuit against anonymous non-hypervisor cracker voices38 over 26 protected games hit a discovery roadblock. Valve complied with a Northern District of California subpoena by turning over registration and billing metadata for seven Steam accounts—reportedly failing to conclusively identify the reverse-engineer—while Reddit formally objected on privacy grounds and Discord yielded little usable data. Denuvo asked the court to extend its service deadline to March 15, 2027 while it keeps digging.",
+          "why_it_matters": "With hypervisor bypasses facing Denuvo timing checks and user backlash, Irdeto's aggressive legal chase shows how fiercely it wants to stop traditional ring-3 cracking.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "TorrentFreak",
+              "url": "https://torrentfreak.com/denuvo-asks-court-to-unmask-game-cracker-voices38-reveals-crypto-transactions/"
+            },
+            {
+              "label": "SteamDB",
+              "url": "https://steamdb.com/en/steam/denuvo-voices38-valve-steam-accounts"
+            }
+          ]
+        },
+        {
+          "id": "sonic-06-legend-of-soleanna-recompiled",
+          "badge": "Recomp",
+          "headline": "Sonic '06's 'Legend of Soleanna Recompiled' v0.1 Beta Brings Native PC Host for Fan Overhaul",
+          "summary": "Built on the Marathon Recompiled Xbox 360 static recompilation framework, Legend of Soleanna Recompiled debuted in v0.1 beta at the start of January, pairing native PC execution of Sonic '06 with the expansive Legacy of Solaris overhaul mod. All episodes are playable with a built-in debug menu, character-colored UIs, partner-swapping, and tweaks inspired by Project '06—while requiring users to supply their own game files.",
+          "why_it_matters": "Static recompilation is evolving past straight 1:1 preservation into turnkey native hosts for sprawling community remaster mods.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Reddit (r/recomps)",
+              "url": "https://www.reddit.com/r/recomps/comments/1yzchdt/sonic_06_legacy_of_solaris_running_natively_on_pc/"
+            },
+            {
+              "label": "Reddit (r/decomps)",
+              "url": "https://www.reddit.com/r/decomps/new/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports: Football & MMA",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "liverpool-coventry-halftime-shock",
+          "badge": "Liverpool · Live",
+          "headline": "Halftime Shock at Anfield: Coventry Lead Liverpool 1–0 as Reds Chase Second-Half Response",
+          "summary": "Liverpool went into Saturday's break trailing Coventry City 1–0 in the 9:00 a.m. CRC kickoff after Victor Torp struck in the 42nd minute from a Jay Dasilva assist following a rare Alisson Becker error. Manager Andoni Iraola named a sharp XI featuring Bradley Barcola, Florian Wirtz, and Rio Ngumoha behind Alexander Isak, leaving the Reds 45 minutes to rescue momentum after their midweek 5–2 win at Aston Villa (match still in progress at press time).",
+          "why_it_matters": "With Tuesday's trip to Sunderland looming and injuries still lingering for Van Dijk, Gakpo, Gravenberch, and Ekitike, dropping home points to Coventry would waste Villa Park's lift.",
+          "takeaway_tier": "standard",
+          "image": {
+            "src": "assets/sections/2027-01-02-sports.jpg",
+            "alt": "Editorial woodcut engraving of a goalkeeper diving before vintage goalposts with a crimson match-clock arc on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "This Is Anfield (Live)",
+              "url": "https://www.thisisanfield.com/2027/01/liverpool-vs-coventry-live-updates-latest-score-teams-and-analysis/"
+            },
+            {
+              "label": "This Is Anfield (XI)",
+              "url": "https://www.thisisanfield.com/2027/01/confirmed-liverpool-xi-vs-coventry-team-news/"
+            },
+            {
+              "label": "NBC Sports",
+              "url": "https://www.nbcsports.com/soccer/live/liverpool-vs-coventry-city-live-updates-score-goals-highlights-stats-2027-january-2"
+            }
+          ]
+        },
+        {
+          "id": "brighton-man-utd-4-2-premier-league",
+          "badge": "Premier League",
+          "headline": "Brighton Roll Past Man Utd 4–2 to Climb Second as Pochettino's Defensive Slide Deepens",
+          "summary": "Fabian Hurzeler's Brighton surged into second place in the Premier League on Saturday with a crisp 4–2 home victory over Manchester United at the Amex. Maxim De Cuyper (9'), Jack Hinshelwood (49'), Diego Gómez (69'), and 35-year-old Pascal Gross (82') powered the Seagulls—whom Hurzeler praised as aging like 'fine wine'—while United answered only via a Pascal Struijk own goal and Bryan Mbeumo. Afterward, Mauricio Pochettino insisted he saw 'a lot of positives' despite United sitting near the relegation mire.",
+          "why_it_matters": "Brighton look built for a real Champions League push, while United's porous back line leaves Pochettino needing urgent January fixes before hosting Liverpool later this month.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss"
+            },
+            {
+              "label": "BBC Sport (Pochettino)",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC Sport (Hurzeler)",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "benitez-ipswich-leif-davis-forest-bid",
+          "badge": "Transfers & Bench",
+          "headline": "Rafa Benítez Appointed Ipswich Boss—and Immediately Faces a £20m+ Forest Raid for Leif Davis",
+          "summary": "Ipswich Town handed former Liverpool, Chelsea, and Newcastle manager Rafael Benítez a contract through summer 2029 on Saturday to replace the sacked Gary O'Neil. Hours before the unveiling, the bottom-placed Tractor Boys rejected a Nottingham Forest bid exceeding £20 million plus add-ons for standout left-back Leif Davis.",
+          "why_it_matters": "Ipswich need Davis to have any shot at survival, yet tight Squad Cost Ratio math means Oliver Glasner's Forest could test Benítez's resolve with a raised offer.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "BBC Sport (Benítez)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC Sport (Leif Davis)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "This Is Anfield",
+              "url": "https://www.thisisanfield.com/2027/01/rafa-benitez-appointed-as-ipswichs-new-manager/"
+            }
+          ]
+        },
+        {
+          "id": "ufc-mma-new-year-callouts-mckee-hokit",
+          "badge": "UFC / MMA",
+          "headline": "New Year's Callouts Heat Up: A.J. McKee Pitches UFC Jump While Hokit Pokes Champ Ulberg",
+          "summary": "MMA's 2027 rumor mill wasted no time warming up. Following his surprise New Year's release from Most Valuable Promotions, former Bellator featherweight champion A.J. McKee hopped on a Kick livestream to pitch matchmaker Sean Shelby directly and call out Aljamain Sterling. Elsewhere, heavyweight contender Josh Hokit teased moving down to target light heavyweight champion Carlos Ulberg, drawing a tart Instagram reply telling him to 'cross the road first,' while ex-PFL winner Fabian Edwards campaigns for a UFC middleweight deal.",
+          "why_it_matters": "With UFC Dallas on January 16 and UFC 336 in Toronto on January 30 around the corner, free-agent arrivals and cross-division chatter are shaping Q1 matchmaking.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "MMA News",
+              "url": "https://www.mmanews.com/article/mma-news-today-january-1-2027"
+            },
+            {
+              "label": "MiddleEasy",
+              "url": "https://middleeasy.com/mma-news/josh-hokit-carlos-ulberg-title-callout-new-year-response/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geopolitics",
+      "title": "World & Geopolitics",
+      "lang": "en",
+      "stories": [
+        {
+          "id": "iraq-deadly-strikes-pmf",
+          "badge": "Middle East",
+          "headline": "Deadly Strikes Sweep 10 Iraqi Provinces Amid Iran War Spillover, Killing at Least 42",
+          "summary": "Strikes targeting Popular Mobilization Forces (PMF) positions and civilian areas hit across 10 Iraqi provinces during the renewed US-Israeli offensive on Iran, killing at least 42 people and wounding 165 according to Al Jazeera. The barrages underscore how swiftly fighting has spilled beyond Iranian territory into neighboring states hosting Iran-aligned militias and US troops.",
+          "why_it_matters": "Turning Iraq into an active front again heaps intense pressure on Baghdad's fragile government and threatens a multi-country militia escalation.",
+          "takeaway_tier": "high",
+          "image": {
+            "src": "assets/sections/2027-01-02-geopolitics.jpg",
+            "alt": "Editorial woodcut engraving of desert river topography crossed by crimson shockwave vectors and diplomatic compass lines on warm cream newsprint.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "uk-world-leaders-iran-reaction",
+          "badge": "Diplomacy",
+          "headline": "UK Breaks With Washington Over Iran Strikes as World Leaders Appeal for Restraint",
+          "summary": "British Prime Minister Andy Burnham stated the UK does not support the US-Israeli strikes on Iran and revealed he urged Donald Trump to consider 'alternatives' during a phone call, arguing more conflict serves nobody's interests. Globally, leaders appealed for an urgent return to diplomacy while Moscow and Beijing condemned the offensive as a dangerous escalation.",
+          "why_it_matters": "London publicly withholding support exposes deep transatlantic friction over an open-ended air campaign lacking clear exit criteria.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "The Guardian (UK)",
+              "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
+            },
+            {
+              "label": "The Guardian (World)",
+              "url": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals"
+            }
+          ]
+        },
+        {
+          "id": "qatar-condemns-doha-school-drone-attack",
+          "badge": "Gulf",
+          "headline": "Qatar Condemns Iranian Drone Strike on Doha School as Missile Debris Falls Region-Wide",
+          "summary": "Qatar's foreign ministry condemned an Iranian drone attack that hit a school for students with learning disabilities in Doha as a 'violation of international law.' Across the wider region, falling Iranian missile debris killed several people and landed from Syria to the occupied West Bank during Tehran's retaliatory salvos.",
+          "why_it_matters": "Civilian strikes inside neutral Gulf mediation hubs risk pushing previously cautious neighbors into firmer defensive alignment against Tehran.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Al Jazeera (Qatar)",
+              "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss"
+            },
+            {
+              "label": "Al Jazeera (Debris)",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "trump-iran-war-congress-miliband",
+          "badge": "Washington",
+          "headline": "Trump Expands Military Fronts in Cuba and Iran Days Before Democrats Take Congress",
+          "summary": "President Trump vowed the US will 'continue until we have destroyed Iran's war machine,' launching major operations against both Cuba and Iran just days before a new Democratic-led Congress is sworn in on Sunday. Former UK foreign secretary David Miliband warned 2027 is shaping into a 'dangerous' year in 'a world without policemen.'",
+          "why_it_matters": "The timing sets up an immediate constitutional showdown over war powers on Capitol Hill just as global deterrence guardrails fray.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "BBC World (Analysis)",
+              "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "label": "BBC World (Miliband)",
+              "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "costa-rica",
+      "title": "Costa Rica",
+      "lang": "es",
+      "stories": [
+        {
+          "id": "cr-cedes-don-bosco-desfile-rosas",
+          "badge": "Cultura",
+          "headline": "Banda CEDES Don Bosco hace historia hoy en el Desfile de las Rosas en Pasadena",
+          "summary": "Tras posponerse por primera vez en 138 años debido a fuertes tormentas invernales en el sur de California, el Desfile de las Rosas se celebra este sábado 2 de enero a partir de las 10:00 a. m. hora de Costa Rica. Con 275 integrantes ubicados en el puesto 50 del recorrido, la Banda CEDES Don Bosco de Alajuelita debuta como la primera banda colegial costarricense en participar en el icónico desfile.",
+          "why_it_matters": "Representa un hito cultural y educativo sin precedentes para la música estudiantil costarricense ante millones de espectadores.",
+          "takeaway_tier": "standard",
+          "image": {
+            "src": "assets/sections/2027-01-02-costa-rica.jpg",
+            "alt": "Grabado editorial en xilografía de instrumentos de bronce de banda de marcha entrelazados con rosas y líneas geométricas carmesí sobre papel crema.",
+            "caption": "Illustration · The Morning Dispatch"
+          },
+          "sources": [
+            {
+              "label": "Teletica",
+              "url": "https://www.teletica.com/entretenimiento/desfile-de-las-rosas-ya-tiene-nueva-fecha_424082"
+            },
+            {
+              "label": "CRHoy",
+              "url": "https://crhoy.com/entretenimiento/desfile-de-las-rosas-cambia-de-fecha-cuando-y-donde-verlo/"
+            }
+          ]
+        },
+        {
+          "id": "cr-aumento-tarifas-electricas-2027",
+          "badge": "Economía",
+          "headline": "Rigen aumentos de hasta un 17,23 % en las tarifas eléctricas para el 2027",
+          "summary": "Al amparo de la resolución RE-0072-IE-2026 de la Aresep, las ocho distribuidoras eléctricas aplican incrementos desde el arranque del año por el Costo Variable de Generación y el respaldo térmico ante El Niño. Coopealfaroruiz encabeza la lista con un 17,23 %, seguida por Coopeguanacaste (13,55 %), ICE (12,30 %), CNFL (9,86 %), Coopesantos (5,89 %), Coopelesca (5,48 %), JASEC (5,43 %) y ESPH (1,32 %).",
+          "why_it_matters": "Encarece de inmediato el recibo eléctrico de hogares, pymes e industria desde las primeras facturas de enero.",
+          "takeaway_tier": "high",
+          "sources": [
+            {
+              "label": "CRHoy",
+              "url": "https://crhoy.com/nacionales/ano-nuevo-empezo-con-aumento-en-tarifas-electricas/"
+            },
+            {
+              "label": "Infobae",
+              "url": "https://www.infobae.com/costa-rica/2027/01/02/costarricenses-pagaran-mas-por-la-electricidad-en-2027-tarifas-aumentaran-hasta-un-1723/"
+            }
+          ]
+        },
+        {
+          "id": "cr-cancilleria-alerta-oriente-medio",
+          "badge": "Cancillería",
+          "headline": "Cancillería pide precaución a ticos en Emiratos Árabes, Arabia Saudita y Jordania por escalada bélica",
+          "summary": "Ante la ofensiva de Estados Unidos e Israel contra Irán y la respuesta militar en el Golfo, el Ministerio de Relaciones Exteriores instó a los costarricenses en la región a extremar precauciones por posibles cierres de espacio aéreo y cancelaciones de vuelos. La institución recordó además que la capacidad consular del país para ejecutar evacuaciones desde zonas de conflicto es muy limitada.",
+          "why_it_matters": "Quienes residan, viajen o hagan escala en aeropuertos del Golfo Pérsico enfrentan interrupciones aéreas inmediatas y deben seguir avisos consulares.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "La Nación",
+              "url": "https://www.nacion.com/politica/costa-rica-pide-a-sus-ciudadanos-en-emiratos/22TXQSN7RFAXZBABEVVSCWJ57E/story/"
+            }
+          ]
+        },
+        {
+          "id": "cr-ruta-27-reversibilidad-domingo-3",
+          "badge": "Tránsito",
+          "headline": "Ruta 27 aplicará operativo de reversibilidad hacia San José este domingo 3 de enero",
+          "summary": "Para agilizar el retorno masivo de vacacionistas desde el Pacífico, Globalvia y Tránsito aplicarán cierre hacia Caldera entre la 1:00 p. m. y las 7:00 p. m. de mañana domingo. El carril reversible con todos los sentidos hacia la capital funcionará de 2:00 p. m. a 6:00 p. m.",
+          "why_it_matters": "Dato clave para planificar horarios de regreso desde el Pacífico Central y evitar presas de fin de semana largo.",
+          "takeaway_tier": "standard",
+          "sources": [
+            {
+              "label": "Delfino.cr",
+              "url": "https://delfino.cr/2026/12/ruta-27-aplicara-operativo-de-reversibilidad-hacia-san-jose-este-domingo-3-de-enero"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wire_briefs": [
+    {
+      "id": "wire-simon-willison-trivial",
+      "tag": "Dev Culture",
+      "text": "Simon Willison reflected on '2026 in LLMs'—when tools in a loop made 95% AI-written code normal—noting today that modern models leave almost no programming problem 'trivial' or 'non-trivial' in the old sense.",
+      "source": {
+        "label": "Simon Willison",
+        "url": "https://simonwillison.net/2027/Jan/2/trivial/"
+      }
+    },
+    {
+      "id": "wire-greece-social-media-ban",
+      "tag": "Tech Policy",
+      "text": "Greece became the first European Union country to ban social media for children under 15, sparking sharp Hacker News debate over age-verification mandates.",
+      "source": {
+        "label": "Kathimerini",
+        "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15"
+      }
+    },
+    {
+      "id": "wire-france-ants-hack",
+      "tag": "Privacy",
+      "text": "Right as Paris pushes stricter online ID checks, France's ANTS national identity agency suffered another breach.",
+      "source": {
+        "label": "Reclaim The Net",
+        "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks"
+      }
+    },
+    {
+      "id": "wire-steam-survey-rtx-3060",
+      "tag": "Steam",
+      "text": "Valve's final 2026 Steam Hardware Survey saw the GeForce RTX 3060 reclaim #1 from the RTX 5070 as Linux desktop share hit 4.4%.",
+      "source": {
+        "label": "VideoCardz",
+        "url": "https://videocardz.com/newz/geforce-rtx-3060-ends-2026-as-steams-most-popular-gpu"
+      }
+    },
+    {
+      "id": "wire-skyblivion-march-20",
+      "tag": "Mods",
+      "text": "After more than a decade in development, volunteer remake Skyblivion locked a March 20, 2027 launch on Oblivion's 21st anniversary with 30+ minutes of new footage.",
+      "source": {
+        "label": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356315/free-oblivion-remake-skyblivion-arrives-march-20"
+      }
+    },
+    {
+      "id": "wire-man-city-tottenham-sunday",
+      "tag": "Premier League",
+      "text": "Title-chasing Manchester City host midtable Tottenham Hotspur on Sunday looking to answer Brighton's leap into second place.",
+      "source": {
+        "label": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss"
+      }
+    },
+    {
+      "id": "wire-california-storm-flooding",
+      "tag": "Weather",
+      "text": "A powerful California winter storm washed out roads and flooded homes in Victorville after levees failed along the Mojave River.",
+      "source": {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding"
+      }
+    },
+    {
+      "id": "wire-myanmar-rain-concert",
+      "tag": "World",
+      "text": "Myanmar rang in the new year with a controversial performance by K-pop star Rain—the biggest international act to play there since the military coup.",
+      "source": {
+        "label": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  ],
+  "deep_dive": {
+    "id": "quanta-flagship-hypothesis-disproof",
+    "source_label": "Quanta Magazine",
+    "headline": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "pitch": "For decades, computer scientists built an entire edifice of hardness proofs atop the Exponential Time Hypothesis, assuming certain fundamental problems could never be solved significantly faster than brute force. Now a stunning disproof tied closely to the P vs. NP frontier has overturned core assumptions about computational limits—forcing theorists to rethink what makes hard problems hard.",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "read_time": "10 min read",
+    "image": {
+      "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+      "alt": "Editorial artwork for Quanta Magazine on disproving a flagship computer science hypothesis.",
+      "caption": "Illustration · Quanta Magazine",
+      "credit": "Quanta Magazine"
+    }
+  }
+}

@@ -1,8 +1,16 @@
 {
-  "generated_at": "2027-01-01T16:44:43.495Z",
-  "latest_date": "2027-01-01",
-  "edition_count": 8,
+  "generated_at": "2027-01-02T16:04:40.991Z",
+  "latest_date": "2027-01-02",
+  "edition_count": 9,
   "editions": [
+    {
+      "date": "2027-01-02",
+      "display_date": "Saturday, January 2, 2027",
+      "edition_number": 9,
+      "lead_headline": "US and Israel Launch Massive Strikes on Iran, Drop 'Mother of All Bombs' on Farsi Island",
+      "reading_time_minutes": 9,
+      "weather_summary": "San José / GAM: 22°C · Overcast"
+    },
     {
       "date": "2027-01-01",
       "display_date": "Friday, January 1, 2027",
